@@ -10,14 +10,37 @@ sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / 'scripts'))
 from router_policy_dataset import VERSION, load_cases, release_path, routing_view, router_request, task_input, verify
 from export_public import remove_host_paths
-from source_policy import policy
+from source_policy import policy, row_is_allowed
+from source_stats import source_statistics
 
 class DatasetTests(unittest.TestCase):
     def test_code_license_does_not_override_data_license(self):
-        self.assertFalse(policy('finqa_official', ROOT)['public_data_allowed'])
+        self.assertTrue(policy('finqa_official', ROOT)['public_data_allowed'])
         self.assertFalse(policy('routerbench_items', ROOT)['public_data_allowed'])
+        self.assertFalse(policy('appworld_completion_readiness', ROOT)['public_data_allowed'])
+        self.assertEqual(policy('tau2_cancellation_checkpoint', ROOT)['data_license'], 'mit')
+        self.assertEqual(policy('public_terminal_recovery_slice', ROOT)['data_license'], 'apache-2.0')
         self.assertEqual(policy('tatqa_native', ROOT)['data_license'], 'cc-by-4.0')
         self.assertEqual(policy('spreadsheetbench_verified', ROOT)['data_license'], 'cc-by-sa-4.0')
+
+    def test_source_statistics_match_every_published_case(self):
+        columns = ['example_id', 'source', 'native_task_identity', 'task_group_id', 'evaluation_split']
+        tracks = {t: load_cases(ROOT, track=t).select(columns).to_pylist() for t in ('main', 'auxiliary', 'matched')}
+        rules = {r['source']: r for r in json.loads((release_path(ROOT) / 'sources.json').read_text())}
+        actual = source_statistics(tracks, rules)
+        for grouping, stem in [('source', 'source-counts'), ('upstream', 'upstream-counts')]:
+            self.assertEqual(actual[grouping], json.loads((release_path(ROOT) / (stem + '.json')).read_text()))
+            for r in actual[grouping]:
+                self.assertEqual(r['cases'], r['development'] + r['probe_support'] + r['locked_test'])
+                self.assertEqual(r['cases'], r['main_cases'] + r['auxiliary_cases'])
+                self.assertLessEqual(r['qualified_matched_cases'], r['cases'])
+
+    def test_coqa_only_explicitly_cleared_passage_domains(self):
+        rule = policy('coqa', ROOT)
+        for domain in ('gutenberg', 'wikipedia'):
+            self.assertTrue(row_is_allowed({'source_ref_json': json.dumps({'source_qa_restoration': {'domain': domain}})}, rule))
+        for domain in ('cnn', 'race', 'mctest', None):
+            self.assertFalse(row_is_allowed({'source_ref_json': json.dumps({'source_qa_restoration': {'domain': domain}})}, rule))
 
     def test_actual_release_integrity_and_safe_views(self):
         manifest = verify(ROOT)

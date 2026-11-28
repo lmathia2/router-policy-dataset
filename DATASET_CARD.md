@@ -3,29 +3,71 @@ license: other
 license_name: mixed-source-licenses
 license_link: DATASET_CARD.md#original-sources-and-licensing
 language: [en]
-pretty_name: Router Policy Dataset 2026.11.27
+pretty_name: Router Policy Dataset 2026.11.27.1
 ---
 
-# Router Policy Dataset — 2026.11.27
+# Router Policy Dataset — 2026.11.27.1
 
-A new, versioned publication edition for **offline model–reasoning-effort routing** and pre-call decision-model research. It is a publication projection of the newer normalized and annotated dataset, not an overwrite of earlier files or the separate `router-policy-bench` repository. Tag: **`v2026.11.27`**.
+A new, versioned publication edition for **offline model–reasoning-effort routing** and pre-call decision-model research. It is a publication projection of the newer normalized and annotated dataset, not an overwrite of earlier files or the separate `router-policy-bench` repository. Tag: **`v2026.11.27.1`**.
 
 ## Scope and numbers
 
 | Scope | Cases |
-| --- | --- |
-| Public primary task-quality track | 45,909 |
-| Public auxiliary native-metric track | 532 |
-| Public total, disjoint tracks | 46,441 |
-| Qualified matched-view subset, already included above | 902 |
-| Complete internal source catalogue, not fully redistributed | 124,764 |
-| Complete internal annotation panel, metadata coverage published | 1,803 |
+| --- | ---: |
+| Public primary task-quality track | 50,252 |
+| Public auxiliary native-metric track | 899 |
+| Total disjoint published task cases | 51,151 |
+| Qualified matched checkpoints (subset, not additive) | 1,053 |
+| Qualified matched source worlds | 1,051 |
 
-The public edition contains **12 task families**, all six phases, **902 independently grouped qualified checkpoints**, and **20 upstream locations represented in its data files**. The matched track is an overlapping selection of primary cases with frozen views; do not add it to the primary/auxiliary total.
+The release covers **17 task families**, all six phases, **52 normalized source labels**, and **38 upstream entries including our original constructed collection**. Main and auxiliary tracks are disjoint; matched is a subset. All 1,803 local panel dispositions remain inventoried (1,711 strict, 3 partial unknown, 89 bounded annotation exclusions); publication/licensing holds are separate.
 
-The internal panel resolved 1,711 strict-qualified, three accepted partial-unknown and 89 bounded-review exclusions, with zero pending. All original internal 1,803 rows / 1,800 worlds and 1,203 test IDs remain preserved locally. This publication does **not** claim all 1,711 are redistributed: licensing and portability select a smaller public cohort without using worker performance. No test IDs were replaced to improve public results.
+## Published instances by original dataset source
 
-`all-panel-dispositions.parquet` records all 1,803 dispositions. Sources whose content is not published have opaque case hashes and no original case text or original example ID in that table. It is metadata, not a way to obtain held source documents. All 180 separately transfer-held original rows remain excluded from the parent ready catalogue and are not distributed.
+Counts below are from the actual files in this edition, not the larger local catalogue or upstream download sizes. A case is a checkpoint; distinct tasks and source worlds use the preserved identity/group aliases. Qualified matched cases have source-grounded annotations and all eight frozen views. They are already included in the case count.
+
+| Original dataset / upstream | Cases | Distinct tasks | Source worlds | Qualified matched | Development | Probe support | Locked test |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| [Arc-Computer/CL-Bench](https://github.com/Arc-Computer/CL-Bench) | 56 | 35 | 1 | 1 | 56 | 0 | 0 |
+| [NExTplusplus/TAT-QA](https://github.com/NExTplusplus/TAT-QA) | 15,450 | 14,152 | 168 | 74 | 4,383 | 3,058 | 8,009 |
+| [RUCKBReasoning/SpreadsheetBench](https://github.com/RUCKBReasoning/SpreadsheetBench) | 789 | 335 | 335 | 117 | 396 | 155 | 238 |
+| [TheAgentCompany/TheAgentCompany](https://github.com/TheAgentCompany/TheAgentCompany) | 9 | 7 | 1 | 3 | 0 | 0 | 9 |
+| [Yale-LILY/QMSum](https://github.com/Yale-LILY/QMSum) | 334 | 334 | 167 | 62 | 220 | 48 | 66 |
+| [czyssrs/FinQA](https://github.com/czyssrs/FinQA) | 1,970 | 1,970 | 387 | 10 | 1,970 | 0 | 0 |
+| [google-deepmind/natural-plan](https://github.com/google-deepmind/natural-plan) | 10,800 | 3,600 | 3,600 | 190 | 6,435 | 2,148 | 2,217 |
+| [harbor-framework/terminal-bench-2](https://github.com/harbor-framework/terminal-bench-2) | 10 | 6 | 5 | 3 | 4 | 0 | 6 |
+| [sierra-research/tau2-bench](https://github.com/sierra-research/tau2-bench) | 66 | 22 | 21 | 11 | 66 | 0 | 0 |
+| [zlwang-cs/OfficeBench](https://github.com/zlwang-cs/OfficeBench) | 6 | 6 | 1 | 1 | 6 | 0 | 0 |
+| [EleutherAI/hendrycks_math](https://huggingface.co/datasets/EleutherAI/hendrycks_math) | 220 | 220 | 220 | 0 | 164 | 20 | 36 |
+| [TIGER-Lab/MMLU-Pro](https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro) | 298 | 298 | 298 | 0 | 244 | 27 | 27 |
+| [allenai/IFBench_test](https://huggingface.co/datasets/allenai/IFBench_test) | 261 | 261 | 261 | 0 | 172 | 30 | 59 |
+| [allenai/ai2_arc](https://huggingface.co/datasets/allenai/ai2_arc) | 561 | 561 | 561 | 1 | 443 | 46 | 72 |
+| [allenai/qasper](https://huggingface.co/datasets/allenai/qasper) | 4,578 | 3,080 | 1,580 | 146 | 2,611 | 816 | 1,151 |
+| [allenai/winogrande](https://huggingface.co/datasets/allenai/winogrande) | 285 | 285 | 285 | 1 | 259 | 26 | 0 |
+| [bigcode/bigcodebench](https://huggingface.co/datasets/bigcode/bigcodebench) | 91 | 91 | 91 | 20 | 64 | 10 | 17 |
+| [evalplus/humanevalplus](https://huggingface.co/datasets/evalplus/humanevalplus) | 163 | 163 | 163 | 35 | 119 | 11 | 33 |
+| [facebook/anli](https://huggingface.co/datasets/facebook/anli) | 300 | 300 | 300 | 9 | 213 | 33 | 54 |
+| [glaiveai/glaive-function-calling-v2](https://huggingface.co/datasets/glaiveai/glaive-function-calling-v2) | 173 | 173 | 173 | 1 | 135 | 11 | 27 |
+| [google-research-datasets/mbpp](https://huggingface.co/datasets/google-research-datasets/mbpp) | 333 | 333 | 286 | 62 | 226 | 44 | 63 |
+| [google-research-datasets/paws](https://huggingface.co/datasets/google-research-datasets/paws) | 300 | 300 | 300 | 8 | 212 | 30 | 58 |
+| [google/IFEval](https://huggingface.co/datasets/google/IFEval) | 532 | 532 | 532 | 0 | 360 | 69 | 103 |
+| [gorilla-llm/Berkeley-Function-Calling-Leaderboard](https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard) | 2,635 | 2,635 | 2,449 | 125 | 1,837 | 279 | 519 |
+| [hotpotqa/hotpot_qa](https://huggingface.co/datasets/hotpotqa/hotpot_qa) | 10 | 10 | 10 | 0 | 9 | 1 | 0 |
+| [legacy-datasets/banking77](https://huggingface.co/datasets/legacy-datasets/banking77) | 300 | 300 | 300 | 8 | 217 | 31 | 52 |
+| [lukaemon/bbh](https://huggingface.co/datasets/lukaemon/bbh) | 149 | 149 | 149 | 0 | 107 | 13 | 29 |
+| [nguha/legalbench](https://huggingface.co/datasets/nguha/legalbench) | 225 | 225 | 225 | 1 | 163 | 24 | 38 |
+| [openai/gsm8k](https://huggingface.co/datasets/openai/gsm8k) | 497 | 497 | 296 | 4 | 414 | 29 | 54 |
+| [openlifescienceai/medmcqa](https://huggingface.co/datasets/openlifescienceai/medmcqa) | 300 | 300 | 300 | 1 | 213 | 27 | 60 |
+| [openlifescienceai/medqa](https://huggingface.co/datasets/openlifescienceai/medqa) | 300 | 300 | 300 | 1 | 220 | 20 | 60 |
+| [princeton-nlp/SWE-bench_Verified](https://huggingface.co/datasets/princeton-nlp/SWE-bench_Verified) | 209 | 209 | 197 | 32 | 171 | 0 | 38 |
+| [qiaojin/PubMedQA](https://huggingface.co/datasets/qiaojin/PubMedQA) | 300 | 300 | 300 | 1 | 216 | 27 | 57 |
+| [stanfordnlp/coqa](https://huggingface.co/datasets/stanfordnlp/coqa) | 106 | 106 | 53 | 0 | 98 | 4 | 4 |
+| [tau/commonsense_qa](https://huggingface.co/datasets/tau/commonsense_qa) | 299 | 299 | 299 | 0 | 204 | 23 | 72 |
+| [truthfulqa/truthful_qa](https://huggingface.co/datasets/truthfulqa/truthful_qa) | 300 | 300 | 300 | 41 | 204 | 41 | 55 |
+| [xlangai/spider](https://huggingface.co/datasets/xlangai/spider) | 7,822 | 6,854 | 160 | 76 | 4,731 | 1,259 | 1,832 |
+| original constructed checkpoint collection | 114 | 114 | 60 | 8 | 0 | 38 | 76 |
+
+See [the complete source coverage report](docs/SOURCE_COUNTS.md) for every normalized variant, distinct task/world definitions and split counts. Download [source-level CSV](data/releases/2026.11.27.1/source-counts.csv) or [upstream-level CSV](data/releases/2026.11.27.1/upstream-counts.csv). Split columns partition cases; distinct identities/worlds are not necessarily additive across variants. Six included upstream datasets have no locked-test rows in the preserved splits; see the coverage report before making source-specific held-out claims.
 
 ## Intended evaluation
 
@@ -92,98 +134,96 @@ This repository supplies data, integrity checks and safe loading. It does not bu
 
 ## Original sources and licensing
 
-**This is a source-by-source publication inventory, not a blanket relicense.** All 66 normalized source labels from the internal ready catalogue are listed below; derived phase variants share upstream parents and are not independent new datasets. The machine-readable source table is [`sources.json`](data/releases/2026.11.27/sources.json).
+This is a mixed-license collection, not a blanket relicense. Source content included in this public edition is counted above. The inventory below includes every local prepared source, including held sources whose task content is absent from this release. **Full local dataset** is the prepared local catalogue count; **included in this public release** is the actual published case count. Zero means the source task content is excluded, not merely unannotated.
 
-Licenses were checked against publisher dataset metadata and, where identified, pinned publisher README declarations on 2026-11-27. Data and code scopes are separate. “Not declared” means no declaration was established by the checked evidence, not a claim that no license exists anywhere. An accessible download does not itself establish redistribution permission. Repository-only, custom, noncommercial, missing-scope and mixed-third-party sources are metadata-only in this edition unless explicitly cleared by its publication policy. These are publication holds, separate from the 89 annotation exclusions.
+The completed review searched original publisher cards, repository notices, data-specific declarations, per-task licenses and author clarifications. A completed search does not imply permission was found. Exact decisions and evidence are in [the license review](docs/license-review.json); the edition-bound inventory is [sources.json](data/releases/2026.11.27.1/sources.json). Original notices and applicable license texts are in [licenses](licenses/).
 
-| Normalized source / upstream | Internal rows | Public rows | Data declaration | Code declaration | Publication |
-| --- | --- | --- | --- | --- | --- |
-| [ag_news](https://huggingface.co/datasets/fancyzhx/ag_news) | 300 | 0 | [unknown](https://huggingface.co/datasets/fancyzhx/ag_news) | not separately assessed | metadata_only |
-| [aime2025](https://huggingface.co/datasets/math-ai/aime25) | 30 | 0 | [apache-2.0](https://huggingface.co/datasets/math-ai/aime25) | not separately assessed | metadata_only |
-| [anli](https://huggingface.co/datasets/facebook/anli) | 300 | 0 | [cc-by-nc-4.0](https://huggingface.co/datasets/facebook/anli) | not separately assessed | metadata_only |
-| [appworld_completion_readiness](https://github.com/StonyBrookNLP/appworld) | 9 | 0 | [custom split licensing / dataset conditions require review](https://github.com/StonyBrookNLP/appworld) | Apache-2.0 (public code) | metadata_only |
-| [arc_challenge](https://huggingface.co/datasets/allenai/ai2_arc) | 261 | 261 | [cc-by-sa-4.0](https://huggingface.co/datasets/allenai/ai2_arc) | not separately assessed | included |
-| [arc_crm_native_preflight](https://github.com/Arc-Computer/CL-Bench) | 56 | 0 | [not established for data](https://github.com/Arc-Computer/CL-Bench) | MIT | metadata_only |
-| [arc_easy](https://huggingface.co/datasets/allenai/ai2_arc) | 300 | 300 | [cc-by-sa-4.0](https://huggingface.co/datasets/allenai/ai2_arc) | not separately assessed | included |
-| [banking77](https://huggingface.co/datasets/legacy-datasets/banking77) | 300 | 300 | [cc-by-4.0](https://huggingface.co/datasets/legacy-datasets/banking77) | not separately assessed | included |
-| [bbh](https://huggingface.co/datasets/lukaemon/bbh) | 149 | 0 | [not declared](https://huggingface.co/datasets/lukaemon/bbh) | not separately assessed | metadata_only |
-| [bfcl](https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard) | 2635 | 2635 | [apache-2.0](https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard) | not separately assessed | included |
-| [bigcodebench](https://huggingface.co/datasets/bigcode/bigcodebench) | 91 | 91 | [apache-2.0](https://huggingface.co/datasets/bigcode/bigcodebench) | not separately assessed | included |
-| [commonsense_qa](https://huggingface.co/datasets/tau/commonsense_qa) | 299 | 299 | [mit](https://huggingface.co/datasets/tau/commonsense_qa) | not separately assessed | included |
-| constructed_decision_checks_v1 | 108 | 0 | not assigned for public redistribution | original implementation | metadata_only |
-| [coqa](https://huggingface.co/datasets/stanfordnlp/coqa) | 300 | 0 | [other](https://huggingface.co/datasets/stanfordnlp/coqa) | not separately assessed | metadata_only |
-| [finqa_official](https://github.com/czyssrs/FinQA) | 1970 | 0 | [not established for data](https://github.com/czyssrs/FinQA) | MIT | metadata_only |
-| [gdpval_financial_checkpoints](https://huggingface.co/datasets/openai/gdpval) | 1 | 0 | [not declared](https://huggingface.co/datasets/openai/gdpval) | not separately assessed | metadata_only |
-| [gdpval_professional_checkpoints](https://huggingface.co/datasets/openai/gdpval) | 3 | 0 | [not declared](https://huggingface.co/datasets/openai/gdpval) | not separately assessed | metadata_only |
-| [glaive_fc](https://huggingface.co/datasets/glaiveai/glaive-function-calling-v2) | 173 | 173 | [apache-2.0](https://huggingface.co/datasets/glaiveai/glaive-function-calling-v2) | not separately assessed | included |
-| [gsm8k](https://huggingface.co/datasets/openai/gsm8k) | 296 | 296 | [mit](https://huggingface.co/datasets/openai/gsm8k) | not separately assessed | included |
-| [gsm8k_arithmetic_recovery](https://huggingface.co/datasets/openai/gsm8k) | 125 | 125 | [mit](https://huggingface.co/datasets/openai/gsm8k) | not separately assessed | included |
-| [gsm8k_bounded_plan](https://huggingface.co/datasets/openai/gsm8k) | 76 | 76 | [mit](https://huggingface.co/datasets/openai/gsm8k) | not separately assessed | included |
-| [hellaswag](https://huggingface.co/datasets/Rowan/hellaswag) | 284 | 0 | [not declared](https://huggingface.co/datasets/Rowan/hellaswag) | not separately assessed | metadata_only |
-| [hendrycks_math](https://huggingface.co/datasets/EleutherAI/hendrycks_math) | 220 | 220 | [mit](https://huggingface.co/datasets/EleutherAI/hendrycks_math) | not separately assessed | included |
-| [hotpotqa](https://huggingface.co/datasets/hotpotqa/hotpot_qa) | 10 | 0 | [not declared](https://huggingface.co/datasets/hotpotqa/hotpot_qa) | not separately assessed | metadata_only |
-| [humanevalplus](https://huggingface.co/datasets/evalplus/humanevalplus) | 163 | 163 | [apache-2.0](https://huggingface.co/datasets/evalplus/humanevalplus) | not separately assessed | included |
-| [ifbench](https://huggingface.co/datasets/allenai/IFBench_test) | 261 | 0 | [not declared](https://huggingface.co/datasets/allenai/IFBench_test) | not separately assessed | metadata_only |
-| [ifeval](https://huggingface.co/datasets/google/IFEval) | 532 | 532 | [apache-2.0](https://huggingface.co/datasets/google/IFEval) | not separately assessed | included |
-| [imdb](https://huggingface.co/datasets/stanfordnlp/imdb) | 299 | 0 | [other](https://huggingface.co/datasets/stanfordnlp/imdb) | not separately assessed | metadata_only |
-| [legalbench](https://huggingface.co/datasets/nguha/legalbench) | 225 | 0 | [cc-by-4.0](https://huggingface.co/datasets/nguha/legalbench) | not separately assessed | metadata_only |
-| [llmrouterbench](https://huggingface.co/datasets/NPULH/LLMRouterBench) | 12436 | 0 | [not declared](https://huggingface.co/datasets/NPULH/LLMRouterBench) | not separately assessed | metadata_only |
-| [mbpp](https://huggingface.co/datasets/google-research-datasets/mbpp) | 286 | 286 | [cc-by-4.0](https://huggingface.co/datasets/google-research-datasets/mbpp) | not separately assessed | included |
-| [mbpp_coding_recovery](https://huggingface.co/datasets/google-research-datasets/mbpp) | 47 | 47 | [cc-by-4.0](https://huggingface.co/datasets/google-research-datasets/mbpp) | not separately assessed | included |
-| [medmcqa](https://huggingface.co/datasets/openlifescienceai/medmcqa) | 300 | 300 | [apache-2.0](https://huggingface.co/datasets/openlifescienceai/medmcqa) | not separately assessed | included |
-| [medqa](https://huggingface.co/datasets/openlifescienceai/medqa) | 300 | 0 | [not declared](https://huggingface.co/datasets/openlifescienceai/medqa) | not separately assessed | metadata_only |
-| [mmlu_pro](https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro) | 298 | 298 | [mit](https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro) | Apache-2.0 | included |
-| [naturalplan_calendar](https://github.com/google-deepmind/natural-plan) | 3000 | 3000 | [cc-by-4.0](https://github.com/google-deepmind/natural-plan/blob/ca76db336072ff8931db43bc1ca8d381038cf073/README.md) | Apache-2.0 | included |
-| [naturalplan_meeting](https://github.com/google-deepmind/natural-plan) | 3000 | 3000 | [cc-by-4.0](https://github.com/google-deepmind/natural-plan/blob/ca76db336072ff8931db43bc1ca8d381038cf073/README.md) | Apache-2.0 | included |
-| [naturalplan_trip](https://github.com/google-deepmind/natural-plan) | 4800 | 4800 | [cc-by-4.0](https://github.com/google-deepmind/natural-plan/blob/ca76db336072ff8931db43bc1ca8d381038cf073/README.md) | Apache-2.0 | included |
-| [office_mail_evidence](https://github.com/zlwang-cs/OfficeBench) | 6 | 0 | [not established for data](https://github.com/zlwang-cs/OfficeBench) | Apache-2.0 | metadata_only |
-| [paws](https://huggingface.co/datasets/google-research-datasets/paws) | 300 | 0 | [other](https://huggingface.co/datasets/google-research-datasets/paws) | not separately assessed | metadata_only |
-| [public_terminal_recovery_slice](https://github.com/harbor-framework/terminal-bench-2) | 5 | 0 | [not established for data](https://github.com/harbor-framework/terminal-bench-2) | not assessed | metadata_only |
-| [pubmedqa](https://huggingface.co/datasets/qiaojin/PubMedQA) | 300 | 300 | [mit](https://huggingface.co/datasets/qiaojin/PubMedQA) | not separately assessed | included |
-| [qasper_research_phase_extension](https://huggingface.co/datasets/allenai/qasper) | 2998 | 2998 | [cc-by-4.0](https://huggingface.co/datasets/allenai/qasper) | not separately assessed | included |
-| [qasper_research_planning](https://huggingface.co/datasets/allenai/qasper) | 1580 | 1580 | [cc-by-4.0](https://huggingface.co/datasets/allenai/qasper) | not separately assessed | included |
-| [qmsum_compaction](https://github.com/Yale-LILY/QMSum) | 394 | 0 | [not established for data](https://github.com/Yale-LILY/QMSum) | MIT (repository) | metadata_only |
-| [routerbench_items](https://huggingface.co/datasets/withmartian/routerbench) | 34128 | 0 | [not declared](https://huggingface.co/datasets/withmartian/routerbench) | not separately assessed | metadata_only |
-| [searchqa](https://github.com/mrqa/MRQA-Shared-Task-2019) | 16973 | 0 | [not established for data](https://github.com/mrqa/MRQA-Shared-Task-2019) | not assessed | metadata_only |
-| [spider](https://huggingface.co/datasets/xlangai/spider) | 7705 | 7705 | [cc-by-sa-4.0](https://huggingface.co/datasets/xlangai/spider) | not separately assessed | included |
-| [spider_recovery](https://huggingface.co/datasets/xlangai/spider) | 117 | 117 | [cc-by-sa-4.0](https://huggingface.co/datasets/xlangai/spider) | not separately assessed | included |
-| [spreadsheetbench_verified](https://github.com/RUCKBReasoning/SpreadsheetBench) | 789 | 789 | [cc-by-sa-4.0](https://github.com/RUCKBReasoning/SpreadsheetBench/blob/49b73a94775fb489063f60ca1865e3a650079a79/README.md) | CC-BY-SA-4.0 (project declaration) | included |
-| [sst2](https://huggingface.co/datasets/stanfordnlp/sst2) | 300 | 0 | [unknown](https://huggingface.co/datasets/stanfordnlp/sst2) | not separately assessed | metadata_only |
-| [swe_verified_coding_gather](https://huggingface.co/datasets/princeton-nlp/SWE-bench_Verified) | 64 | 0 | [not declared](https://huggingface.co/datasets/princeton-nlp/SWE-bench_Verified) | not separately assessed | metadata_only |
-| [swe_verified_coding_planning](https://huggingface.co/datasets/princeton-nlp/SWE-bench_Verified) | 150 | 0 | [not declared](https://huggingface.co/datasets/princeton-nlp/SWE-bench_Verified) | not separately assessed | metadata_only |
-| [swegym_openhands_handoff](https://huggingface.co/datasets/SWE-Gym/OpenHands-Sampled-Trajectories) | 3 | 0 | [not declared](https://huggingface.co/datasets/SWE-Gym/OpenHands-Sampled-Trajectories) | not separately assessed | metadata_only |
-| synthetic | 6 | 0 | not assigned for public redistribution | original implementation | metadata_only |
-| [tatqa_checkpoint_proposal](https://github.com/NExTplusplus/TAT-QA) | 2596 | 2596 | [cc-by-4.0](https://github.com/NExTplusplus/TAT-QA/blob/870accc41953dcde885aabeb963d94aabdc0fbc3/README.md) | MIT | included |
-| [tatqa_native](https://github.com/NExTplusplus/TAT-QA) | 12854 | 12854 | [cc-by-4.0](https://github.com/NExTplusplus/TAT-QA/blob/870accc41953dcde885aabeb963d94aabdc0fbc3/README.md) | MIT | included |
-| [tau2_cancellation_checkpoint](https://github.com/sierra-research/tau2-bench) | 24 | 0 | [not established for data](https://github.com/sierra-research/tau2-bench) | MIT | metadata_only |
-| [tau2_multi_operation_checkpoint](https://github.com/sierra-research/tau2-bench) | 42 | 0 | [not established for data](https://github.com/sierra-research/tau2-bench) | MIT | metadata_only |
-| [terminal_bench_calendar_checkpoints](https://github.com/harbor-framework/terminal-bench-2) | 3 | 0 | [not established for data](https://github.com/harbor-framework/terminal-bench-2) | not assessed | metadata_only |
-| [terminal_bench_regex_checkpoints](https://github.com/harbor-framework/terminal-bench-2) | 2 | 0 | [not established for data](https://github.com/harbor-framework/terminal-bench-2) | not assessed | metadata_only |
-| [theagentcompany](https://github.com/TheAgentCompany/TheAgentCompany) | 9 | 0 | [not established for data](https://github.com/TheAgentCompany/TheAgentCompany) | MIT | metadata_only |
-| [trivia_qa](https://huggingface.co/datasets/mandarjoshi/trivia_qa) | 159 | 0 | [not declared](https://huggingface.co/datasets/mandarjoshi/trivia_qa) | not separately assessed | metadata_only |
-| [truthful_qa](https://huggingface.co/datasets/truthfulqa/truthful_qa) | 300 | 300 | [apache-2.0](https://huggingface.co/datasets/truthfulqa/truthful_qa) | not separately assessed | included |
-| [winogrande](https://huggingface.co/datasets/allenai/winogrande) | 285 | 0 | [not declared](https://huggingface.co/datasets/allenai/winogrande) | not separately assessed | metadata_only |
-| [xroutebench](https://huggingface.co/datasets/ulab-ai/xRouteBench) | 8429 | 0 | [not declared](https://huggingface.co/datasets/ulab-ai/xRouteBench) | not separately assessed | metadata_only |
+**Usage restrictions:** ANLI is CC-BY-NC-4.0 (noncommercial only). IFBench retains ODC-BY-1.0 and its publisher's stated research/education context and Responsible Use Guidelines. Embedded SWE repository excerpts retain their original licenses, including Pylint GPL terms; they are not all MIT. Filter by source and consult [SWE source notices](licenses/swe-source-notices.json) and [NOTICE](NOTICE.md) before reuse.
 
-Important scope distinctions:
+Tau2 is MIT; Terminal-Bench is Apache-2.0. Both are included where their source inputs pass portability checks. FinQA, MedQA, BIG-Bench-Hard, WinoGrande, OfficeBench's selected authored example mail, TheAgentCompany and selected LegalBench/CoQA/QMSum material are now included with the recorded notices. CL-Bench's pinned README explicitly declares MIT but its referenced license file is absent; the evidence limitation remains documented.
 
-- **NaturalPlan:** data/materials CC-BY-4.0; software Apache-2.0, explicitly separated by the pinned README.
-- **TAT-QA:** dataset CC-BY-4.0; repository code MIT. Its data must not be relabeled MIT just because `LICENSE` covers software.
-- **SpreadsheetBench:** the pinned project README declares CC-BY-SA-4.0; retain attribution, share-alike obligations and the upstream workbook/evaluator provenance.
-- **MMLU-Pro:** HF data card declares MIT; GitHub code LICENSE is Apache-2.0. Both statements/notices are retained with their scopes.
-- **FinQA, CL-Bench, Tau2 and TheAgentCompany:** repository MIT declarations are recorded, while data/material scope remains under review for this publication. OfficeBench code Apache-2.0 does not establish redistribution rights for underlying mail. AppWorld has split/custom dataset licensing, separate from its public code license.
-- **QMSum:** the repository has an MIT notice; underlying meeting-material conditions remain under review here. RouterBench, LLMRouterBench and xRouteBench aggregate other benchmarks; no single wrapper/evaluator license is assumed to clear all embedded questions. LegalBench has source-specific task materials. AIME mirror tags do not establish original competition-problem rights.
-- **Missing/custom/research-limited sources:** metadata only. Their absence from data shards is not a statement that they are permanently undistributable. A future license-cleared edition can add them without changing this version.
+Only CoQA's literature/Wikipedia domains and QMSum's exact transcript-matched Academic/ICSI and Product/AMI records are cleared here. Other domains remain held. LegalBench's selected abercrombie/hearsay/diversity_1 rows each have explicit CC-BY-4.0 task declarations. These decisions do not license the entirety of those upstream collections.
 
-Retain original source attribution and applicable notices when reusing rows, including restrictions or share-alike requirements. Link to the upstream source and its license; indicate our normalization, phase construction, input-order repairs, annotation additions and publication projection as modifications. New loader/export code and new documentation are MIT; source-derived text and annotations retain the applicable upstream terms. Copies of standard licenses and available upstream notices are in [`licenses/`](licenses/). See [publisher metadata](docs/publisher-license-metadata.json) and [pinned data/code declarations](docs/pinned-data-license-evidence.json). This inventory does not grant rights that an upstream publisher did not possess.
+AppWorld's bundle-derived plaintext is excluded because the publisher requires encrypted redistribution. LLMRouterBench's author allows noncommercial academic use but did not establish a public-mirroring grant in the checked evidence. Other unresolved collection, embedded-text and original-problem rights are recorded individually; access to a download or MIT evaluator code is not treated as a data redistribution grant.
+
+| Source / upstream | Full local dataset | Included in this public release | Qualified matched | Data declaration | Review disposition |
+| --- | ---: | ---: | ---: | --- | --- |
+| [ag_news](https://huggingface.co/datasets/fancyzhx/ag_news) | 300 | 0 | 0 | [unknown](https://groups.di.unipi.it/~gulli/AG_corpus_of_news_articles.html) | unresolved_custom_corpus_terms |
+| [aime2025](https://huggingface.co/datasets/math-ai/aime25) | 30 | 0 | 0 | [apache-2.0](https://huggingface.co/datasets/math-ai/aime25) | unresolved_original_problem_rights |
+| [anli](https://huggingface.co/datasets/facebook/anli) | 300 | 300 | 9 | [cc-by-nc-4.0](https://github.com/facebookresearch/anli/blob/main/README.md) | cleared_with_conditions |
+| [appworld_completion_readiness](https://github.com/StonyBrookNLP/appworld) | 9 | 0 | 0 | [custom split licensing / dataset conditions require review](https://github.com/StonyBrookNLP/appworld#license) | known_encrypted_redistribution_requirement |
+| [arc_challenge](https://huggingface.co/datasets/allenai/ai2_arc) | 261 | 261 | 1 | [cc-by-sa-4.0](https://huggingface.co/datasets/allenai/ai2_arc) | publisher_declaration_retained |
+| [arc_crm_native_preflight](https://github.com/Arc-Computer/CL-Bench) | 56 | 56 | 1 | [mit](https://github.com/Arc-Computer/CL-Bench/blob/5bf1dc5b07dd941e30bbbfdee2bf03b8c7bb93c3/README.md) | cleared_with_conditions |
+| [arc_easy](https://huggingface.co/datasets/allenai/ai2_arc) | 300 | 300 | 0 | [cc-by-sa-4.0](https://huggingface.co/datasets/allenai/ai2_arc) | publisher_declaration_retained |
+| [banking77](https://huggingface.co/datasets/legacy-datasets/banking77) | 300 | 300 | 8 | [cc-by-4.0](https://huggingface.co/datasets/legacy-datasets/banking77) | publisher_declaration_retained |
+| [bbh](https://huggingface.co/datasets/lukaemon/bbh) | 149 | 149 | 0 | [mit](https://github.com/suzgunmirac/BIG-Bench-Hard/blob/main/LICENSE) | cleared_with_conditions |
+| [bfcl](https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard) | 2635 | 2635 | 125 | [apache-2.0](https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard) | publisher_declaration_retained |
+| [bigcodebench](https://huggingface.co/datasets/bigcode/bigcodebench) | 91 | 91 | 20 | [apache-2.0](https://huggingface.co/datasets/bigcode/bigcodebench) | publisher_declaration_retained |
+| [commonsense_qa](https://huggingface.co/datasets/tau/commonsense_qa) | 299 | 299 | 0 | [mit](https://huggingface.co/datasets/tau/commonsense_qa) | publisher_declaration_retained |
+| constructed_decision_checks_v1 | 108 | 108 | 8 | [cc-by-4.0](https://github.com/lmathia2/router-policy-dataset/blob/main/NOTICE.md) | original_collection_license_assigned |
+| [coqa](https://huggingface.co/datasets/stanfordnlp/coqa) | 300 | 106 | 0 | [cc-by-sa-4.0](https://github.com/stanfordnlp/coqa/blob/master/README.md) | cleared_with_conditions |
+| [finqa_official](https://github.com/czyssrs/FinQA) | 1970 | 1970 | 10 | [mit](https://github.com/czyssrs/FinQA/blob/0f16e2867befa6840783e58be38c9efb9229d742/LICENSE) | cleared_with_conditions |
+| [gdpval_financial_checkpoints](https://huggingface.co/datasets/openai/gdpval) | 1 | 0 | 0 | [not declared](https://huggingface.co/datasets/openai/gdpval) | unresolved_data_rights |
+| [gdpval_professional_checkpoints](https://huggingface.co/datasets/openai/gdpval) | 3 | 0 | 0 | [not declared](https://huggingface.co/datasets/openai/gdpval) | unresolved_data_rights |
+| [glaive_fc](https://huggingface.co/datasets/glaiveai/glaive-function-calling-v2) | 173 | 173 | 1 | [apache-2.0](https://huggingface.co/datasets/glaiveai/glaive-function-calling-v2) | publisher_declaration_retained |
+| [gsm8k](https://huggingface.co/datasets/openai/gsm8k) | 296 | 296 | 2 | [mit](https://huggingface.co/datasets/openai/gsm8k) | publisher_declaration_retained |
+| [gsm8k_arithmetic_recovery](https://huggingface.co/datasets/openai/gsm8k) | 125 | 125 | 1 | [mit](https://huggingface.co/datasets/openai/gsm8k) | publisher_declaration_retained |
+| [gsm8k_bounded_plan](https://huggingface.co/datasets/openai/gsm8k) | 76 | 76 | 1 | [mit](https://huggingface.co/datasets/openai/gsm8k) | publisher_declaration_retained |
+| [hellaswag](https://huggingface.co/datasets/Rowan/hellaswag) | 284 | 0 | 0 | [not declared](https://huggingface.co/datasets/Rowan/hellaswag) | unresolved_data_rights |
+| [hendrycks_math](https://huggingface.co/datasets/EleutherAI/hendrycks_math) | 220 | 220 | 0 | [mit](https://huggingface.co/datasets/EleutherAI/hendrycks_math) | publisher_declaration_retained |
+| [hotpotqa](https://huggingface.co/datasets/hotpotqa/hotpot_qa) | 10 | 10 | 0 | [cc-by-sa-4.0](https://github.com/hotpotqa/hotpot/blob/master/README.md) | cleared_with_conditions |
+| [humanevalplus](https://huggingface.co/datasets/evalplus/humanevalplus) | 163 | 163 | 35 | [apache-2.0](https://huggingface.co/datasets/evalplus/humanevalplus) | publisher_declaration_retained |
+| [ifbench](https://huggingface.co/datasets/allenai/IFBench_test) | 261 | 261 | 0 | [odc-by-1.0](https://github.com/allenai/IFBench/blob/main/README.md) | cleared_with_conditions |
+| [ifeval](https://huggingface.co/datasets/google/IFEval) | 532 | 532 | 0 | [apache-2.0](https://huggingface.co/datasets/google/IFEval) | publisher_declaration_retained |
+| [imdb](https://huggingface.co/datasets/stanfordnlp/imdb) | 299 | 0 | 0 | [other](https://ai.stanford.edu/~amaas/data/sentiment/) | unresolved_review_text_rights |
+| [legalbench](https://huggingface.co/datasets/nguha/legalbench) | 225 | 225 | 1 | [cc-by-4.0](https://github.com/HazyResearch/legalbench/blob/main/tasks/hearsay/README.md) | cleared_with_conditions |
+| [llmrouterbench](https://huggingface.co/datasets/NPULH/LLMRouterBench) | 12436 | 0 | 0 | [not declared](https://github.com/ynulihao/LLMRouterBench/issues/5#issuecomment-5424501508) | known_use_restriction_no_mirroring_grant |
+| [mbpp](https://huggingface.co/datasets/google-research-datasets/mbpp) | 286 | 286 | 39 | [cc-by-4.0](https://huggingface.co/datasets/google-research-datasets/mbpp) | publisher_declaration_retained |
+| [mbpp_coding_recovery](https://huggingface.co/datasets/google-research-datasets/mbpp) | 47 | 47 | 23 | [cc-by-4.0](https://huggingface.co/datasets/google-research-datasets/mbpp) | publisher_declaration_retained |
+| [medmcqa](https://huggingface.co/datasets/openlifescienceai/medmcqa) | 300 | 300 | 1 | [apache-2.0](https://huggingface.co/datasets/openlifescienceai/medmcqa) | publisher_declaration_retained |
+| [medqa](https://huggingface.co/datasets/openlifescienceai/medqa) | 300 | 300 | 1 | [mit](https://github.com/jind11/MedQA/blob/master/LICENSE) | cleared_with_conditions |
+| [mmlu_pro](https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro) | 298 | 298 | 0 | [mit](https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro) | publisher_declaration_retained |
+| [naturalplan_calendar](https://github.com/google-deepmind/natural-plan) | 3000 | 3000 | 23 | [cc-by-4.0](https://github.com/google-deepmind/natural-plan/blob/ca76db336072ff8931db43bc1ca8d381038cf073/README.md) | publisher_declaration_retained |
+| [naturalplan_meeting](https://github.com/google-deepmind/natural-plan) | 3000 | 3000 | 128 | [cc-by-4.0](https://github.com/google-deepmind/natural-plan/blob/ca76db336072ff8931db43bc1ca8d381038cf073/README.md) | publisher_declaration_retained |
+| [naturalplan_trip](https://github.com/google-deepmind/natural-plan) | 4800 | 4800 | 39 | [cc-by-4.0](https://github.com/google-deepmind/natural-plan/blob/ca76db336072ff8931db43bc1ca8d381038cf073/README.md) | publisher_declaration_retained |
+| [office_mail_evidence](https://github.com/zlwang-cs/OfficeBench) | 6 | 6 | 1 | [apache-2.0](https://github.com/zlwang-cs/OfficeBench/blob/b978b808667c32b52ce19a67ce1def1de9ae02b7/LICENSE) | cleared_with_conditions |
+| [paws](https://huggingface.co/datasets/google-research-datasets/paws) | 300 | 300 | 8 | [LicenseRef-Google-PAWS](https://github.com/google-research-datasets/paws/blob/master/LICENSE) | cleared_with_conditions |
+| [public_terminal_recovery_slice](https://github.com/harbor-framework/terminal-bench-2) | 5 | 5 | 1 | [apache-2.0](https://github.com/harbor-framework/terminal-bench-2/blob/2fd12b88aafdd04a52c298e3940bcb189f9766d6/LICENSE) | cleared_with_conditions |
+| [pubmedqa](https://huggingface.co/datasets/qiaojin/PubMedQA) | 300 | 300 | 1 | [mit](https://huggingface.co/datasets/qiaojin/PubMedQA) | publisher_declaration_retained |
+| [qasper_research_phase_extension](https://huggingface.co/datasets/allenai/qasper) | 2998 | 2998 | 64 | [cc-by-4.0](https://huggingface.co/datasets/allenai/qasper) | publisher_declaration_retained |
+| [qasper_research_planning](https://huggingface.co/datasets/allenai/qasper) | 1580 | 1580 | 82 | [cc-by-4.0](https://huggingface.co/datasets/allenai/qasper) | publisher_declaration_retained |
+| [qmsum_compaction](https://github.com/Yale-LILY/QMSum) | 394 | 334 | 62 | [MIT AND CC-BY-4.0](https://github.com/Yale-LILY/QMSum/blob/83d7768c1f2b4dfeb091385d3dc7e239b8e5bb7e/LICENSE) | cleared_selected_native_subsets |
+| [routerbench_items](https://huggingface.co/datasets/withmartian/routerbench) | 34128 | 0 | 0 | [not declared](https://huggingface.co/datasets/withmartian/routerbench) | unresolved_collection_data_rights |
+| [searchqa](https://github.com/mrqa/MRQA-Shared-Task-2019) | 16973 | 0 | 0 | [not established for data](https://github.com/mrqa/MRQA-Shared-Task-2019) | unresolved_embedded_source_rights |
+| [spider](https://huggingface.co/datasets/xlangai/spider) | 7705 | 7705 | 60 | [cc-by-sa-4.0](https://huggingface.co/datasets/xlangai/spider) | publisher_declaration_retained |
+| [spider_recovery](https://huggingface.co/datasets/xlangai/spider) | 117 | 117 | 16 | [cc-by-sa-4.0](https://huggingface.co/datasets/xlangai/spider) | publisher_declaration_retained |
+| [spreadsheetbench_verified](https://github.com/RUCKBReasoning/SpreadsheetBench) | 789 | 789 | 117 | [cc-by-sa-4.0](https://github.com/RUCKBReasoning/SpreadsheetBench/blob/49b73a94775fb489063f60ca1865e3a650079a79/README.md) | publisher_declaration_retained |
+| [sst2](https://huggingface.co/datasets/stanfordnlp/sst2) | 300 | 0 | 0 | [unknown](https://nlp.stanford.edu/sentiment/) | unresolved_review_text_rights |
+| [swe_verified_coding_gather](https://huggingface.co/datasets/princeton-nlp/SWE-bench_Verified) | 64 | 64 | 16 | [MIT AND LicenseRef-SWE-Upstream-Source-Notices](https://github.com/SWE-bench/SWE-bench/blob/main/LICENSE) | cleared_with_conditions |
+| [swe_verified_coding_planning](https://huggingface.co/datasets/princeton-nlp/SWE-bench_Verified) | 150 | 145 | 16 | [MIT AND LicenseRef-SWE-Upstream-Source-Notices](https://github.com/SWE-bench/SWE-bench/blob/main/LICENSE) | cleared_with_conditions |
+| [swegym_openhands_handoff](https://huggingface.co/datasets/SWE-Gym/OpenHands-Sampled-Trajectories) | 3 | 0 | 0 | [not declared](https://huggingface.co/datasets/SWE-Gym/OpenHands-Sampled-Trajectories) | unresolved_external_trajectory_license |
+| synthetic | 6 | 6 | 0 | [cc-by-4.0](https://github.com/lmathia2/router-policy-dataset/blob/main/NOTICE.md) | original_collection_license_assigned |
+| [tatqa_checkpoint_proposal](https://github.com/NExTplusplus/TAT-QA) | 2596 | 2596 | 34 | [cc-by-4.0](https://github.com/NExTplusplus/TAT-QA/blob/870accc41953dcde885aabeb963d94aabdc0fbc3/README.md) | publisher_declaration_retained |
+| [tatqa_native](https://github.com/NExTplusplus/TAT-QA) | 12854 | 12854 | 40 | [cc-by-4.0](https://github.com/NExTplusplus/TAT-QA/blob/870accc41953dcde885aabeb963d94aabdc0fbc3/README.md) | publisher_declaration_retained |
+| [tau2_cancellation_checkpoint](https://github.com/sierra-research/tau2-bench) | 24 | 24 | 3 | [mit](https://github.com/sierra-research/tau2-bench/blob/c06b07dd7c4d4ec61ba6ff9bcdf0b15dd7ef36d4/LICENSE) | cleared_with_conditions |
+| [tau2_multi_operation_checkpoint](https://github.com/sierra-research/tau2-bench) | 42 | 42 | 8 | [mit](https://github.com/sierra-research/tau2-bench/blob/c06b07dd7c4d4ec61ba6ff9bcdf0b15dd7ef36d4/LICENSE) | cleared_with_conditions |
+| [terminal_bench_calendar_checkpoints](https://github.com/harbor-framework/terminal-bench-2) | 3 | 3 | 1 | [apache-2.0](https://github.com/harbor-framework/terminal-bench-2/blob/2fd12b88aafdd04a52c298e3940bcb189f9766d6/LICENSE) | cleared_with_conditions |
+| [terminal_bench_regex_checkpoints](https://github.com/harbor-framework/terminal-bench-2) | 2 | 2 | 1 | [apache-2.0](https://github.com/harbor-framework/terminal-bench-2/blob/2fd12b88aafdd04a52c298e3940bcb189f9766d6/LICENSE) | cleared_with_conditions |
+| [theagentcompany](https://github.com/TheAgentCompany/TheAgentCompany) | 9 | 9 | 3 | [mit](https://github.com/TheAgentCompany/TheAgentCompany/blob/main/LICENSE) | cleared_with_conditions |
+| [trivia_qa](https://huggingface.co/datasets/mandarjoshi/trivia_qa) | 159 | 0 | 0 | [not declared](https://nlp.cs.washington.edu/triviaqa/) | known_third_party_rights_not_granted |
+| [truthful_qa](https://huggingface.co/datasets/truthfulqa/truthful_qa) | 300 | 300 | 41 | [apache-2.0](https://huggingface.co/datasets/truthfulqa/truthful_qa) | publisher_declaration_retained |
+| [winogrande](https://huggingface.co/datasets/allenai/winogrande) | 285 | 285 | 1 | [apache-2.0](https://github.com/allenai/winogrande/blob/master/LICENSE) | cleared_with_conditions |
+| [xroutebench](https://huggingface.co/datasets/ulab-ai/xRouteBench) | 8429 | 0 | 0 | [not declared](https://huggingface.co/datasets/ulab-ai/xRouteBench/blob/main/README.md) | unresolved_collection_data_rights |
+
+Retain source attribution, original copyright/permission notices, share-alike/noncommercial conditions where applicable, and identify normalization, constructed phases and annotations as modifications. New loader/export code and documentation are MIT. Original constructed/synthetic content is assigned CC-BY-4.0 in NOTICE.md; this does not relicense third-party source text.
 
 ## Limitations and versioning
 
-This is an offline checkpoint dataset. Sparse/absent public office, CRM, terminal and some perception/enterprise families do not support domain-wide claims. Most rows are produce-stage tasks. The public cohort is conditional on annotation quality, licensing and portability, not an unbiased reproduction of the internal 1,803 panel. Public benchmark origins do not establish freedom from pretraining contamination.
+This is an offline checkpoint dataset. Sparse public office, CRM and terminal examples and absent perception coverage do not support domain-wide claims. Most rows are produce-stage tasks. The public cohort is conditional on annotation quality, licensing and portability, not an unbiased reproduction of the internal 1,803 panel. Public benchmark origins do not establish freedom from pretraining contamination.
 
 Full-visible-context annotations do not establish hidden/unseen-context generalization. Model context/modality/tool eligibility is candidate-specific. No actual provider cache hits, TTLs, billed prices, online extractor quality, router latency, task completion cost or powered noninferiority result is established by these files. Rate cards and programmatically generated cache scenarios are external inputs. Missing/disputed worker grades remain unknown.
 
-This edition lives in `data/releases/2026.11.27/` and is pinned by its file manifest and Git tag. Future corrections get a new version and new data paths; published editions and older repositories are not overwritten. See [version policy](docs/VERSIONING.md). `scripts/export_public.py` reproduces the publication projection from the hash-bound normalized parent and qualified views; it is not a complete raw-source downloader or a replacement for the original native qualification environment. Readers need only the public files and the loader.
+This edition lives in `data/releases/2026.11.27.1/` and is pinned by its file manifest and Git tag. Future corrections get a new version and new data paths; published editions and older repositories are not overwritten. See [version policy](docs/VERSIONING.md). `scripts/export_public.py` reproduces the publication projection from the hash-bound normalized parent and qualified views; it is not a complete raw-source downloader or a replacement for the original native qualification environment. Readers need only the public files and the loader.
 
 ## Citation
 
@@ -192,9 +232,9 @@ Please cite the original datasets and papers linked in the source inventory, in 
 ```bibtex
 @misc{router_policy_dataset_2026_11_27,
   author = {lmathia2},
-  title = {Router Policy Dataset: Version 2026.11.27},
+  title = {Router Policy Dataset: Version 2026.11.27.1},
   year = {2026},
   howpublished = {\url{https://github.com/lmathia2/router-policy-dataset}},
-  note = {Version 2026.11.27; per-source licenses and publication subset documented in the dataset card}
+  note = {Version 2026.11.27.1; per-source licenses and publication subset documented in the dataset card}
 }
 ```

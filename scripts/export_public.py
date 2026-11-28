@@ -14,9 +14,10 @@ import sys
 
 import pyarrow as pa
 import pyarrow.parquet as pq
-from source_policy import policy
+from source_policy import policy, row_is_allowed
+from source_stats import write_statistics
 
-VERSION = '2026.11.27'
+VERSION = '2026.11.27.1'
 HOST_PATH = re.compile(r'/Users/|/private/var/|/var/folders/|[A-Za-z]:\\Users\\')
 TEXT_FIELDS = '''dataset_version example_id source source_url source_license source_task_id task_group_id
 native_task_identity evaluation_split source_split task_family phase phase_provenance
@@ -98,8 +99,8 @@ def main():
     for track, rows in all_rows.items():
         for original in rows:
             rule = source_rules[original['source']]
-            if not rule['public_data_allowed']:
-                withheld[(original['source'], 'data_license_or_scope_pending')] += 1
+            if not row_is_allowed(original, rule):
+                withheld[(original['source'], rule['review_status'] if not rule['public_data_allowed'] else 'uncleared_native_subset')] += 1
                 continue
             eid = original['example_id']
             r = panel.get(eid, original)
@@ -175,6 +176,7 @@ def main():
     if any(len(v) != 1 for v in worlds.values()):
         raise ValueError('Public source world crosses evaluation splits')
     counts = {track: write_track(out, track, rows) for track, rows in published.items()}
+    write_statistics(out, published, source_rules)
     metadata = []
     for eid, r in coverage.items():
         metadata.append(dict(case_sha256=opaque(eid), example_id=eid if eid in public_ids else None,
@@ -189,7 +191,7 @@ def main():
             publication_status='included' if n else 'metadata_only',
             observed_declaration_not_a_blanket_relicense=True))
     write_json(out / 'sources.json', source_list)
-    summary = dict(dataset_version=VERSION, edition='new publication projection; original releases preserved',
+    summary = dict(dataset_version=VERSION, edition='expanded license-reviewed publication; original edition preserved',
         internal_catalogue_cases=124764, public_main_cases=len(published['main']),
         public_auxiliary_cases=len(published['auxiliary']), public_total_cases=len(ready),
         public_matched_cases=len(published['matched']), public_matched_worlds=len({r['task_group_id'] for r in published['matched']}),
@@ -201,9 +203,9 @@ def main():
         public_matched_families=dict(sorted(Counter(r['task_family'] for r in published['matched']).items())),
         public_matched_phases=dict(sorted(Counter(r['phase'] for r in published['matched']).items())),
         withheld=[dict(source=s, reason=reason, cases=n) for (s, reason), n in sorted(withheld.items())],
-        original_held_sources_not_republished=True, no_worker_responses_in_public_export=True,
+        uncleared_source_content_not_republished=True, no_worker_responses_in_public_export=True,
         candidate_roster_and_rate_card_external=True, cache_scenarios_simulated_externally=True,
-        frozen_public_subset_selection='data-license declaration/scope and portable source input only; no worker outcomes used',
+        frozen_public_subset_selection='recorded source/subset license review and portable source input only; no worker outcomes used',
         all_public_eight_views_match_original_frozen_hashes=True)
     write_json(out / 'summary.json', summary)
     write_json(out / 'schema.json', dict(fields=[dict(name=f.name, type=str(f.type)) for f in SCHEMA],
@@ -214,6 +216,8 @@ def main():
         parent_catalogue_sha256=digest(a.catalogue / 'cases.parquet'), parent_panel_sha256=digest(a.panel / 'cases.parquet'),
         parent_cohort_manifest_sha256=digest(a.cohort / 'manifest.json'),
         exporter_sha256=digest(Path(__file__)), source_policy_sha256=digest(Path(__file__).with_name('source_policy.py')),
+        license_review_sha256=digest(a.repo / 'docs/license-review.json'),
+        source_statistics_sha256=digest(Path(__file__).with_name('source_stats.py')),
         files_sha256={str(f.relative_to(out)): digest(f) for f in sorted(out.rglob('*')) if f.is_file()})
     write_json(out / 'manifest.json', manifest)
     print(json.dumps({k: v for k, v in summary.items() if k != 'withheld'}, indent=2))

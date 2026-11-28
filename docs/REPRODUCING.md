@@ -19,10 +19,12 @@ The exporter:
 
 1. Reads the immutable normalized parent and qualified cohort; never edits them.
 2. Inventories every original source and its publication decision.
-3. Selects declared-license sources; holds custom, unclear or mixed-scope content and tasks with host-specific paths.
+3. Selects source/subset content covered by the recorded publisher license review; holds uncleared domains/content and tasks with host-specific paths.
 4. Preserves exact original worker input strings/hashes; exports native reference contracts and flags external grader assets.
 5. Extracts source-only annotation values without private collection receipts; reconstructs eight qualified views and checks each against its frozen source-view hash.
 6. Replaces source-component/task identifiers with deterministic SHA256 aliases; verifies no component crosses splits and no task appears more than three times.
 7. Exports self-contained Parquet shards, all-panel disposition metadata, source licenses, counts, schema and content hashes. No provider/account calls occur.
 
 Model/effort responses and native runtime assets are not silently fabricated. Grading requires each source's declared contract and, where needed, the external runtime/asset. Prices and simulated cache policies remain separate evaluation inputs.
+
+Version 2026.11.27.1 uses `docs/license-review.json` as the explicit publication policy; CoQA is domain-filtered and QMSum is limited to exact transcript-matched Academic/Product records. The selected LegalBench configurations are recorded in `docs/legalbench-case-subsets.json`. SWE repository notices are bundled per pinned instance/commit. The policy and statistics implementation hashes are in the edition manifest. `source-counts.*` and `upstream-counts.*` are generated inside the export from the actual published rows, not estimated from source inventory totals.

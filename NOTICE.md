@@ -35,3 +35,20 @@ There is no blanket MIT license on the data. Retain per-source attribution, lice
 | tatqa_checkpoint_proposal | https://github.com/NExTplusplus/TAT-QA | cc-by-4.0 | Normalization and annotation/publication projection; see card |
 | tatqa_native | https://github.com/NExTplusplus/TAT-QA | cc-by-4.0 | Normalization and annotation/publication projection; see card |
 | truthful_qa | https://huggingface.co/datasets/truthfulqa/truthful_qa | apache-2.0 | Normalization and annotation/publication projection; see card |
+
+
+## Expanded edition 2026.11.27.1
+
+Original benchmark-authored `constructed_decision_checks_v1` and `synthetic` content is made available by lmathia2 under CC-BY-4.0. Attribute this collection and indicate modifications. This assignment does not relicense third-party source content.
+
+ANLI rows are CC-BY-NC-4.0 and are limited to noncommercial use. Filter out `source == "anli"` when that license does not suit your use. Inclusion in this mixed-license collection does not grant commercial use.
+
+PAWS-Wiki uses the original Google permissive dataset notice in `licenses/paws-license.txt`; no PAWS-QQP content is included. IFBench data retains ODC-BY-1.0 and the publisher's stated research/education context and Responsible Use Guidelines; third-party model-output terms are separate and no candidate responses are distributed here.
+
+SWE-bench metadata is MIT. Embedded repository source excerpts retain their individual upstream licenses and copyrights. See `licenses/swe-source-notices.json` for every selected instance, pinned base commit, original license paths and full original notices. These include Pylint GPL terms; do not treat all coding snippets as MIT. Copyright notices already present in source excerpts are preserved.
+
+QMSum's selected Academic/ICSI and Product/AMI transcripts retain CC-BY-4.0 attribution to the original corpus creators (ICSI Meeting Corpus; AMI Meeting Corpus). QMSum benchmark annotations retain the Yale-LILY MIT notice. Parliamentary/Committee transcripts are excluded in this edition. CoQA literature and Wikipedia content retains CC-BY-SA-4.0; its other passage domains are excluded.
+
+Tau2 task material retains Sierra Research's MIT notice. Terminal-Bench authored checkpoint/task material retains Apache-2.0. FinQA, MedQA, BIG-Bench-Hard and TheAgentCompany retain their original MIT notices in `licenses/`. OfficeBench selected example emails and WinoGrande retain Apache-2.0. HotpotQA retains CC-BY-SA-4.0. CL-Bench's pinned README declares MIT, although its referenced license file is absent at that revision; this evidence limitation is recorded explicitly. No right is granted over separate third-party runtime software or assets.
+
+All source-specific decisions and evidence are recorded in `docs/license-review.json`. This review records publisher grants and unresolved restrictions; it cannot grant rights on a publisher's behalf.

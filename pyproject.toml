@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "router-policy-dataset"
-version = "2026.11.27"
+version = "2026.11.27.1"
 description = "Versioned checkpoint data for offline model and reasoning-effort routing research"
 requires-python = ">=3.10"
 dependencies = ["pyarrow>=15"]

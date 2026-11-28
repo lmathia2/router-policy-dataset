@@ -1,0 +1,1338 @@
+{
+  "qmsum_compaction/d1dc9b6365f4640aa123/train-0": {
+    "domain": "Product",
+    "transcript_sha256": "aa6c800a84d961b456ebeabb311f33ffb00d73bffbbe9d8cf197798f67bcf8a3"
+  },
+  "qmsum_compaction/d1dc9b6365f4640aa123/train-1": {
+    "domain": "Product",
+    "transcript_sha256": "aa6c800a84d961b456ebeabb311f33ffb00d73bffbbe9d8cf197798f67bcf8a3"
+  },
+  "qmsum_compaction/0c04025a266f289130c0/train-7": {
+    "domain": "Product",
+    "transcript_sha256": "df324d23a098ce7f547805bcd7618c1c59ebe6b8c04d7db89e5c5ece89698544"
+  },
+  "qmsum_compaction/0c04025a266f289130c0/train-8": {
+    "domain": "Product",
+    "transcript_sha256": "df324d23a098ce7f547805bcd7618c1c59ebe6b8c04d7db89e5c5ece89698544"
+  },
+  "qmsum_compaction/c2cee77bbb8c50522097/train-27": {
+    "domain": "Academic",
+    "transcript_sha256": "410b1abf05eb595c2f1156540b1a0ac28d6c268c638e203209cf5fd47413be88"
+  },
+  "qmsum_compaction/c2cee77bbb8c50522097/train-28": {
+    "domain": "Academic",
+    "transcript_sha256": "410b1abf05eb595c2f1156540b1a0ac28d6c268c638e203209cf5fd47413be88"
+  },
+  "qmsum_compaction/b7c56f12c143b1a7686c/train-34": {
+    "domain": "Product",
+    "transcript_sha256": "cf9807bed5399e0b064831a93a984d9715626073163b8fa14f960fff1b0bbe44"
+  },
+  "qmsum_compaction/b7c56f12c143b1a7686c/train-35": {
+    "domain": "Product",
+    "transcript_sha256": "cf9807bed5399e0b064831a93a984d9715626073163b8fa14f960fff1b0bbe44"
+  },
+  "qmsum_compaction/d2b051866ed5933de77e/train-41": {
+    "domain": "Product",
+    "transcript_sha256": "538772478cb6aa61c386b3546896e6bc42877a3bd5fae026b5a900b06bdbad4e"
+  },
+  "qmsum_compaction/d2b051866ed5933de77e/train-42": {
+    "domain": "Product",
+    "transcript_sha256": "538772478cb6aa61c386b3546896e6bc42877a3bd5fae026b5a900b06bdbad4e"
+  },
+  "qmsum_compaction/c565dc62853f27a58fd2/train-48": {
+    "domain": "Product",
+    "transcript_sha256": "e525bd171c879c6d00b6f2a9488bcb617a72c3f72b93b1a7a48f86eecf17c3f3"
+  },
+  "qmsum_compaction/c565dc62853f27a58fd2/train-49": {
+    "domain": "Product",
+    "transcript_sha256": "e525bd171c879c6d00b6f2a9488bcb617a72c3f72b93b1a7a48f86eecf17c3f3"
+  },
+  "qmsum_compaction/61a3803f717b3bf8d104/train-55": {
+    "domain": "Product",
+    "transcript_sha256": "448f892683014b177439159ee9915f929eee18a7078c45581303970efcf8d05e"
+  },
+  "qmsum_compaction/61a3803f717b3bf8d104/train-56": {
+    "domain": "Product",
+    "transcript_sha256": "448f892683014b177439159ee9915f929eee18a7078c45581303970efcf8d05e"
+  },
+  "qmsum_compaction/21e64ab29e1997fd3780/train-61": {
+    "domain": "Academic",
+    "transcript_sha256": "678e3934b3012e10772f9f3bb2c3dd573ee870aa53845cef950090b41399ed81"
+  },
+  "qmsum_compaction/21e64ab29e1997fd3780/train-62": {
+    "domain": "Academic",
+    "transcript_sha256": "678e3934b3012e10772f9f3bb2c3dd573ee870aa53845cef950090b41399ed81"
+  },
+  "qmsum_compaction/d959d2d22e7952e9922b/train-68": {
+    "domain": "Product",
+    "transcript_sha256": "da2bcb9d9931b9e6ff8c4e0f8bd786f90ddc4c2af0f1bb02b7c55c2d060f911c"
+  },
+  "qmsum_compaction/d959d2d22e7952e9922b/train-69": {
+    "domain": "Product",
+    "transcript_sha256": "da2bcb9d9931b9e6ff8c4e0f8bd786f90ddc4c2af0f1bb02b7c55c2d060f911c"
+  },
+  "qmsum_compaction/b493e86adbaabb2b5238/train-88": {
+    "domain": "Academic",
+    "transcript_sha256": "1b27b09805209c53e478e808c070993443a585b3883adaa040f32cb68d796470"
+  },
+  "qmsum_compaction/b493e86adbaabb2b5238/train-89": {
+    "domain": "Academic",
+    "transcript_sha256": "1b27b09805209c53e478e808c070993443a585b3883adaa040f32cb68d796470"
+  },
+  "qmsum_compaction/f2cfcc8d7fc08859b5eb/train-93": {
+    "domain": "Product",
+    "transcript_sha256": "9e803a75ecbce53bdd5ce4a4af2ade6a0275617dafd3fb900b915fbe1dd3d48e"
+  },
+  "qmsum_compaction/f2cfcc8d7fc08859b5eb/train-94": {
+    "domain": "Product",
+    "transcript_sha256": "9e803a75ecbce53bdd5ce4a4af2ade6a0275617dafd3fb900b915fbe1dd3d48e"
+  },
+  "qmsum_compaction/80dc7602f5354497ff5e/train-100": {
+    "domain": "Product",
+    "transcript_sha256": "b2cb2d015963a7a8517de56d66e621404c0b695607f8d82062994ac276cd6965"
+  },
+  "qmsum_compaction/80dc7602f5354497ff5e/train-101": {
+    "domain": "Product",
+    "transcript_sha256": "b2cb2d015963a7a8517de56d66e621404c0b695607f8d82062994ac276cd6965"
+  },
+  "qmsum_compaction/9412c644ba97445a577b/train-107": {
+    "domain": "Product",
+    "transcript_sha256": "4834df70e2637d13426fefea20175cec5a45953f93346a8f0aac7d1d122e355a"
+  },
+  "qmsum_compaction/9412c644ba97445a577b/train-108": {
+    "domain": "Product",
+    "transcript_sha256": "4834df70e2637d13426fefea20175cec5a45953f93346a8f0aac7d1d122e355a"
+  },
+  "qmsum_compaction/6582776dd2873b2d64a1/train-114": {
+    "domain": "Product",
+    "transcript_sha256": "0070f5abdcadbdc36d43cb113f5d660db5cac52a2691ce8fb7e5cef2097f69bc"
+  },
+  "qmsum_compaction/6582776dd2873b2d64a1/train-115": {
+    "domain": "Product",
+    "transcript_sha256": "0070f5abdcadbdc36d43cb113f5d660db5cac52a2691ce8fb7e5cef2097f69bc"
+  },
+  "qmsum_compaction/949de5db4ec49f114857/train-121": {
+    "domain": "Product",
+    "transcript_sha256": "a190d84b1fe724d90aeae8d65d533e418087bbf18a85aca935d1b9b6b1324a6d"
+  },
+  "qmsum_compaction/949de5db4ec49f114857/train-122": {
+    "domain": "Product",
+    "transcript_sha256": "a190d84b1fe724d90aeae8d65d533e418087bbf18a85aca935d1b9b6b1324a6d"
+  },
+  "qmsum_compaction/aa7cb4addcc4adbea6e5/train-141": {
+    "domain": "Product",
+    "transcript_sha256": "89b9cdbc3b5bf2d00b00d5568237d4e08c667a7c875b4312fa582d9335b16e79"
+  },
+  "qmsum_compaction/aa7cb4addcc4adbea6e5/train-142": {
+    "domain": "Product",
+    "transcript_sha256": "89b9cdbc3b5bf2d00b00d5568237d4e08c667a7c875b4312fa582d9335b16e79"
+  },
+  "qmsum_compaction/ea5811c5ec6a04124676/train-148": {
+    "domain": "Product",
+    "transcript_sha256": "1a110d306c85a335588b37c3d42c926b8d37f341e08eaf65fdec767b8d6e438e"
+  },
+  "qmsum_compaction/ea5811c5ec6a04124676/train-149": {
+    "domain": "Product",
+    "transcript_sha256": "1a110d306c85a335588b37c3d42c926b8d37f341e08eaf65fdec767b8d6e438e"
+  },
+  "qmsum_compaction/748ef5e88635373199cd/train-161": {
+    "domain": "Academic",
+    "transcript_sha256": "dee9aa91a116149dd3ed703a8c9ce1a0d6935dcea1e724a3319eae7f55f194c1"
+  },
+  "qmsum_compaction/748ef5e88635373199cd/train-162": {
+    "domain": "Academic",
+    "transcript_sha256": "dee9aa91a116149dd3ed703a8c9ce1a0d6935dcea1e724a3319eae7f55f194c1"
+  },
+  "qmsum_compaction/a6a078e216ad19f4e920/train-168": {
+    "domain": "Product",
+    "transcript_sha256": "70701e33b5d9d01c802b10a5ecbf3cbc67536d2606fc33a5feb563a6d792e2d6"
+  },
+  "qmsum_compaction/a6a078e216ad19f4e920/train-169": {
+    "domain": "Product",
+    "transcript_sha256": "70701e33b5d9d01c802b10a5ecbf3cbc67536d2606fc33a5feb563a6d792e2d6"
+  },
+  "qmsum_compaction/5fc6fbb612b0d06d69ca/train-175": {
+    "domain": "Academic",
+    "transcript_sha256": "0f72154d7a6d0c8f141c0efba7b69d92c21ccc89aecebcdf01fde64fd99b24f9"
+  },
+  "qmsum_compaction/5fc6fbb612b0d06d69ca/train-176": {
+    "domain": "Academic",
+    "transcript_sha256": "0f72154d7a6d0c8f141c0efba7b69d92c21ccc89aecebcdf01fde64fd99b24f9"
+  },
+  "qmsum_compaction/560178a36849879a70cd/train-182": {
+    "domain": "Product",
+    "transcript_sha256": "d6b041aea6a20eaa0d761e6f1e04913e85a3bf7d68e626a271ff14dbecedadd1"
+  },
+  "qmsum_compaction/560178a36849879a70cd/train-183": {
+    "domain": "Product",
+    "transcript_sha256": "d6b041aea6a20eaa0d761e6f1e04913e85a3bf7d68e626a271ff14dbecedadd1"
+  },
+  "qmsum_compaction/cb10aeaba698a35ef6bc/train-189": {
+    "domain": "Academic",
+    "transcript_sha256": "a906bf922b18338aea444ab2684634f6ff15edf7e6210b09f19bbe0ad93749fe"
+  },
+  "qmsum_compaction/cb10aeaba698a35ef6bc/train-190": {
+    "domain": "Academic",
+    "transcript_sha256": "a906bf922b18338aea444ab2684634f6ff15edf7e6210b09f19bbe0ad93749fe"
+  },
+  "qmsum_compaction/02d84db7559a0003ed28/train-194": {
+    "domain": "Product",
+    "transcript_sha256": "65b77043562698c31c3768182294f64c02f61bd1c3502bad1fc57e3c926612a7"
+  },
+  "qmsum_compaction/02d84db7559a0003ed28/train-195": {
+    "domain": "Product",
+    "transcript_sha256": "65b77043562698c31c3768182294f64c02f61bd1c3502bad1fc57e3c926612a7"
+  },
+  "qmsum_compaction/d43ff58c7c3bd2a64501/train-201": {
+    "domain": "Product",
+    "transcript_sha256": "037a65a9b4b4f1f0103f52e735e4551a04e3678987b688eeda032a0e94132539"
+  },
+  "qmsum_compaction/d43ff58c7c3bd2a64501/train-202": {
+    "domain": "Product",
+    "transcript_sha256": "037a65a9b4b4f1f0103f52e735e4551a04e3678987b688eeda032a0e94132539"
+  },
+  "qmsum_compaction/a25f78c4b7faea60cc76/train-208": {
+    "domain": "Product",
+    "transcript_sha256": "506e807b56ca4f532a4ebf7ed16b00099914f3aa682124a5ec95dd4557d07e50"
+  },
+  "qmsum_compaction/a25f78c4b7faea60cc76/train-209": {
+    "domain": "Product",
+    "transcript_sha256": "506e807b56ca4f532a4ebf7ed16b00099914f3aa682124a5ec95dd4557d07e50"
+  },
+  "qmsum_compaction/9eec61ec12b512bf9be7/train-215": {
+    "domain": "Product",
+    "transcript_sha256": "384da63eab69145e26b1ae22df2381bfb25ee4f1c49f104e402a5a918761bd49"
+  },
+  "qmsum_compaction/9eec61ec12b512bf9be7/train-216": {
+    "domain": "Product",
+    "transcript_sha256": "384da63eab69145e26b1ae22df2381bfb25ee4f1c49f104e402a5a918761bd49"
+  },
+  "qmsum_compaction/28df707157752c6ee697/train-222": {
+    "domain": "Product",
+    "transcript_sha256": "d9cf22a805291e0eecea2e9daa33ca2ceda0c7c03853335fb42975bf2cbd73e5"
+  },
+  "qmsum_compaction/28df707157752c6ee697/train-223": {
+    "domain": "Product",
+    "transcript_sha256": "d9cf22a805291e0eecea2e9daa33ca2ceda0c7c03853335fb42975bf2cbd73e5"
+  },
+  "qmsum_compaction/ca7b7a6527ef56ff296e/train-228": {
+    "domain": "Product",
+    "transcript_sha256": "06950874a33c7d579632c3861068252a0ad743b95f57fd6a829c64f523db0cc8"
+  },
+  "qmsum_compaction/ca7b7a6527ef56ff296e/train-229": {
+    "domain": "Product",
+    "transcript_sha256": "06950874a33c7d579632c3861068252a0ad743b95f57fd6a829c64f523db0cc8"
+  },
+  "qmsum_compaction/80c249e90c20ad116ad6/train-235": {
+    "domain": "Product",
+    "transcript_sha256": "d1aaef0c855771f26bfafafc3d1c59d4a4d354c121018575e8f38622676ef1cc"
+  },
+  "qmsum_compaction/80c249e90c20ad116ad6/train-236": {
+    "domain": "Product",
+    "transcript_sha256": "d1aaef0c855771f26bfafafc3d1c59d4a4d354c121018575e8f38622676ef1cc"
+  },
+  "qmsum_compaction/83d2bbda202c76f4cd6a/train-242": {
+    "domain": "Product",
+    "transcript_sha256": "7c5857ca0ab90c318527d4d84ad0363a2b17c431fc529d1c7c4a605c3ce6afe5"
+  },
+  "qmsum_compaction/83d2bbda202c76f4cd6a/train-243": {
+    "domain": "Product",
+    "transcript_sha256": "7c5857ca0ab90c318527d4d84ad0363a2b17c431fc529d1c7c4a605c3ce6afe5"
+  },
+  "qmsum_compaction/71f6efbb4ccb60924fea/train-249": {
+    "domain": "Product",
+    "transcript_sha256": "8bdba17c424566f4f60b508fc86bcbd3e72c787fae011a2206d80ba49d48b5c8"
+  },
+  "qmsum_compaction/71f6efbb4ccb60924fea/train-250": {
+    "domain": "Product",
+    "transcript_sha256": "8bdba17c424566f4f60b508fc86bcbd3e72c787fae011a2206d80ba49d48b5c8"
+  },
+  "qmsum_compaction/f65b161a1657378199c4/train-256": {
+    "domain": "Product",
+    "transcript_sha256": "c5d428232faed6194387d46662968741ce76ca3f8376bdcc577c437a30669ee4"
+  },
+  "qmsum_compaction/f65b161a1657378199c4/train-257": {
+    "domain": "Product",
+    "transcript_sha256": "c5d428232faed6194387d46662968741ce76ca3f8376bdcc577c437a30669ee4"
+  },
+  "qmsum_compaction/5837f0ffb080027d985e/train-263": {
+    "domain": "Product",
+    "transcript_sha256": "3c45bdfd6716676afc9e3bc9e0fb6113a787f666a894fbcf3107a40d32ede297"
+  },
+  "qmsum_compaction/5837f0ffb080027d985e/train-264": {
+    "domain": "Product",
+    "transcript_sha256": "3c45bdfd6716676afc9e3bc9e0fb6113a787f666a894fbcf3107a40d32ede297"
+  },
+  "qmsum_compaction/439dc42346db414a6f8d/train-270": {
+    "domain": "Product",
+    "transcript_sha256": "0efb1ccc9d1e7ba50d22794eec0f314ba8b08c2f4f13897e9f4d2c0523f8c3d0"
+  },
+  "qmsum_compaction/439dc42346db414a6f8d/train-271": {
+    "domain": "Product",
+    "transcript_sha256": "0efb1ccc9d1e7ba50d22794eec0f314ba8b08c2f4f13897e9f4d2c0523f8c3d0"
+  },
+  "qmsum_compaction/ea0dbe618b1f33aa1487/train-277": {
+    "domain": "Academic",
+    "transcript_sha256": "b4bfc48f08b460518b74bbb52568adb5f7d062c9f2ab6367b555862b30b03b76"
+  },
+  "qmsum_compaction/ea0dbe618b1f33aa1487/train-278": {
+    "domain": "Academic",
+    "transcript_sha256": "b4bfc48f08b460518b74bbb52568adb5f7d062c9f2ab6367b555862b30b03b76"
+  },
+  "qmsum_compaction/450d004f5a9d3e8ae123/train-284": {
+    "domain": "Product",
+    "transcript_sha256": "ff345b92a57d5fe80456e855a560577c2f227769fd59e0f563e5381e14c31243"
+  },
+  "qmsum_compaction/450d004f5a9d3e8ae123/train-285": {
+    "domain": "Product",
+    "transcript_sha256": "ff345b92a57d5fe80456e855a560577c2f227769fd59e0f563e5381e14c31243"
+  },
+  "qmsum_compaction/59a1b4d45ad45b78616c/train-293": {
+    "domain": "Product",
+    "transcript_sha256": "345cfb3535dbaae38d4402408e3a8175178985d719e95e5e9372f6f7149dbc3e"
+  },
+  "qmsum_compaction/59a1b4d45ad45b78616c/train-294": {
+    "domain": "Product",
+    "transcript_sha256": "345cfb3535dbaae38d4402408e3a8175178985d719e95e5e9372f6f7149dbc3e"
+  },
+  "qmsum_compaction/90a5ce0921b3dd43755c/train-299": {
+    "domain": "Product",
+    "transcript_sha256": "2fe11990f6535b9d80b62c2d5bd2bebbe057af9793a346bb0ef70af1b95bd532"
+  },
+  "qmsum_compaction/90a5ce0921b3dd43755c/train-300": {
+    "domain": "Product",
+    "transcript_sha256": "2fe11990f6535b9d80b62c2d5bd2bebbe057af9793a346bb0ef70af1b95bd532"
+  },
+  "qmsum_compaction/5961929a82680d863bcc/train-306": {
+    "domain": "Product",
+    "transcript_sha256": "04a329570b7af43d8635c367553c0478452ca84dc7a885ba27f6050e4ebe76c1"
+  },
+  "qmsum_compaction/5961929a82680d863bcc/train-307": {
+    "domain": "Product",
+    "transcript_sha256": "04a329570b7af43d8635c367553c0478452ca84dc7a885ba27f6050e4ebe76c1"
+  },
+  "qmsum_compaction/c9eba2d2aea1a2ddc22e/train-312": {
+    "domain": "Product",
+    "transcript_sha256": "6da03dbb642b71822c7b046b6a7d40bad3f0b81088e9a0c34c862b9da247651a"
+  },
+  "qmsum_compaction/c9eba2d2aea1a2ddc22e/train-313": {
+    "domain": "Product",
+    "transcript_sha256": "6da03dbb642b71822c7b046b6a7d40bad3f0b81088e9a0c34c862b9da247651a"
+  },
+  "qmsum_compaction/d38bb2d3bd3a31f6188d/train-333": {
+    "domain": "Academic",
+    "transcript_sha256": "14c67fc6907991614df50785afd8e673f8457314100e641ee9be0e36a6291674"
+  },
+  "qmsum_compaction/d38bb2d3bd3a31f6188d/train-334": {
+    "domain": "Academic",
+    "transcript_sha256": "14c67fc6907991614df50785afd8e673f8457314100e641ee9be0e36a6291674"
+  },
+  "qmsum_compaction/981f1192a7a61073f58c/train-337": {
+    "domain": "Product",
+    "transcript_sha256": "5543bcfbe4853806ca0b252e61ffafe661a4b597c23382ee233caee34cb97cd0"
+  },
+  "qmsum_compaction/981f1192a7a61073f58c/train-338": {
+    "domain": "Product",
+    "transcript_sha256": "5543bcfbe4853806ca0b252e61ffafe661a4b597c23382ee233caee34cb97cd0"
+  },
+  "qmsum_compaction/b84b351b40571b39c66c/train-344": {
+    "domain": "Product",
+    "transcript_sha256": "75cec54b090ccb96e1377d487a6035f4c583f2639afa633ea4996706fcf2ed0a"
+  },
+  "qmsum_compaction/b84b351b40571b39c66c/train-345": {
+    "domain": "Product",
+    "transcript_sha256": "75cec54b090ccb96e1377d487a6035f4c583f2639afa633ea4996706fcf2ed0a"
+  },
+  "qmsum_compaction/573f4089669935b3da57/train-351": {
+    "domain": "Academic",
+    "transcript_sha256": "9c33f8b7b749227e45276fab021c1fdbb9be2a23a466a54d8446f91245e5464d"
+  },
+  "qmsum_compaction/573f4089669935b3da57/train-352": {
+    "domain": "Academic",
+    "transcript_sha256": "9c33f8b7b749227e45276fab021c1fdbb9be2a23a466a54d8446f91245e5464d"
+  },
+  "qmsum_compaction/389397aa964a0bc1938d/train-358": {
+    "domain": "Product",
+    "transcript_sha256": "9a8c77ac770374259c7e596d370f38dc961ead040287068bd91bddc208a2892c"
+  },
+  "qmsum_compaction/389397aa964a0bc1938d/train-359": {
+    "domain": "Product",
+    "transcript_sha256": "9a8c77ac770374259c7e596d370f38dc961ead040287068bd91bddc208a2892c"
+  },
+  "qmsum_compaction/a9b011a159b08bd3d988/train-378": {
+    "domain": "Product",
+    "transcript_sha256": "c0c01f4f7fbbc20520f13806116ef62d9181e952e4b4df70ab176e00cb3527bc"
+  },
+  "qmsum_compaction/a9b011a159b08bd3d988/train-379": {
+    "domain": "Product",
+    "transcript_sha256": "c0c01f4f7fbbc20520f13806116ef62d9181e952e4b4df70ab176e00cb3527bc"
+  },
+  "qmsum_compaction/70589ceba4ddec2bc831/train-392": {
+    "domain": "Academic",
+    "transcript_sha256": "30045da406ce1d9ffd4909bd82784757902b53fe915eba8a2fb8c95ecc541836"
+  },
+  "qmsum_compaction/70589ceba4ddec2bc831/train-393": {
+    "domain": "Academic",
+    "transcript_sha256": "30045da406ce1d9ffd4909bd82784757902b53fe915eba8a2fb8c95ecc541836"
+  },
+  "qmsum_compaction/7fd6e2994ab343ed58bc/train-399": {
+    "domain": "Academic",
+    "transcript_sha256": "d3485e4099e993ce4b6efb1ede38c4ded8e0651c70f8900f4f58dfbb531476d1"
+  },
+  "qmsum_compaction/7fd6e2994ab343ed58bc/train-400": {
+    "domain": "Academic",
+    "transcript_sha256": "d3485e4099e993ce4b6efb1ede38c4ded8e0651c70f8900f4f58dfbb531476d1"
+  },
+  "qmsum_compaction/ba5ceebb2e97f3d99328/train-406": {
+    "domain": "Academic",
+    "transcript_sha256": "797ae4ae014178e299ed69e6b0e4207169c02af95c1e7c37b72681c89e6356ac"
+  },
+  "qmsum_compaction/ba5ceebb2e97f3d99328/train-407": {
+    "domain": "Academic",
+    "transcript_sha256": "797ae4ae014178e299ed69e6b0e4207169c02af95c1e7c37b72681c89e6356ac"
+  },
+  "qmsum_compaction/31681fedc891f70c9e70/train-413": {
+    "domain": "Product",
+    "transcript_sha256": "4c58380f6187d60838ef8335e133635ca588cf8ddfa94eee18333b0659d60837"
+  },
+  "qmsum_compaction/31681fedc891f70c9e70/train-414": {
+    "domain": "Product",
+    "transcript_sha256": "4c58380f6187d60838ef8335e133635ca588cf8ddfa94eee18333b0659d60837"
+  },
+  "qmsum_compaction/8dcb0d84dd594e5b4b27/train-420": {
+    "domain": "Academic",
+    "transcript_sha256": "2c4b370034325db0ddc338da4621a9bcb28722775d1b7ecc3d4144627225eaeb"
+  },
+  "qmsum_compaction/8dcb0d84dd594e5b4b27/train-421": {
+    "domain": "Academic",
+    "transcript_sha256": "2c4b370034325db0ddc338da4621a9bcb28722775d1b7ecc3d4144627225eaeb"
+  },
+  "qmsum_compaction/71da1613ce22b7c7804b/train-424": {
+    "domain": "Product",
+    "transcript_sha256": "2574551bb5275ed8e0d8a92028fe4ec111a2ab17b6df9994fed4a554408b2739"
+  },
+  "qmsum_compaction/71da1613ce22b7c7804b/train-425": {
+    "domain": "Product",
+    "transcript_sha256": "2574551bb5275ed8e0d8a92028fe4ec111a2ab17b6df9994fed4a554408b2739"
+  },
+  "qmsum_compaction/75036972902cfdf538e2/train-431": {
+    "domain": "Academic",
+    "transcript_sha256": "3373da8883a587732475b080eaefc35827c78c03c01ab96b2d294adafe958879"
+  },
+  "qmsum_compaction/75036972902cfdf538e2/train-432": {
+    "domain": "Academic",
+    "transcript_sha256": "3373da8883a587732475b080eaefc35827c78c03c01ab96b2d294adafe958879"
+  },
+  "qmsum_compaction/055e0c587a547cf2ba15/train-438": {
+    "domain": "Product",
+    "transcript_sha256": "ba19e269734b0002601219d178c6397530c6f30c01a33c6e1b1d6ebf1202ddc8"
+  },
+  "qmsum_compaction/055e0c587a547cf2ba15/train-439": {
+    "domain": "Product",
+    "transcript_sha256": "ba19e269734b0002601219d178c6397530c6f30c01a33c6e1b1d6ebf1202ddc8"
+  },
+  "qmsum_compaction/3cd42eab9696f3c648f0/train-445": {
+    "domain": "Product",
+    "transcript_sha256": "da485855b907ac08e1f5a43eb6b1806336f3bed58f7536df3310190cb820004e"
+  },
+  "qmsum_compaction/3cd42eab9696f3c648f0/train-446": {
+    "domain": "Product",
+    "transcript_sha256": "da485855b907ac08e1f5a43eb6b1806336f3bed58f7536df3310190cb820004e"
+  },
+  "qmsum_compaction/059b566111239ba906ce/train-452": {
+    "domain": "Academic",
+    "transcript_sha256": "e228881339e24159349c60f8c6a504ca175908faebfe5b8363a3b296d7ba8f3a"
+  },
+  "qmsum_compaction/059b566111239ba906ce/train-453": {
+    "domain": "Academic",
+    "transcript_sha256": "e228881339e24159349c60f8c6a504ca175908faebfe5b8363a3b296d7ba8f3a"
+  },
+  "qmsum_compaction/e6d75aff95ebe7c130de/train-459": {
+    "domain": "Product",
+    "transcript_sha256": "a80d99c48d9163652c5a6d2c4fd4e4af8cca73e803c87781e936f7d70ada5802"
+  },
+  "qmsum_compaction/e6d75aff95ebe7c130de/train-460": {
+    "domain": "Product",
+    "transcript_sha256": "a80d99c48d9163652c5a6d2c4fd4e4af8cca73e803c87781e936f7d70ada5802"
+  },
+  "qmsum_compaction/86ee0688e096707d2d7c/train-466": {
+    "domain": "Product",
+    "transcript_sha256": "9b67bcbff37a6fff40d27955da7b3ac7a49579d7bf605acaf21562396d9d5764"
+  },
+  "qmsum_compaction/86ee0688e096707d2d7c/train-467": {
+    "domain": "Product",
+    "transcript_sha256": "9b67bcbff37a6fff40d27955da7b3ac7a49579d7bf605acaf21562396d9d5764"
+  },
+  "qmsum_compaction/b3e82038f310bfd5d3e3/train-474": {
+    "domain": "Product",
+    "transcript_sha256": "3f7d897b6e42d8e10854e45ec0d65fe3fc5a5b72961fd2613f557f4298c1c22b"
+  },
+  "qmsum_compaction/b3e82038f310bfd5d3e3/train-475": {
+    "domain": "Product",
+    "transcript_sha256": "3f7d897b6e42d8e10854e45ec0d65fe3fc5a5b72961fd2613f557f4298c1c22b"
+  },
+  "qmsum_compaction/fcbe7d4025241da9512c/train-481": {
+    "domain": "Product",
+    "transcript_sha256": "798584e05cd753ee84cc0df9fcb791b75a19b0b4de51a3a07e4ff4aef0b4bf35"
+  },
+  "qmsum_compaction/fcbe7d4025241da9512c/train-482": {
+    "domain": "Product",
+    "transcript_sha256": "798584e05cd753ee84cc0df9fcb791b75a19b0b4de51a3a07e4ff4aef0b4bf35"
+  },
+  "qmsum_compaction/01da0b459a7261640c8f/train-487": {
+    "domain": "Product",
+    "transcript_sha256": "d4b6f3b31854882f6eeaacd316d48c31c7cc3d8e104eab6398ab9c13e5520107"
+  },
+  "qmsum_compaction/01da0b459a7261640c8f/train-488": {
+    "domain": "Product",
+    "transcript_sha256": "d4b6f3b31854882f6eeaacd316d48c31c7cc3d8e104eab6398ab9c13e5520107"
+  },
+  "qmsum_compaction/7ef0c4dc022af05d079a/train-494": {
+    "domain": "Product",
+    "transcript_sha256": "8f91fac085744e2c4a744ecd8512b975678baf52446606cca858026f44f88c45"
+  },
+  "qmsum_compaction/7ef0c4dc022af05d079a/train-495": {
+    "domain": "Product",
+    "transcript_sha256": "8f91fac085744e2c4a744ecd8512b975678baf52446606cca858026f44f88c45"
+  },
+  "qmsum_compaction/c24c5aea747c9af0dc19/train-508": {
+    "domain": "Academic",
+    "transcript_sha256": "78e99ece86a1149c50ded88a39f32bafa17cec88f17057c11cd321264e1f3248"
+  },
+  "qmsum_compaction/c24c5aea747c9af0dc19/train-509": {
+    "domain": "Academic",
+    "transcript_sha256": "78e99ece86a1149c50ded88a39f32bafa17cec88f17057c11cd321264e1f3248"
+  },
+  "qmsum_compaction/ff0f32a20109c1e443ab/train-515": {
+    "domain": "Academic",
+    "transcript_sha256": "4d924729e6d4b205cd3bb794e6e46d72f7ef03369e891e5294974d18ce6f07ef"
+  },
+  "qmsum_compaction/ff0f32a20109c1e443ab/train-516": {
+    "domain": "Academic",
+    "transcript_sha256": "4d924729e6d4b205cd3bb794e6e46d72f7ef03369e891e5294974d18ce6f07ef"
+  },
+  "qmsum_compaction/49ec35c22eaa27209587/train-533": {
+    "domain": "Academic",
+    "transcript_sha256": "db5461d0268f186c97d19e9998f3bb92325555e4d3f7d164aab4307e2f68a047"
+  },
+  "qmsum_compaction/49ec35c22eaa27209587/train-534": {
+    "domain": "Academic",
+    "transcript_sha256": "db5461d0268f186c97d19e9998f3bb92325555e4d3f7d164aab4307e2f68a047"
+  },
+  "qmsum_compaction/ea75cb2634904da54a77/train-540": {
+    "domain": "Academic",
+    "transcript_sha256": "f85f99a77803af10dfefa9912f17ef4d820a085b54e0a32d9523cf614892a1ba"
+  },
+  "qmsum_compaction/ea75cb2634904da54a77/train-541": {
+    "domain": "Academic",
+    "transcript_sha256": "f85f99a77803af10dfefa9912f17ef4d820a085b54e0a32d9523cf614892a1ba"
+  },
+  "qmsum_compaction/328d80b8ea45797cad20/train-547": {
+    "domain": "Product",
+    "transcript_sha256": "d7f1f223345015696eb84d3d38d72ac4163f4e1e3cf3ce095854385857424ce0"
+  },
+  "qmsum_compaction/328d80b8ea45797cad20/train-548": {
+    "domain": "Product",
+    "transcript_sha256": "d7f1f223345015696eb84d3d38d72ac4163f4e1e3cf3ce095854385857424ce0"
+  },
+  "qmsum_compaction/748fa96189216a605f6a/train-554": {
+    "domain": "Product",
+    "transcript_sha256": "20f25a4a00be7637ac1456f10bd98237c0f2d0e182090fb16f8f3cfa2724058b"
+  },
+  "qmsum_compaction/748fa96189216a605f6a/train-555": {
+    "domain": "Product",
+    "transcript_sha256": "20f25a4a00be7637ac1456f10bd98237c0f2d0e182090fb16f8f3cfa2724058b"
+  },
+  "qmsum_compaction/494c00413e1b75a0b516/train-564": {
+    "domain": "Product",
+    "transcript_sha256": "ebb33a715745ef3d5eb3c2b310d0108a9d6ad0cc5fd287530125be54db6e6581"
+  },
+  "qmsum_compaction/494c00413e1b75a0b516/train-565": {
+    "domain": "Product",
+    "transcript_sha256": "ebb33a715745ef3d5eb3c2b310d0108a9d6ad0cc5fd287530125be54db6e6581"
+  },
+  "qmsum_compaction/814827cc40a07d22ec31/train-571": {
+    "domain": "Product",
+    "transcript_sha256": "de09c375c621e472ee9359578c234ab03b32352139a6311a4df7aac434e4be21"
+  },
+  "qmsum_compaction/814827cc40a07d22ec31/train-572": {
+    "domain": "Product",
+    "transcript_sha256": "de09c375c621e472ee9359578c234ab03b32352139a6311a4df7aac434e4be21"
+  },
+  "qmsum_compaction/3a4f2648e5bf4ec4c04b/train-579": {
+    "domain": "Academic",
+    "transcript_sha256": "34d6854c3f5fc771c230176e678f1a5b10530dcc4b745016b2cd42c7d7f068b9"
+  },
+  "qmsum_compaction/3a4f2648e5bf4ec4c04b/train-580": {
+    "domain": "Academic",
+    "transcript_sha256": "34d6854c3f5fc771c230176e678f1a5b10530dcc4b745016b2cd42c7d7f068b9"
+  },
+  "qmsum_compaction/0257f942ea51410a1420/train-586": {
+    "domain": "Product",
+    "transcript_sha256": "91405bc2ffed5538260717def0edc8bf0b969adf84d4b2dffa3cb88a023f002a"
+  },
+  "qmsum_compaction/0257f942ea51410a1420/train-587": {
+    "domain": "Product",
+    "transcript_sha256": "91405bc2ffed5538260717def0edc8bf0b969adf84d4b2dffa3cb88a023f002a"
+  },
+  "qmsum_compaction/da7fac4e7c6f31f4b11d/train-606": {
+    "domain": "Product",
+    "transcript_sha256": "afdcbf1ae3e88f8b22a977220423dfff4f3fe6505a18bd861fa8fb74353cf848"
+  },
+  "qmsum_compaction/da7fac4e7c6f31f4b11d/train-607": {
+    "domain": "Product",
+    "transcript_sha256": "afdcbf1ae3e88f8b22a977220423dfff4f3fe6505a18bd861fa8fb74353cf848"
+  },
+  "qmsum_compaction/007aa1cc1e5b27764035/train-613": {
+    "domain": "Academic",
+    "transcript_sha256": "cf09ae765ea15c52d1cf33302d080b3a2068dfbd3c5b8ec9df8be53b6c7d1372"
+  },
+  "qmsum_compaction/007aa1cc1e5b27764035/train-614": {
+    "domain": "Academic",
+    "transcript_sha256": "cf09ae765ea15c52d1cf33302d080b3a2068dfbd3c5b8ec9df8be53b6c7d1372"
+  },
+  "qmsum_compaction/28eb5fc9284aa12d900d/train-620": {
+    "domain": "Product",
+    "transcript_sha256": "29d4ac3355ae864729c262098fc44c6226e02a1ac1b7079a36d3d701cadb6546"
+  },
+  "qmsum_compaction/28eb5fc9284aa12d900d/train-621": {
+    "domain": "Product",
+    "transcript_sha256": "29d4ac3355ae864729c262098fc44c6226e02a1ac1b7079a36d3d701cadb6546"
+  },
+  "qmsum_compaction/6cb7d1b2f3af5e2b80a0/train-640": {
+    "domain": "Product",
+    "transcript_sha256": "2abf7bd540fa3288d989ceb486e08ff5aebd761de2f940614e646fe9f382e174"
+  },
+  "qmsum_compaction/6cb7d1b2f3af5e2b80a0/train-641": {
+    "domain": "Product",
+    "transcript_sha256": "2abf7bd540fa3288d989ceb486e08ff5aebd761de2f940614e646fe9f382e174"
+  },
+  "qmsum_compaction/19281aea1cbc9916d004/train-647": {
+    "domain": "Academic",
+    "transcript_sha256": "b86f55791f16dae73432e0ad59b6fafb0056b9272c354436f1594bec141c91f7"
+  },
+  "qmsum_compaction/19281aea1cbc9916d004/train-648": {
+    "domain": "Academic",
+    "transcript_sha256": "b86f55791f16dae73432e0ad59b6fafb0056b9272c354436f1594bec141c91f7"
+  },
+  "qmsum_compaction/0ab93aa11137f00c96f9/train-654": {
+    "domain": "Academic",
+    "transcript_sha256": "fdb2a48c0dd3aa0996fcdd28e5846fbe2662300a47ec8a13a541bfef59569a9d"
+  },
+  "qmsum_compaction/0ab93aa11137f00c96f9/train-655": {
+    "domain": "Academic",
+    "transcript_sha256": "fdb2a48c0dd3aa0996fcdd28e5846fbe2662300a47ec8a13a541bfef59569a9d"
+  },
+  "qmsum_compaction/5703a28cd4a1341acc07/train-659": {
+    "domain": "Academic",
+    "transcript_sha256": "bca06693416e5603806c9723de28d4b6e129b9db839d198aaf9ec71a7ac5040f"
+  },
+  "qmsum_compaction/5703a28cd4a1341acc07/train-660": {
+    "domain": "Academic",
+    "transcript_sha256": "bca06693416e5603806c9723de28d4b6e129b9db839d198aaf9ec71a7ac5040f"
+  },
+  "qmsum_compaction/de2907f5ab163e631622/train-679": {
+    "domain": "Product",
+    "transcript_sha256": "0c2386c3ec4c0d45175476138c3ed48e0f6927d6aed74635aea74f6d93a07960"
+  },
+  "qmsum_compaction/de2907f5ab163e631622/train-680": {
+    "domain": "Product",
+    "transcript_sha256": "0c2386c3ec4c0d45175476138c3ed48e0f6927d6aed74635aea74f6d93a07960"
+  },
+  "qmsum_compaction/b7093d2a91bdacb32a13/train-686": {
+    "domain": "Product",
+    "transcript_sha256": "516d2b94e4acb371eb40a3f692214c06289c12685e4689c48e812f550ca7bd4f"
+  },
+  "qmsum_compaction/b7093d2a91bdacb32a13/train-687": {
+    "domain": "Product",
+    "transcript_sha256": "516d2b94e4acb371eb40a3f692214c06289c12685e4689c48e812f550ca7bd4f"
+  },
+  "qmsum_compaction/65bb34e8405c08f684f7/train-693": {
+    "domain": "Product",
+    "transcript_sha256": "f699ecd6e51dd981cd9cc20fab0a3ed73fe29f03d32a8547f654a3c7392b16ea"
+  },
+  "qmsum_compaction/65bb34e8405c08f684f7/train-694": {
+    "domain": "Product",
+    "transcript_sha256": "f699ecd6e51dd981cd9cc20fab0a3ed73fe29f03d32a8547f654a3c7392b16ea"
+  },
+  "qmsum_compaction/5cbee5b99c6ff2a1f07c/train-700": {
+    "domain": "Product",
+    "transcript_sha256": "782fb7fbe72c95374f8540a98aed450c00443c73c3b1f5dd68329e33bbadc5b1"
+  },
+  "qmsum_compaction/5cbee5b99c6ff2a1f07c/train-701": {
+    "domain": "Product",
+    "transcript_sha256": "782fb7fbe72c95374f8540a98aed450c00443c73c3b1f5dd68329e33bbadc5b1"
+  },
+  "qmsum_compaction/e835bc53d44600424b0a/train-720": {
+    "domain": "Product",
+    "transcript_sha256": "3812e5c26d9e0b8ed4d02f4e1351cfbffe5141593314a1eaa332443d67a0fe67"
+  },
+  "qmsum_compaction/e835bc53d44600424b0a/train-721": {
+    "domain": "Product",
+    "transcript_sha256": "3812e5c26d9e0b8ed4d02f4e1351cfbffe5141593314a1eaa332443d67a0fe67"
+  },
+  "qmsum_compaction/0078fbf0ab0417f89d26/train-727": {
+    "domain": "Academic",
+    "transcript_sha256": "37290946a45ccbca46f7f00b0dbd200672c574f7cce2b133f13847ebb67f6894"
+  },
+  "qmsum_compaction/0078fbf0ab0417f89d26/train-728": {
+    "domain": "Academic",
+    "transcript_sha256": "37290946a45ccbca46f7f00b0dbd200672c574f7cce2b133f13847ebb67f6894"
+  },
+  "qmsum_compaction/ba5c3f6b6321e4d1d0b8/train-731": {
+    "domain": "Academic",
+    "transcript_sha256": "7696c5e1f085538c424272de35063ea60854766ec1b3c8f79b3fe2e2a788b7bb"
+  },
+  "qmsum_compaction/ba5c3f6b6321e4d1d0b8/train-732": {
+    "domain": "Academic",
+    "transcript_sha256": "7696c5e1f085538c424272de35063ea60854766ec1b3c8f79b3fe2e2a788b7bb"
+  },
+  "qmsum_compaction/452b442d42051a5cfaa1/train-736": {
+    "domain": "Product",
+    "transcript_sha256": "4d41ea9d0749dc760ce31ec6adee82a6c9649e9f5aeeab2357ec4f674b66f772"
+  },
+  "qmsum_compaction/452b442d42051a5cfaa1/train-737": {
+    "domain": "Product",
+    "transcript_sha256": "4d41ea9d0749dc760ce31ec6adee82a6c9649e9f5aeeab2357ec4f674b66f772"
+  },
+  "qmsum_compaction/4b0533cb569329d40ac7/train-743": {
+    "domain": "Academic",
+    "transcript_sha256": "8850c0c694929bcb3dc7d9f4c0573ec0ae8c9d8e03c6d660ceb254bc3d1db836"
+  },
+  "qmsum_compaction/4b0533cb569329d40ac7/train-744": {
+    "domain": "Academic",
+    "transcript_sha256": "8850c0c694929bcb3dc7d9f4c0573ec0ae8c9d8e03c6d660ceb254bc3d1db836"
+  },
+  "qmsum_compaction/0eb935b745b1870dbdc0/train-750": {
+    "domain": "Product",
+    "transcript_sha256": "374fe61b2fde1140ca59546baef28339e1513ce84a34fb419ee4055cb9b665b7"
+  },
+  "qmsum_compaction/0eb935b745b1870dbdc0/train-751": {
+    "domain": "Product",
+    "transcript_sha256": "374fe61b2fde1140ca59546baef28339e1513ce84a34fb419ee4055cb9b665b7"
+  },
+  "qmsum_compaction/d9d311ab1ba5c21239ed/train-757": {
+    "domain": "Product",
+    "transcript_sha256": "78559dd6eb4f810923faaf3d614d28afdd2a97f53248f43208cf51f5714ccc40"
+  },
+  "qmsum_compaction/d9d311ab1ba5c21239ed/train-758": {
+    "domain": "Product",
+    "transcript_sha256": "78559dd6eb4f810923faaf3d614d28afdd2a97f53248f43208cf51f5714ccc40"
+  },
+  "qmsum_compaction/5c3fed3cb1317a4fa775/train-764": {
+    "domain": "Product",
+    "transcript_sha256": "ae4fee7f253034d2bcbb1eb9a50039597bb98d8e4de93fa03778206b77c8b78b"
+  },
+  "qmsum_compaction/5c3fed3cb1317a4fa775/train-765": {
+    "domain": "Product",
+    "transcript_sha256": "ae4fee7f253034d2bcbb1eb9a50039597bb98d8e4de93fa03778206b77c8b78b"
+  },
+  "qmsum_compaction/9993bad7db8ce0117f68/train-795": {
+    "domain": "Product",
+    "transcript_sha256": "a754dfb75fb122918c0d45f44b71158767a525c9f49312191af0a89e5027236f"
+  },
+  "qmsum_compaction/9993bad7db8ce0117f68/train-796": {
+    "domain": "Product",
+    "transcript_sha256": "a754dfb75fb122918c0d45f44b71158767a525c9f49312191af0a89e5027236f"
+  },
+  "qmsum_compaction/d8bd915b8095e10961be/train-802": {
+    "domain": "Product",
+    "transcript_sha256": "6478b7358dad278e898c3aa1251aec51cd2f6856a3f2f2b9f96fd0a1818e81d3"
+  },
+  "qmsum_compaction/d8bd915b8095e10961be/train-803": {
+    "domain": "Product",
+    "transcript_sha256": "6478b7358dad278e898c3aa1251aec51cd2f6856a3f2f2b9f96fd0a1818e81d3"
+  },
+  "qmsum_compaction/890cc0e87804ffb67ec6/train-809": {
+    "domain": "Product",
+    "transcript_sha256": "cac421dd8da7bfde2e0ce32c31e08cc17295b50f8b461481e26a29b4ffd1763b"
+  },
+  "qmsum_compaction/890cc0e87804ffb67ec6/train-810": {
+    "domain": "Product",
+    "transcript_sha256": "cac421dd8da7bfde2e0ce32c31e08cc17295b50f8b461481e26a29b4ffd1763b"
+  },
+  "qmsum_compaction/ffd7df6928bc2d4d4b36/train-816": {
+    "domain": "Product",
+    "transcript_sha256": "ce6011ed1c8bd4bde20458a670cee224045bf96c6628f8b9a6275323af64ebaa"
+  },
+  "qmsum_compaction/ffd7df6928bc2d4d4b36/train-817": {
+    "domain": "Product",
+    "transcript_sha256": "ce6011ed1c8bd4bde20458a670cee224045bf96c6628f8b9a6275323af64ebaa"
+  },
+  "qmsum_compaction/9a29d47d3c9d76272897/train-823": {
+    "domain": "Product",
+    "transcript_sha256": "2ea1e16adc99e17bac2cedaaffe204e575a35e0a1c0342289558b14baadb041e"
+  },
+  "qmsum_compaction/9a29d47d3c9d76272897/train-824": {
+    "domain": "Product",
+    "transcript_sha256": "2ea1e16adc99e17bac2cedaaffe204e575a35e0a1c0342289558b14baadb041e"
+  },
+  "qmsum_compaction/25d99c53c894647dafa7/train-830": {
+    "domain": "Product",
+    "transcript_sha256": "5852a7481d97864cb948ff49901a21291f652efb51d594ee96b69e3ca8311339"
+  },
+  "qmsum_compaction/25d99c53c894647dafa7/train-831": {
+    "domain": "Product",
+    "transcript_sha256": "5852a7481d97864cb948ff49901a21291f652efb51d594ee96b69e3ca8311339"
+  },
+  "qmsum_compaction/69f1d3018287df6c7280/train-837": {
+    "domain": "Product",
+    "transcript_sha256": "68579ce5649271942a4dd95a180749d62dc9d277ac6b14cc86f30e02c54e3cb0"
+  },
+  "qmsum_compaction/69f1d3018287df6c7280/train-838": {
+    "domain": "Product",
+    "transcript_sha256": "68579ce5649271942a4dd95a180749d62dc9d277ac6b14cc86f30e02c54e3cb0"
+  },
+  "qmsum_compaction/5f70b6fda9282e112a8a/train-842": {
+    "domain": "Product",
+    "transcript_sha256": "6115b42c2707e17b2c5346fd7e2b00e59b2f2b9078f225931112f61166f1a9ad"
+  },
+  "qmsum_compaction/5f70b6fda9282e112a8a/train-843": {
+    "domain": "Product",
+    "transcript_sha256": "6115b42c2707e17b2c5346fd7e2b00e59b2f2b9078f225931112f61166f1a9ad"
+  },
+  "qmsum_compaction/2ab73346142ca7fd960d/train-849": {
+    "domain": "Product",
+    "transcript_sha256": "003ea5700ac211a2d545bb7bc7b982dea499a4c51b562aadfa4646ef783cbdaf"
+  },
+  "qmsum_compaction/2ab73346142ca7fd960d/train-850": {
+    "domain": "Product",
+    "transcript_sha256": "003ea5700ac211a2d545bb7bc7b982dea499a4c51b562aadfa4646ef783cbdaf"
+  },
+  "qmsum_compaction/ef637e098cd0f4faebb1/train-856": {
+    "domain": "Academic",
+    "transcript_sha256": "d93879c3daf545f70a781cf622ca172fe77219bfe631561cf4e00f1e70a97384"
+  },
+  "qmsum_compaction/ef637e098cd0f4faebb1/train-857": {
+    "domain": "Academic",
+    "transcript_sha256": "d93879c3daf545f70a781cf622ca172fe77219bfe631561cf4e00f1e70a97384"
+  },
+  "qmsum_compaction/0c9eadba1669602e3c79/train-862": {
+    "domain": "Product",
+    "transcript_sha256": "5591f1d82f4943b34d50238db1c1d52b03fd9dd5d23b2bcc9fb5b7b95cdb11d4"
+  },
+  "qmsum_compaction/0c9eadba1669602e3c79/train-863": {
+    "domain": "Product",
+    "transcript_sha256": "5591f1d82f4943b34d50238db1c1d52b03fd9dd5d23b2bcc9fb5b7b95cdb11d4"
+  },
+  "qmsum_compaction/5dd8121a36f3ef6f8b8c/train-868": {
+    "domain": "Product",
+    "transcript_sha256": "1a70071dfac25a4d509d56c192227193d92632f9a82454d7970e211c0144b006"
+  },
+  "qmsum_compaction/5dd8121a36f3ef6f8b8c/train-869": {
+    "domain": "Product",
+    "transcript_sha256": "1a70071dfac25a4d509d56c192227193d92632f9a82454d7970e211c0144b006"
+  },
+  "qmsum_compaction/84852aad4048f3d13935/train-875": {
+    "domain": "Product",
+    "transcript_sha256": "d5260977c9d8944916dffc27107900b33c693f606f0656154c0c6f1243d5cc54"
+  },
+  "qmsum_compaction/84852aad4048f3d13935/train-876": {
+    "domain": "Product",
+    "transcript_sha256": "d5260977c9d8944916dffc27107900b33c693f606f0656154c0c6f1243d5cc54"
+  },
+  "qmsum_compaction/14def5a94cc7c134b1e4/train-881": {
+    "domain": "Academic",
+    "transcript_sha256": "5d6c2bb6d04b2e44d7c9ee8c2a01f4f3f44580764b8fa7f097ba37ea2186657e"
+  },
+  "qmsum_compaction/14def5a94cc7c134b1e4/train-882": {
+    "domain": "Academic",
+    "transcript_sha256": "5d6c2bb6d04b2e44d7c9ee8c2a01f4f3f44580764b8fa7f097ba37ea2186657e"
+  },
+  "qmsum_compaction/7299229987c0bf382dd7/train-888": {
+    "domain": "Academic",
+    "transcript_sha256": "acd247f86e7f9602aec7073d476506b5dfc462a0167205aef15341de82257ba9"
+  },
+  "qmsum_compaction/7299229987c0bf382dd7/train-889": {
+    "domain": "Academic",
+    "transcript_sha256": "acd247f86e7f9602aec7073d476506b5dfc462a0167205aef15341de82257ba9"
+  },
+  "qmsum_compaction/132d113e40f6ec27a6d1/train-895": {
+    "domain": "Academic",
+    "transcript_sha256": "75268c8113746577fdc6b3e46293b6c015fdd1515b8cdc8c01e36c23f706aa78"
+  },
+  "qmsum_compaction/132d113e40f6ec27a6d1/train-896": {
+    "domain": "Academic",
+    "transcript_sha256": "75268c8113746577fdc6b3e46293b6c015fdd1515b8cdc8c01e36c23f706aa78"
+  },
+  "qmsum_compaction/1a232232128e58a8f249/train-902": {
+    "domain": "Product",
+    "transcript_sha256": "6aeee75b2054e2d5e2168974230bd4ed4f31f91319afb71c03f975d54336a944"
+  },
+  "qmsum_compaction/1a232232128e58a8f249/train-903": {
+    "domain": "Product",
+    "transcript_sha256": "6aeee75b2054e2d5e2168974230bd4ed4f31f91319afb71c03f975d54336a944"
+  },
+  "qmsum_compaction/9fe951dd456a9af66e68/train-909": {
+    "domain": "Product",
+    "transcript_sha256": "ed3df357fcae20a0e307fb9a87971dd54df96cb8db290521213b5377cdbdaa14"
+  },
+  "qmsum_compaction/9fe951dd456a9af66e68/train-910": {
+    "domain": "Product",
+    "transcript_sha256": "ed3df357fcae20a0e307fb9a87971dd54df96cb8db290521213b5377cdbdaa14"
+  },
+  "qmsum_compaction/4e063591a5f8ee5d852d/train-916": {
+    "domain": "Academic",
+    "transcript_sha256": "e88cd9a39610b391fcccb95bcedebe57a9779f774a5522295d66fa55d0028fdf"
+  },
+  "qmsum_compaction/4e063591a5f8ee5d852d/train-917": {
+    "domain": "Academic",
+    "transcript_sha256": "e88cd9a39610b391fcccb95bcedebe57a9779f774a5522295d66fa55d0028fdf"
+  },
+  "qmsum_compaction/dc02a9dc4db4fea3c1ac/train-953": {
+    "domain": "Product",
+    "transcript_sha256": "d6b01d9f911cb1eb43911a69746dbe1e63229daa5c6d69a2e69adaa868a28649"
+  },
+  "qmsum_compaction/dc02a9dc4db4fea3c1ac/train-954": {
+    "domain": "Product",
+    "transcript_sha256": "d6b01d9f911cb1eb43911a69746dbe1e63229daa5c6d69a2e69adaa868a28649"
+  },
+  "qmsum_compaction/20c7d479a10a8df78816/train-960": {
+    "domain": "Product",
+    "transcript_sha256": "7efabd1bc0110374b729c5da4100598fb5026dab5fbc026365c35b6298da05bb"
+  },
+  "qmsum_compaction/20c7d479a10a8df78816/train-961": {
+    "domain": "Product",
+    "transcript_sha256": "7efabd1bc0110374b729c5da4100598fb5026dab5fbc026365c35b6298da05bb"
+  },
+  "qmsum_compaction/93a3f72c2f40f572f530/train-967": {
+    "domain": "Academic",
+    "transcript_sha256": "eda2d4ae4bf8d6e6bf804da4b2c7cb8f49354a074935e39529259a2cd694421a"
+  },
+  "qmsum_compaction/93a3f72c2f40f572f530/train-968": {
+    "domain": "Academic",
+    "transcript_sha256": "eda2d4ae4bf8d6e6bf804da4b2c7cb8f49354a074935e39529259a2cd694421a"
+  },
+  "qmsum_compaction/93b7212a1345d13ced96/train-972": {
+    "domain": "Product",
+    "transcript_sha256": "c9ef422132fcbf2ed4f2d099eb1988e2b656d323894288ab4668d95bf31886cf"
+  },
+  "qmsum_compaction/93b7212a1345d13ced96/train-973": {
+    "domain": "Product",
+    "transcript_sha256": "c9ef422132fcbf2ed4f2d099eb1988e2b656d323894288ab4668d95bf31886cf"
+  },
+  "qmsum_compaction/652eef3290bf677ed7dd/train-979": {
+    "domain": "Product",
+    "transcript_sha256": "87d6d96f4bcc15341c38dee22a781dcb81b9e30608ce2035022451de3fd770e6"
+  },
+  "qmsum_compaction/652eef3290bf677ed7dd/train-980": {
+    "domain": "Product",
+    "transcript_sha256": "87d6d96f4bcc15341c38dee22a781dcb81b9e30608ce2035022451de3fd770e6"
+  },
+  "qmsum_compaction/4e8c8bc714a2d50a2648/train-999": {
+    "domain": "Product",
+    "transcript_sha256": "cde2b539e29e0c7a8547b17c1a0ed67dfd003ddd324791eed854c88819044cfc"
+  },
+  "qmsum_compaction/4e8c8bc714a2d50a2648/train-1000": {
+    "domain": "Product",
+    "transcript_sha256": "cde2b539e29e0c7a8547b17c1a0ed67dfd003ddd324791eed854c88819044cfc"
+  },
+  "qmsum_compaction/e2416f6457ec7afd56e5/train-1006": {
+    "domain": "Product",
+    "transcript_sha256": "383b917b4583e49a318da66989c5181e7c99a490a7de7371c8b5b3527745dae7"
+  },
+  "qmsum_compaction/e2416f6457ec7afd56e5/train-1007": {
+    "domain": "Product",
+    "transcript_sha256": "383b917b4583e49a318da66989c5181e7c99a490a7de7371c8b5b3527745dae7"
+  },
+  "qmsum_compaction/5a3f59d8c43489e68f3e/train-1013": {
+    "domain": "Academic",
+    "transcript_sha256": "63c9999e31cb1421c9b2789080ab29adfdc3e75d9745c75e7300f7b1856474bc"
+  },
+  "qmsum_compaction/5a3f59d8c43489e68f3e/train-1014": {
+    "domain": "Academic",
+    "transcript_sha256": "63c9999e31cb1421c9b2789080ab29adfdc3e75d9745c75e7300f7b1856474bc"
+  },
+  "qmsum_compaction/1e2d066f58a64885a9a5/train-1017": {
+    "domain": "Academic",
+    "transcript_sha256": "1440cc3b155bed69a549f91933e605e134b36762c6852a2be4ee165bb115056e"
+  },
+  "qmsum_compaction/1e2d066f58a64885a9a5/train-1018": {
+    "domain": "Academic",
+    "transcript_sha256": "1440cc3b155bed69a549f91933e605e134b36762c6852a2be4ee165bb115056e"
+  },
+  "qmsum_compaction/f0d7a19cb1099f64e995/train-1022": {
+    "domain": "Product",
+    "transcript_sha256": "3069437281391995d76396c1dd0ae4c6760f32bdcdcc31615db61c9295cb7f53"
+  },
+  "qmsum_compaction/f0d7a19cb1099f64e995/train-1023": {
+    "domain": "Product",
+    "transcript_sha256": "3069437281391995d76396c1dd0ae4c6760f32bdcdcc31615db61c9295cb7f53"
+  },
+  "qmsum_compaction/993838d56c6b5395dc8f/train-1031": {
+    "domain": "Academic",
+    "transcript_sha256": "2285e51caeee08021f4c8518bfd0c9b2869007163b00e4f936bc953c85ac7f88"
+  },
+  "qmsum_compaction/993838d56c6b5395dc8f/train-1032": {
+    "domain": "Academic",
+    "transcript_sha256": "2285e51caeee08021f4c8518bfd0c9b2869007163b00e4f936bc953c85ac7f88"
+  },
+  "qmsum_compaction/18a8da0a4f3db1e30331/train-1038": {
+    "domain": "Academic",
+    "transcript_sha256": "d7c89530ebdcbc0d13175e48e9f2f320f7b70a17ec38472d92f03390ce8505fc"
+  },
+  "qmsum_compaction/18a8da0a4f3db1e30331/train-1039": {
+    "domain": "Academic",
+    "transcript_sha256": "d7c89530ebdcbc0d13175e48e9f2f320f7b70a17ec38472d92f03390ce8505fc"
+  },
+  "qmsum_compaction/7834adb386761c82d621/train-1045": {
+    "domain": "Academic",
+    "transcript_sha256": "76a714650f30c935d7e5f5e718fc10f46aa61f5d269cb27d5884a52cf790fb8f"
+  },
+  "qmsum_compaction/7834adb386761c82d621/train-1046": {
+    "domain": "Academic",
+    "transcript_sha256": "76a714650f30c935d7e5f5e718fc10f46aa61f5d269cb27d5884a52cf790fb8f"
+  },
+  "qmsum_compaction/fe4cfd372fda9b994c68/train-1052": {
+    "domain": "Product",
+    "transcript_sha256": "25093c279ef86563b740c67af2dfadc3ce73d69dc27f4cc3f3c147465b713f97"
+  },
+  "qmsum_compaction/fe4cfd372fda9b994c68/train-1053": {
+    "domain": "Product",
+    "transcript_sha256": "25093c279ef86563b740c67af2dfadc3ce73d69dc27f4cc3f3c147465b713f97"
+  },
+  "qmsum_compaction/659112cd57f1ab4829f0/train-1059": {
+    "domain": "Product",
+    "transcript_sha256": "186327d6905c94597c9814045b96c127c3ef0335220bc3c116166f27f1c19ec7"
+  },
+  "qmsum_compaction/659112cd57f1ab4829f0/train-1060": {
+    "domain": "Product",
+    "transcript_sha256": "186327d6905c94597c9814045b96c127c3ef0335220bc3c116166f27f1c19ec7"
+  },
+  "qmsum_compaction/0d90e309c747d4624b72/train-1064": {
+    "domain": "Product",
+    "transcript_sha256": "d2f7bb0064ccb53c5b3863f0d92c4b6f802bb0ceda7ffe20b37c6def4d8bef1d"
+  },
+  "qmsum_compaction/0d90e309c747d4624b72/train-1065": {
+    "domain": "Product",
+    "transcript_sha256": "d2f7bb0064ccb53c5b3863f0d92c4b6f802bb0ceda7ffe20b37c6def4d8bef1d"
+  },
+  "qmsum_compaction/681b478a00a5ba590efc/train-1071": {
+    "domain": "Product",
+    "transcript_sha256": "24e6755d40b1009cf7b8f6f1078196b238310653fd22ed2c06922aba2a5f28a2"
+  },
+  "qmsum_compaction/681b478a00a5ba590efc/train-1072": {
+    "domain": "Product",
+    "transcript_sha256": "24e6755d40b1009cf7b8f6f1078196b238310653fd22ed2c06922aba2a5f28a2"
+  },
+  "qmsum_compaction/022b5ddfdbb14e3177bd/train-1104": {
+    "domain": "Academic",
+    "transcript_sha256": "d93a3f8f5fbbddd1560ef12906c00fc35567618cf360b9ca5a0d54641562fde5"
+  },
+  "qmsum_compaction/022b5ddfdbb14e3177bd/train-1105": {
+    "domain": "Academic",
+    "transcript_sha256": "d93a3f8f5fbbddd1560ef12906c00fc35567618cf360b9ca5a0d54641562fde5"
+  },
+  "qmsum_compaction/b9f20557051c9fc95342/train-1123": {
+    "domain": "Product",
+    "transcript_sha256": "89f631e4746e5d46c0ecd23eae6322ea49be69ae946ab58a412ba2498d37e240"
+  },
+  "qmsum_compaction/b9f20557051c9fc95342/train-1124": {
+    "domain": "Product",
+    "transcript_sha256": "89f631e4746e5d46c0ecd23eae6322ea49be69ae946ab58a412ba2498d37e240"
+  },
+  "qmsum_compaction/d38a9a39fe3cd9c51370/train-1130": {
+    "domain": "Academic",
+    "transcript_sha256": "54c6cd3040d44dedc7d173b1e8ded8c6617ac371796b762cc5c2b3b2e5025dda"
+  },
+  "qmsum_compaction/d38a9a39fe3cd9c51370/train-1131": {
+    "domain": "Academic",
+    "transcript_sha256": "54c6cd3040d44dedc7d173b1e8ded8c6617ac371796b762cc5c2b3b2e5025dda"
+  },
+  "qmsum_compaction/bd305ae29d365b5d0ad7/train-1136": {
+    "domain": "Product",
+    "transcript_sha256": "902bb8163ad8d16e3dce34183a078feab4fd5e14cef8f72361e9ebdfbce86041"
+  },
+  "qmsum_compaction/bd305ae29d365b5d0ad7/train-1137": {
+    "domain": "Product",
+    "transcript_sha256": "902bb8163ad8d16e3dce34183a078feab4fd5e14cef8f72361e9ebdfbce86041"
+  },
+  "qmsum_compaction/5883a453b3cdb8511bbd/train-1143": {
+    "domain": "Product",
+    "transcript_sha256": "07662549c2033d98e05ba64f275a8894e20a7ff71164d129d305ae4fde6f7d2d"
+  },
+  "qmsum_compaction/5883a453b3cdb8511bbd/train-1144": {
+    "domain": "Product",
+    "transcript_sha256": "07662549c2033d98e05ba64f275a8894e20a7ff71164d129d305ae4fde6f7d2d"
+  },
+  "qmsum_compaction/221bcd2db266f6a4c0d3/train-1163": {
+    "domain": "Product",
+    "transcript_sha256": "106473f59c2c57ef67456c0bc1a79cb5c202fd08f482ef7d6b1457d5ee1806d4"
+  },
+  "qmsum_compaction/221bcd2db266f6a4c0d3/train-1164": {
+    "domain": "Product",
+    "transcript_sha256": "106473f59c2c57ef67456c0bc1a79cb5c202fd08f482ef7d6b1457d5ee1806d4"
+  },
+  "qmsum_compaction/72f0c06963b9148474d8/train-1171": {
+    "domain": "Product",
+    "transcript_sha256": "84d9dd3c2afdce7e105c51303b172273f49763ebc6a9bb902f9a57e0623de6db"
+  },
+  "qmsum_compaction/72f0c06963b9148474d8/train-1172": {
+    "domain": "Product",
+    "transcript_sha256": "84d9dd3c2afdce7e105c51303b172273f49763ebc6a9bb902f9a57e0623de6db"
+  },
+  "qmsum_compaction/6497e9abd9eff3ceec1c/train-1178": {
+    "domain": "Product",
+    "transcript_sha256": "70678ae56fcba9bd5fa04549c7309ca6c934c6e7b0e3787558b06196edbf67c3"
+  },
+  "qmsum_compaction/6497e9abd9eff3ceec1c/train-1179": {
+    "domain": "Product",
+    "transcript_sha256": "70678ae56fcba9bd5fa04549c7309ca6c934c6e7b0e3787558b06196edbf67c3"
+  },
+  "qmsum_compaction/48232e3051833d9f690b/train-1185": {
+    "domain": "Product",
+    "transcript_sha256": "6343b96524cf41b968dc8e56308fd92ffdb6305039dfba742629df01c33d1122"
+  },
+  "qmsum_compaction/48232e3051833d9f690b/train-1186": {
+    "domain": "Product",
+    "transcript_sha256": "6343b96524cf41b968dc8e56308fd92ffdb6305039dfba742629df01c33d1122"
+  },
+  "qmsum_compaction/e85ec46a94e60a9825ab/train-1200": {
+    "domain": "Academic",
+    "transcript_sha256": "6853de254f0c60fb1a8cf7cde452b0b8d46ef2f12f611e3af440f0349708a8f9"
+  },
+  "qmsum_compaction/e85ec46a94e60a9825ab/train-1201": {
+    "domain": "Academic",
+    "transcript_sha256": "6853de254f0c60fb1a8cf7cde452b0b8d46ef2f12f611e3af440f0349708a8f9"
+  },
+  "qmsum_compaction/142424f81353a02cd298/train-1220": {
+    "domain": "Product",
+    "transcript_sha256": "73a690343296957263dbc98e1810cd56d1e26e9b4cbed8dc002b033dab8551c0"
+  },
+  "qmsum_compaction/142424f81353a02cd298/train-1221": {
+    "domain": "Product",
+    "transcript_sha256": "73a690343296957263dbc98e1810cd56d1e26e9b4cbed8dc002b033dab8551c0"
+  },
+  "qmsum_compaction/0e26d94c042f4f4fb273/validation-0": {
+    "domain": "Academic",
+    "transcript_sha256": "b58c96fad6ab45e4ac783ea91d6723627304296c168d637e129f82ec53677f31"
+  },
+  "qmsum_compaction/0e26d94c042f4f4fb273/validation-1": {
+    "domain": "Academic",
+    "transcript_sha256": "b58c96fad6ab45e4ac783ea91d6723627304296c168d637e129f82ec53677f31"
+  },
+  "qmsum_compaction/e02f624a5bf4c15995b7/validation-5": {
+    "domain": "Product",
+    "transcript_sha256": "47f0130cdebae1997599ebde86b485f8e0c3328a8cf3fbcd97140aa55e96fbfc"
+  },
+  "qmsum_compaction/e02f624a5bf4c15995b7/validation-6": {
+    "domain": "Product",
+    "transcript_sha256": "47f0130cdebae1997599ebde86b485f8e0c3328a8cf3fbcd97140aa55e96fbfc"
+  },
+  "qmsum_compaction/236496ae834572a99559/validation-12": {
+    "domain": "Product",
+    "transcript_sha256": "591962b176dafd73b7b621122e38075a554b788b8e0b2bea3dd6eb28fabaf1c3"
+  },
+  "qmsum_compaction/236496ae834572a99559/validation-13": {
+    "domain": "Product",
+    "transcript_sha256": "591962b176dafd73b7b621122e38075a554b788b8e0b2bea3dd6eb28fabaf1c3"
+  },
+  "qmsum_compaction/a91551069591198a13c4/validation-19": {
+    "domain": "Product",
+    "transcript_sha256": "ed61e27fe26b22cfbe7bbe16d6472d615288eafaa033345a89fc5919a5f279d9"
+  },
+  "qmsum_compaction/a91551069591198a13c4/validation-20": {
+    "domain": "Product",
+    "transcript_sha256": "ed61e27fe26b22cfbe7bbe16d6472d615288eafaa033345a89fc5919a5f279d9"
+  },
+  "qmsum_compaction/db19930f6237908c7950/validation-27": {
+    "domain": "Product",
+    "transcript_sha256": "64542e4727b8a281f8512efd95cfac243cd27594e5604a4ca1a0bf423faf6a96"
+  },
+  "qmsum_compaction/db19930f6237908c7950/validation-28": {
+    "domain": "Product",
+    "transcript_sha256": "64542e4727b8a281f8512efd95cfac243cd27594e5604a4ca1a0bf423faf6a96"
+  },
+  "qmsum_compaction/ed5480d8285f44715627/validation-34": {
+    "domain": "Product",
+    "transcript_sha256": "f311734d48f06024f6401d1b93d5c6fe00c58ef67baeb34c669911b21d7e2952"
+  },
+  "qmsum_compaction/ed5480d8285f44715627/validation-35": {
+    "domain": "Product",
+    "transcript_sha256": "f311734d48f06024f6401d1b93d5c6fe00c58ef67baeb34c669911b21d7e2952"
+  },
+  "qmsum_compaction/2856b16c521f1ee93386/validation-44": {
+    "domain": "Academic",
+    "transcript_sha256": "394db0fe168ae6bcadbe116460b5075f6d03d47a9a2727e66307cbdf537d7187"
+  },
+  "qmsum_compaction/2856b16c521f1ee93386/validation-45": {
+    "domain": "Academic",
+    "transcript_sha256": "394db0fe168ae6bcadbe116460b5075f6d03d47a9a2727e66307cbdf537d7187"
+  },
+  "qmsum_compaction/74a1e55a9ad4f30af587/validation-49": {
+    "domain": "Product",
+    "transcript_sha256": "85c556f839ee1f38210c8e5bae0eb40a1cf753f5b7b1c5719ebfbf79667184e6"
+  },
+  "qmsum_compaction/74a1e55a9ad4f30af587/validation-50": {
+    "domain": "Product",
+    "transcript_sha256": "85c556f839ee1f38210c8e5bae0eb40a1cf753f5b7b1c5719ebfbf79667184e6"
+  },
+  "qmsum_compaction/0296cac2245ef244cb46/validation-59": {
+    "domain": "Product",
+    "transcript_sha256": "8e22cdeb5f2729fc46952b1d3eeff083b990ca2d3037336598d03e40c0f8dee2"
+  },
+  "qmsum_compaction/0296cac2245ef244cb46/validation-60": {
+    "domain": "Product",
+    "transcript_sha256": "8e22cdeb5f2729fc46952b1d3eeff083b990ca2d3037336598d03e40c0f8dee2"
+  },
+  "qmsum_compaction/ef0d510339fcbcff8f39/validation-66": {
+    "domain": "Product",
+    "transcript_sha256": "459e26881dd9e838563fc217307bf7ad249218306497eb823189b8130e38dc85"
+  },
+  "qmsum_compaction/ef0d510339fcbcff8f39/validation-67": {
+    "domain": "Product",
+    "transcript_sha256": "459e26881dd9e838563fc217307bf7ad249218306497eb823189b8130e38dc85"
+  },
+  "qmsum_compaction/36c783203d361d056029/validation-73": {
+    "domain": "Academic",
+    "transcript_sha256": "8fc5817c1ab2794d0f9349c42746d420a88ca34c80beca7ed4b0f755a66d7820"
+  },
+  "qmsum_compaction/36c783203d361d056029/validation-74": {
+    "domain": "Academic",
+    "transcript_sha256": "8fc5817c1ab2794d0f9349c42746d420a88ca34c80beca7ed4b0f755a66d7820"
+  },
+  "qmsum_compaction/ee0a1a8e07eb7bde7b8a/validation-93": {
+    "domain": "Product",
+    "transcript_sha256": "dc7070f78313e29d5e40d46d59c4702bac850dcd7889444c484b6e0981f2a420"
+  },
+  "qmsum_compaction/ee0a1a8e07eb7bde7b8a/validation-94": {
+    "domain": "Product",
+    "transcript_sha256": "dc7070f78313e29d5e40d46d59c4702bac850dcd7889444c484b6e0981f2a420"
+  },
+  "qmsum_compaction/7e65c70bbefd7af48c7c/validation-99": {
+    "domain": "Product",
+    "transcript_sha256": "afba21c5bc98a090bb84b9cc8b8029fcfe99356f6ed636092bb40422c48274c3"
+  },
+  "qmsum_compaction/7e65c70bbefd7af48c7c/validation-100": {
+    "domain": "Product",
+    "transcript_sha256": "afba21c5bc98a090bb84b9cc8b8029fcfe99356f6ed636092bb40422c48274c3"
+  },
+  "qmsum_compaction/98e2843d17a5f97be208/validation-132": {
+    "domain": "Academic",
+    "transcript_sha256": "2b8b60ce7d4396af2def45ec893b7e96f165d450991e3c59c594145ff54fcb9a"
+  },
+  "qmsum_compaction/98e2843d17a5f97be208/validation-133": {
+    "domain": "Academic",
+    "transcript_sha256": "2b8b60ce7d4396af2def45ec893b7e96f165d450991e3c59c594145ff54fcb9a"
+  },
+  "qmsum_compaction/492926d977ff91737d47/validation-139": {
+    "domain": "Product",
+    "transcript_sha256": "4fa89763ded308ebdb82771a26a9b86e4cb7f5f07b18b63b1d3a6693445a823a"
+  },
+  "qmsum_compaction/492926d977ff91737d47/validation-140": {
+    "domain": "Product",
+    "transcript_sha256": "4fa89763ded308ebdb82771a26a9b86e4cb7f5f07b18b63b1d3a6693445a823a"
+  },
+  "qmsum_compaction/0ae246ccbe3f698f2d0f/validation-159": {
+    "domain": "Academic",
+    "transcript_sha256": "3e5982c07c68e3544bd9e52a506f4060d203db42176e25d4ba35287ff7ded9d5"
+  },
+  "qmsum_compaction/0ae246ccbe3f698f2d0f/validation-160": {
+    "domain": "Academic",
+    "transcript_sha256": "3e5982c07c68e3544bd9e52a506f4060d203db42176e25d4ba35287ff7ded9d5"
+  },
+  "qmsum_compaction/d24cd3bc051328ac7a65/validation-166": {
+    "domain": "Product",
+    "transcript_sha256": "f7913e5269f11bf60753362a0d0b284f4d6d16708ef402337b716feb3a31ed68"
+  },
+  "qmsum_compaction/d24cd3bc051328ac7a65/validation-167": {
+    "domain": "Product",
+    "transcript_sha256": "f7913e5269f11bf60753362a0d0b284f4d6d16708ef402337b716feb3a31ed68"
+  },
+  "qmsum_compaction/8b2b71b52a51eec492e0/validation-173": {
+    "domain": "Product",
+    "transcript_sha256": "2601f593e96238efa59e57b78f1d7fe53ef5f324fbff436013214b834a2d367a"
+  },
+  "qmsum_compaction/8b2b71b52a51eec492e0/validation-174": {
+    "domain": "Product",
+    "transcript_sha256": "2601f593e96238efa59e57b78f1d7fe53ef5f324fbff436013214b834a2d367a"
+  },
+  "qmsum_compaction/b5113a95eb2e8b0ecbc5/validation-194": {
+    "domain": "Product",
+    "transcript_sha256": "5eeff220d9950ed7ba787d5a09ede459b845f85907718853f09feaa99c263540"
+  },
+  "qmsum_compaction/b5113a95eb2e8b0ecbc5/validation-195": {
+    "domain": "Product",
+    "transcript_sha256": "5eeff220d9950ed7ba787d5a09ede459b845f85907718853f09feaa99c263540"
+  },
+  "qmsum_compaction/867d0d2fcfe4a30493d6/validation-203": {
+    "domain": "Product",
+    "transcript_sha256": "5f7399e6d0eb0a88ed4e6eb71447938a254144384a1552a2ff3e1a649d674c82"
+  },
+  "qmsum_compaction/867d0d2fcfe4a30493d6/validation-204": {
+    "domain": "Product",
+    "transcript_sha256": "5f7399e6d0eb0a88ed4e6eb71447938a254144384a1552a2ff3e1a649d674c82"
+  },
+  "qmsum_compaction/c3b9009f8a05312fa4d1/validation-210": {
+    "domain": "Product",
+    "transcript_sha256": "58caba294bd19962a6f61a7e775f7065c011dbcfae772ea28a0ce05e6a8fb8be"
+  },
+  "qmsum_compaction/c3b9009f8a05312fa4d1/validation-211": {
+    "domain": "Product",
+    "transcript_sha256": "58caba294bd19962a6f61a7e775f7065c011dbcfae772ea28a0ce05e6a8fb8be"
+  },
+  "qmsum_compaction/5e485aba4f3096a6b3b0/validation-217": {
+    "domain": "Product",
+    "transcript_sha256": "741af9fa28bee086ebc55362c4120c56f512788e5ec608ddb462ca1b0509ed2c"
+  },
+  "qmsum_compaction/5e485aba4f3096a6b3b0/validation-218": {
+    "domain": "Product",
+    "transcript_sha256": "741af9fa28bee086ebc55362c4120c56f512788e5ec608ddb462ca1b0509ed2c"
+  },
+  "qmsum_compaction/4579a7db36b3132484ac/validation-224": {
+    "domain": "Academic",
+    "transcript_sha256": "060993ed2aa8edfafbac42c3ddf7e840dd3d0b41fd7ea3bd9473147b52b76828"
+  },
+  "qmsum_compaction/4579a7db36b3132484ac/validation-225": {
+    "domain": "Academic",
+    "transcript_sha256": "060993ed2aa8edfafbac42c3ddf7e840dd3d0b41fd7ea3bd9473147b52b76828"
+  },
+  "qmsum_compaction/cbc2a9db3b2243a5052e/validation-228": {
+    "domain": "Academic",
+    "transcript_sha256": "9803d5fa1c0d0f9bbbe8c1164a7c86b4d967b966cbac6927e0e8e6f8bc3fe759"
+  },
+  "qmsum_compaction/cbc2a9db3b2243a5052e/validation-229": {
+    "domain": "Academic",
+    "transcript_sha256": "9803d5fa1c0d0f9bbbe8c1164a7c86b4d967b966cbac6927e0e8e6f8bc3fe759"
+  },
+  "qmsum_compaction/5a2696fd6562859d77a4/validation-233": {
+    "domain": "Academic",
+    "transcript_sha256": "028c95abf712e012ab4843ce004e7f1485fbbf2a9cf3e35f336fe5326ccf1932"
+  },
+  "qmsum_compaction/5a2696fd6562859d77a4/validation-234": {
+    "domain": "Academic",
+    "transcript_sha256": "028c95abf712e012ab4843ce004e7f1485fbbf2a9cf3e35f336fe5326ccf1932"
+  },
+  "qmsum_compaction/52199c176d6b74e9c27b/validation-240": {
+    "domain": "Product",
+    "transcript_sha256": "bba3961b0a7bb06254e252eaa00a7e66bd8e502c34b6c7fd1b2c6a8a3586814b"
+  },
+  "qmsum_compaction/52199c176d6b74e9c27b/validation-241": {
+    "domain": "Product",
+    "transcript_sha256": "bba3961b0a7bb06254e252eaa00a7e66bd8e502c34b6c7fd1b2c6a8a3586814b"
+  },
+  "qmsum_compaction/8700b3b2d7471100edb6/validation-255": {
+    "domain": "Academic",
+    "transcript_sha256": "fd6cc52ae71cd0967a18d06462ed37d259df69e82976c656dfc4b644e3bc53bd"
+  },
+  "qmsum_compaction/8700b3b2d7471100edb6/validation-256": {
+    "domain": "Academic",
+    "transcript_sha256": "fd6cc52ae71cd0967a18d06462ed37d259df69e82976c656dfc4b644e3bc53bd"
+  },
+  "qmsum_compaction/9ac588e9506d78d62b5f/validation-262": {
+    "domain": "Product",
+    "transcript_sha256": "eaed3509347914a9ced4c451f5974dc86216551e4b9861ed35c9672f96e12e12"
+  },
+  "qmsum_compaction/9ac588e9506d78d62b5f/validation-263": {
+    "domain": "Product",
+    "transcript_sha256": "eaed3509347914a9ced4c451f5974dc86216551e4b9861ed35c9672f96e12e12"
+  },
+  "qmsum_compaction/900a69512a8cc92fb0da/validation-265": {
+    "domain": "Product",
+    "transcript_sha256": "4ecf10e555141c19588866ec52d9f7934441658c53ca4087b034791af4f55417"
+  },
+  "qmsum_compaction/900a69512a8cc92fb0da/validation-266": {
+    "domain": "Product",
+    "transcript_sha256": "4ecf10e555141c19588866ec52d9f7934441658c53ca4087b034791af4f55417"
+  }
+}
