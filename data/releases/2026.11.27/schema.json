@@ -1,0 +1,122 @@
+{
+  "fields": [
+    {
+      "name": "dataset_version",
+      "type": "string"
+    },
+    {
+      "name": "example_id",
+      "type": "string"
+    },
+    {
+      "name": "source",
+      "type": "string"
+    },
+    {
+      "name": "source_url",
+      "type": "string"
+    },
+    {
+      "name": "source_license",
+      "type": "string"
+    },
+    {
+      "name": "source_task_id",
+      "type": "string"
+    },
+    {
+      "name": "task_group_id",
+      "type": "string"
+    },
+    {
+      "name": "native_task_identity",
+      "type": "string"
+    },
+    {
+      "name": "evaluation_split",
+      "type": "string"
+    },
+    {
+      "name": "source_split",
+      "type": "string"
+    },
+    {
+      "name": "task_family",
+      "type": "string"
+    },
+    {
+      "name": "phase",
+      "type": "string"
+    },
+    {
+      "name": "phase_provenance",
+      "type": "string"
+    },
+    {
+      "name": "worker_protocol",
+      "type": "string"
+    },
+    {
+      "name": "router_input_json",
+      "type": "string"
+    },
+    {
+      "name": "prepared_worker_prompt",
+      "type": "string"
+    },
+    {
+      "name": "worker_prompt_sha256",
+      "type": "string"
+    },
+    {
+      "name": "grader_spec_json",
+      "type": "string"
+    },
+    {
+      "name": "grader_spec_original_sha256",
+      "type": "string"
+    },
+    {
+      "name": "source_provenance_json",
+      "type": "string"
+    },
+    {
+      "name": "annotation_disposition",
+      "type": "string"
+    },
+    {
+      "name": "annotation_method",
+      "type": "string"
+    },
+    {
+      "name": "annotations_json",
+      "type": "string"
+    },
+    {
+      "name": "annotation_source_payload_json",
+      "type": "string"
+    },
+    {
+      "name": "annotation_source_payload_sha256",
+      "type": "string"
+    },
+    {
+      "name": "routing_views_json",
+      "type": "string"
+    },
+    {
+      "name": "grader_requires_external_assets",
+      "type": "bool"
+    }
+  ],
+  "json_columns": [
+    "router_input_json",
+    "grader_spec_json",
+    "source_provenance_json",
+    "annotations_json",
+    "annotation_source_payload_json",
+    "routing_views_json"
+  ],
+  "task_group_id": "SHA256 alias preserving original component equivalence and split membership",
+  "grader_assets": "External runtime assets are not embedded. Redacted host references are opaque identifiers, not downloadable content hashes."
+}

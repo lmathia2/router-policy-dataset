@@ -1,0 +1,246 @@
+{
+  "checked_on": "2026-11-27",
+  "scope": "Publisher-declared dataset metadata; missing, custom, gated and mixed-origin sources require separate review.",
+  "datasets": [
+    {
+      "repo_id": "EleutherAI/hendrycks_math",
+      "license": "mit",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/EleutherAI/hendrycks_math"
+    },
+    {
+      "repo_id": "lukaemon/bbh",
+      "license": "not declared",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/lukaemon/bbh"
+    },
+    {
+      "repo_id": "Rowan/hellaswag",
+      "license": "not declared",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/Rowan/hellaswag"
+    },
+    {
+      "repo_id": "allenai/winogrande",
+      "license": "not declared",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/allenai/winogrande"
+    },
+    {
+      "repo_id": "tau/commonsense_qa",
+      "license": "mit",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/tau/commonsense_qa"
+    },
+    {
+      "repo_id": "allenai/ai2_arc",
+      "license": "cc-by-sa-4.0",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/allenai/ai2_arc"
+    },
+    {
+      "repo_id": "facebook/anli",
+      "license": "cc-by-nc-4.0",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/facebook/anli"
+    },
+    {
+      "repo_id": "google-research-datasets/paws",
+      "license": "other",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/google-research-datasets/paws"
+    },
+    {
+      "repo_id": "legacy-datasets/banking77",
+      "license": "cc-by-4.0",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/legacy-datasets/banking77"
+    },
+    {
+      "repo_id": "stanfordnlp/coqa",
+      "license": "other",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/stanfordnlp/coqa"
+    },
+    {
+      "repo_id": "gorilla-llm/Berkeley-Function-Calling-Leaderboard",
+      "license": "apache-2.0",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard"
+    },
+    {
+      "repo_id": "glaiveai/glaive-function-calling-v2",
+      "license": "apache-2.0",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/glaiveai/glaive-function-calling-v2"
+    },
+    {
+      "repo_id": "google/IFEval",
+      "license": "apache-2.0",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/google/IFEval"
+    },
+    {
+      "repo_id": "allenai/IFBench_test",
+      "license": "not declared",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/allenai/IFBench_test"
+    },
+    {
+      "repo_id": "ulab-ai/xRouteBench",
+      "license": "not declared",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/ulab-ai/xRouteBench"
+    },
+    {
+      "repo_id": "NPULH/LLMRouterBench",
+      "license": "not declared",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/NPULH/LLMRouterBench"
+    },
+    {
+      "repo_id": "bigcode/bigcodebench",
+      "license": "apache-2.0",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/bigcode/bigcodebench"
+    },
+    {
+      "repo_id": "evalplus/humanevalplus",
+      "license": "apache-2.0",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/evalplus/humanevalplus"
+    },
+    {
+      "repo_id": "openai/gdpval",
+      "license": "not declared",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/openai/gdpval"
+    },
+    {
+      "repo_id": "nguha/legalbench",
+      "license": "cc-by-4.0",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/nguha/legalbench"
+    },
+    {
+      "repo_id": "openlifescienceai/medqa",
+      "license": "not declared",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/openlifescienceai/medqa"
+    },
+    {
+      "repo_id": "openlifescienceai/medmcqa",
+      "license": "apache-2.0",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/openlifescienceai/medmcqa"
+    },
+    {
+      "repo_id": "qiaojin/PubMedQA",
+      "license": "mit",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/qiaojin/PubMedQA"
+    },
+    {
+      "repo_id": "math-ai/aime25",
+      "license": "apache-2.0",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/math-ai/aime25"
+    },
+    {
+      "repo_id": "stanfordnlp/sst2",
+      "license": "unknown",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/stanfordnlp/sst2"
+    },
+    {
+      "repo_id": "fancyzhx/ag_news",
+      "license": "unknown",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/fancyzhx/ag_news"
+    },
+    {
+      "repo_id": "stanfordnlp/imdb",
+      "license": "other",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/stanfordnlp/imdb"
+    },
+    {
+      "repo_id": "NExTplusplus/TAT-QA",
+      "license": "not declared",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/NExTplusplus/TAT-QA"
+    },
+    {
+      "repo_id": "princeton-nlp/SWE-bench_Verified",
+      "license": "not declared",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/princeton-nlp/SWE-bench_Verified"
+    },
+    {
+      "repo_id": "openai/gsm8k",
+      "license": "mit",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/openai/gsm8k"
+    },
+    {
+      "repo_id": "google-research-datasets/mbpp",
+      "license": "cc-by-4.0",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/google-research-datasets/mbpp"
+    },
+    {
+      "repo_id": "truthfulqa/truthful_qa",
+      "license": "apache-2.0",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/truthfulqa/truthful_qa"
+    },
+    {
+      "repo_id": "TIGER-Lab/MMLU-Pro",
+      "license": "mit",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro"
+    },
+    {
+      "repo_id": "allenai/qasper",
+      "license": "cc-by-4.0",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/allenai/qasper"
+    },
+    {
+      "repo_id": "withmartian/routerbench",
+      "license": "not declared",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/withmartian/routerbench"
+    },
+    {
+      "repo_id": "xlangai/spider",
+      "license": "cc-by-sa-4.0",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/xlangai/spider"
+    },
+    {
+      "repo_id": "Yale-LILY/spider",
+      "license": "not declared",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/Yale-LILY/spider"
+    },
+    {
+      "repo_id": "czyssrs/FinQA",
+      "license": "not declared",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/czyssrs/FinQA"
+    },
+    {
+      "repo_id": "dreamerdeo/finqa",
+      "license": "not declared",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/dreamerdeo/finqa"
+    },
+    {
+      "repo_id": "NExTplusplus/TAT-QA",
+      "license": "not declared",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/NExTplusplus/TAT-QA"
+    }
+  ]
+}

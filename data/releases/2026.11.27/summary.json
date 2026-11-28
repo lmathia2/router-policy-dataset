@@ -1,0 +1,256 @@
+{
+  "dataset_version": "2026.11.27",
+  "edition": "new publication projection; original releases preserved",
+  "internal_catalogue_cases": 124764,
+  "public_main_cases": 45909,
+  "public_auxiliary_cases": 532,
+  "public_total_cases": 46441,
+  "public_matched_cases": 902,
+  "public_matched_worlds": 902,
+  "internal_annotation_panel_cases": 1803,
+  "internal_strict_qualified": 1711,
+  "internal_partial_unknown": 3,
+  "internal_bounded_exhausted": 89,
+  "internal_pending": 0,
+  "public_matched_splits": {
+    "development": 132,
+    "probe_support": 194,
+    "locked_test": 576
+  },
+  "public_families": {
+    "classification_extraction": 300,
+    "closed_book_qa": 300,
+    "coding": 587,
+    "documents_spreadsheets": 789,
+    "domain_knowledge": 1758,
+    "finance_analysis": 15450,
+    "grounded_qa_retrieval": 4578,
+    "math_logic": 717,
+    "planning_scheduling": 10800,
+    "sql_data_analysis": 7822,
+    "tools_workflows": 2808,
+    "writing_instructions": 532
+  },
+  "public_phases": {
+    "compact": 1499,
+    "gather": 1499,
+    "plan": 3656,
+    "produce": 30248,
+    "recover": 4414,
+    "verify": 5125
+  },
+  "public_matched_families": {
+    "classification_extraction": 8,
+    "closed_book_qa": 41,
+    "coding": 117,
+    "documents_spreadsheets": 117,
+    "domain_knowledge": 3,
+    "finance_analysis": 74,
+    "grounded_qa_retrieval": 146,
+    "math_logic": 4,
+    "planning_scheduling": 190,
+    "sql_data_analysis": 76,
+    "tools_workflows": 126
+  },
+  "public_matched_phases": {
+    "compact": 33,
+    "gather": 31,
+    "plan": 148,
+    "produce": 456,
+    "recover": 114,
+    "verify": 120
+  },
+  "withheld": [
+    {
+      "source": "ag_news",
+      "reason": "data_license_or_scope_pending",
+      "cases": 300
+    },
+    {
+      "source": "aime2025",
+      "reason": "data_license_or_scope_pending",
+      "cases": 30
+    },
+    {
+      "source": "anli",
+      "reason": "data_license_or_scope_pending",
+      "cases": 300
+    },
+    {
+      "source": "appworld_completion_readiness",
+      "reason": "data_license_or_scope_pending",
+      "cases": 9
+    },
+    {
+      "source": "arc_crm_native_preflight",
+      "reason": "data_license_or_scope_pending",
+      "cases": 56
+    },
+    {
+      "source": "bbh",
+      "reason": "data_license_or_scope_pending",
+      "cases": 149
+    },
+    {
+      "source": "constructed_decision_checks_v1",
+      "reason": "data_license_or_scope_pending",
+      "cases": 108
+    },
+    {
+      "source": "coqa",
+      "reason": "data_license_or_scope_pending",
+      "cases": 300
+    },
+    {
+      "source": "finqa_official",
+      "reason": "data_license_or_scope_pending",
+      "cases": 1970
+    },
+    {
+      "source": "gdpval_financial_checkpoints",
+      "reason": "data_license_or_scope_pending",
+      "cases": 1
+    },
+    {
+      "source": "gdpval_professional_checkpoints",
+      "reason": "data_license_or_scope_pending",
+      "cases": 3
+    },
+    {
+      "source": "hellaswag",
+      "reason": "data_license_or_scope_pending",
+      "cases": 284
+    },
+    {
+      "source": "hotpotqa",
+      "reason": "data_license_or_scope_pending",
+      "cases": 10
+    },
+    {
+      "source": "ifbench",
+      "reason": "data_license_or_scope_pending",
+      "cases": 261
+    },
+    {
+      "source": "imdb",
+      "reason": "data_license_or_scope_pending",
+      "cases": 299
+    },
+    {
+      "source": "legalbench",
+      "reason": "data_license_or_scope_pending",
+      "cases": 225
+    },
+    {
+      "source": "llmrouterbench",
+      "reason": "data_license_or_scope_pending",
+      "cases": 12436
+    },
+    {
+      "source": "medqa",
+      "reason": "data_license_or_scope_pending",
+      "cases": 300
+    },
+    {
+      "source": "office_mail_evidence",
+      "reason": "data_license_or_scope_pending",
+      "cases": 6
+    },
+    {
+      "source": "paws",
+      "reason": "data_license_or_scope_pending",
+      "cases": 300
+    },
+    {
+      "source": "public_terminal_recovery_slice",
+      "reason": "data_license_or_scope_pending",
+      "cases": 5
+    },
+    {
+      "source": "qmsum_compaction",
+      "reason": "data_license_or_scope_pending",
+      "cases": 394
+    },
+    {
+      "source": "routerbench_items",
+      "reason": "data_license_or_scope_pending",
+      "cases": 34128
+    },
+    {
+      "source": "searchqa",
+      "reason": "data_license_or_scope_pending",
+      "cases": 16973
+    },
+    {
+      "source": "sst2",
+      "reason": "data_license_or_scope_pending",
+      "cases": 300
+    },
+    {
+      "source": "swe_verified_coding_gather",
+      "reason": "data_license_or_scope_pending",
+      "cases": 64
+    },
+    {
+      "source": "swe_verified_coding_planning",
+      "reason": "data_license_or_scope_pending",
+      "cases": 150
+    },
+    {
+      "source": "swegym_openhands_handoff",
+      "reason": "data_license_or_scope_pending",
+      "cases": 3
+    },
+    {
+      "source": "synthetic",
+      "reason": "data_license_or_scope_pending",
+      "cases": 6
+    },
+    {
+      "source": "tau2_cancellation_checkpoint",
+      "reason": "data_license_or_scope_pending",
+      "cases": 24
+    },
+    {
+      "source": "tau2_multi_operation_checkpoint",
+      "reason": "data_license_or_scope_pending",
+      "cases": 42
+    },
+    {
+      "source": "terminal_bench_calendar_checkpoints",
+      "reason": "data_license_or_scope_pending",
+      "cases": 3
+    },
+    {
+      "source": "terminal_bench_regex_checkpoints",
+      "reason": "data_license_or_scope_pending",
+      "cases": 2
+    },
+    {
+      "source": "theagentcompany",
+      "reason": "data_license_or_scope_pending",
+      "cases": 9
+    },
+    {
+      "source": "trivia_qa",
+      "reason": "data_license_or_scope_pending",
+      "cases": 159
+    },
+    {
+      "source": "winogrande",
+      "reason": "data_license_or_scope_pending",
+      "cases": 285
+    },
+    {
+      "source": "xroutebench",
+      "reason": "data_license_or_scope_pending",
+      "cases": 8429
+    }
+  ],
+  "original_held_sources_not_republished": true,
+  "no_worker_responses_in_public_export": true,
+  "candidate_roster_and_rate_card_external": true,
+  "cache_scenarios_simulated_externally": true,
+  "frozen_public_subset_selection": "data-license declaration/scope and portable source input only; no worker outcomes used",
+  "all_public_eight_views_match_original_frozen_hashes": true
+}

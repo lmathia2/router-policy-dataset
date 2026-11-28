@@ -1,0 +1,20 @@
+{
+  "dataset_version": "2026.11.27",
+  "assets_are_separate_from_task_rows": true,
+  "assets": [
+    {
+      "source": "spreadsheetbench_verified",
+      "description": "Original verified-400 workbook inputs and references. Use only case IDs admitted by this release; the complete upstream archive is not itself an admission list.",
+      "url": "https://raw.githubusercontent.com/RUCKBReasoning/SpreadsheetBench/49b73a94775fb489063f60ca1865e3a650079a79/data/spreadsheetbench_verified_400.tar.gz",
+      "sha256": "10ef893dd29cb13ab97143ea787e68cdc9574a13873ab9a54e50b31dc03fc949",
+      "data_license": "CC-BY-SA-4.0",
+      "evaluator_url": "https://github.com/RUCKBReasoning/SpreadsheetBench/tree/49b73a94775fb489063f60ca1865e3a650079a79/evaluation"
+    },
+    {
+      "source": "spider",
+      "description": "Download the original Spider databases and native evaluation environment from the upstream publisher. No SQLite databases or execution environment are embedded in the case Parquet files.",
+      "url": "https://huggingface.co/datasets/xlangai/spider",
+      "data_license": "CC-BY-SA-4.0"
+    }
+  ]
+}

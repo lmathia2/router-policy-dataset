@@ -1,0 +1,18 @@
+{
+  "dataset_version": "2026.11.27",
+  "status": "passed",
+  "tests": 5,
+  "all902_matched_cases_eight_view_loader_checks": true,
+  "all_data_manifest_hashes_verified": true,
+  "private_home_and_live_key_pattern_scan": "passed; not a proof that every upstream source contains no personal information",
+  "immutable_existing_edition_guard": "passed; manifest hash unchanged",
+  "public_main_cases": 45909,
+  "public_auxiliary_cases": 532,
+  "public_matched_cases": 902,
+  "source_inventory_labels": 66,
+  "public_source_labels": 29,
+  "python": "3.12.10",
+  "pyarrow": "23.0.1",
+  "no_provider_calls_or_worker_generation": true,
+  "upstream_assets_and_native_runtimes_not_fully_bundled": true
+}
