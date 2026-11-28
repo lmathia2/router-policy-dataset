@@ -1,7 +1,7 @@
 {
-  "dataset_version": "2026.11.27.1",
+  "dataset_version": "2026.11.28",
   "status": "passed",
-  "tests": 7,
+  "tests": 12,
   "all_data_manifest_hashes_verified": true,
   "private_home_and_live_key_pattern_scan": "passed; not a proof that every upstream source contains no personal information",
   "immutable_existing_edition_guard": "passed; manifest hash unchanged",
@@ -18,5 +18,21 @@
   "original_constructed_collection": 1,
   "all_matched_cases_eight_view_loader_checks": true,
   "source_and_upstream_counts_recomputed_from_all_published_rows": true,
-  "per_subset_license_filters_checked": true
+  "per_subset_license_filters_checked": true,
+  "all_published_source_labels_have_test_cases": true,
+  "all_37_external_datasets_have_test_cases": true,
+  "cross_split_worlds": 0,
+  "cross_split_corrected_native_identities": 0,
+  "cross_split_exact_worker_inputs": 0,
+  "cross_split_exact_nontrivial_states": 0,
+  "all_old_test_cases_still_test": true,
+  "split_assignment_changes": 599,
+  "test_cases": 15790,
+  "matched_test_cases": 645,
+  "requires_fresh_fit_if_parent_training_was_used": true,
+  "all_parent_payloads_graders_annotations_views_preserved": true,
+  "finqa_report_payloads_checked": 784,
+  "cross_split_exact_finqa_report_payloads": 0,
+  "all_three_edition_manifests_verified": true,
+  "prior_edition_data_unchanged": true
 }

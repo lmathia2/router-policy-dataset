@@ -29,7 +29,11 @@ def source_statistics(tracks, source_rules):
                 auxiliary_cases=sum(t == 'auxiliary' for t, _ in items),
                 distinct_tasks=len({r['native_task_identity'] for r in values}),
                 source_worlds=len({r['task_group_id'] for r in values}),
+                split_components=len({r.get('split_component_id', r['task_group_id']) for r in values}),
                 qualified_matched_cases=sum(r['example_id'] in matched for r in values),
+                qualified_matched_development=sum(r['example_id'] in matched and r['evaluation_split'] == 'development' for r in values),
+                qualified_matched_probe_support=sum(r['example_id'] in matched and r['evaluation_split'] == 'probe_support' for r in values),
+                qualified_matched_locked_test=sum(r['example_id'] in matched and r['evaluation_split'] == 'locked_test' for r in values),
                 development=counts['development'], probe_support=counts['probe_support'], locked_test=counts['locked_test']))
         assert sum(r['cases'] for r in records) == len(rows)
         result[grouping] = records

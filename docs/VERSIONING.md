@@ -20,3 +20,5 @@ This projection is not byte-identical to older internal Parquet schemas.
 Public subset membership depends on source licensing and portability, never
 candidate performance. It does not replace the original frozen test IDs or
 claim that metadata-only sources are publicly downloadable here.
+
+Version 2026.11.28 deliberately creates new evaluation roles while preserving all prior test assignments. It is compatible at the task payload level, not at the old training membership level; retrain using the new roles before reporting held-out results. Original source worlds remain intact; split_component_id additionally groups exact related inputs.

@@ -1,3 +1,7 @@
+# 2026.11.28
+
+New grouped source-complete split edition. All 51,151 cases and 1,053 matched checkpoints retained; 599 development/support cases promoted to locked test, with every old test case preserved. Every published source label and upstream dataset has test cases. CL-Bench/OfficeBench single worlds are held out in full. Spider integer identity aliases are corrected to include native source split. Input/annotation/view contents and licenses are unchanged. Adds per-case split assignments, component IDs, exact/group leakage audit and qualified-matched counts by split. See SPLITS.md: historical training exposure requires a fresh fit, and exact/group checks cannot prove absence of all semantic duplicates or pretraining contamination.
+
 # 2026.11.27.1
 
 Expanded current edition: 51,151 published cases (4,710 more than the first publication), 1,053 qualified matched checkpoints, 52 normalized source labels. Adds cleared Tau2, Terminal-Bench, FinQA and other source/subset material; records explicit remaining restrictions. Adds source/upstream CSV and JSON statistics, split counts, distinct tasks/worlds and review evidence. Source counts are generated from published rows and checked against them. Original v2026.11.27 files and tag are unchanged. Candidate response generation remains deferred.

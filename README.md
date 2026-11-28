@@ -1,6 +1,6 @@
 # Router Policy Dataset
 
-**Version 2026.11.27.1** — a new, versioned dataset publication for offline model/effort routing and pre-call decision research. The older `router-policy-bench` repository and internal dataset editions remain unchanged.
+**Version 2026.11.28** — a new, versioned dataset publication for offline model/effort routing and pre-call decision research. The older `router-policy-bench` repository and internal dataset editions remain unchanged.
 
 - **51,151 public task cases** across 17 families and all six phases.
 - **1,053 qualified checkpoints** with all four routing representations × phase off/on. This matched track is a subset of the task cases, not extra cases.
@@ -14,7 +14,7 @@ Read the [dataset card](DATASET_CARD.md), including its full [original-source li
 ## Quick start
 
 ```bash
-git clone --branch v2026.11.27.1 https://github.com/lmathia2/router-policy-dataset.git
+git clone --branch v2026.11.28 https://github.com/lmathia2/router-policy-dataset.git
 cd router-policy-dataset
 python -m pip install .
 ```
@@ -38,10 +38,12 @@ request = router_request(
 
 The rate card above is an empty structural example, not a usable pricing policy. No provider calls occur. Give a router the returned safe context/request, **never the full Parquet row**, which contains evaluator-only references. `load_cases(track='main')` reads primary tasks; `track='auxiliary'` reads separately scored native metrics; `track='matched'` reads the qualified public comparison subset. Every matched row contains its own eight frozen views.
 
-Data: [`data/releases/2026.11.27.1/`](data/releases/2026.11.27.1/). Validate with `python -m unittest discover -s tests -v`. Native assets/runtimes remain separate where required; see [asset references](docs/ASSETS.json). This is a data/loader release, not a complete portable native-grader runner or a measured routing benchmark result.
+Data: [`data/releases/2026.11.28/`](data/releases/2026.11.28/). Validate with `python -m unittest discover -s tests -v`. Native assets/runtimes remain separate where required; see [asset references](docs/ASSETS.json). This is a data/loader release, not a complete portable native-grader runner or a measured routing benchmark result.
 
 ## New editions
 
 Use a new version directory and tag for every correction. The exporter refuses to overwrite an existing edition. See [versioning](docs/VERSIONING.md), [publication steps](docs/REPRODUCING.md), and [release notes](docs/RELEASE_NOTES.md).
 
-ANLI is noncommercial-only; SWE source excerpts retain original repository terms. Read the source-specific notices before reuse. The earlier `v2026.11.27` edition remains unchanged; `v2026.11.27.1` is the expanded current edition.
+ANLI is noncommercial-only; SWE source excerpts retain original repository terms. Read the source-specific notices before reuse. Earlier editions remain unchanged. Version `v2026.11.28` adds grouped test coverage for every published source; see [split protocol and historical-exposure limitations](docs/SPLITS.md).
+
+All 52 published source labels now have locked-test cases. Use a fresh fit on this edition: 599 test cases previously belonged to parent development/support, so an already-trained router may have seen them. Single-world sources are held out in full.
