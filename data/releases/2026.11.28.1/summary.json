@@ -1,0 +1,175 @@
+{
+  "dataset_version": "2026.11.28.1",
+  "edition": "additive native-source and explicitly constructed world expansion",
+  "internal_catalogue_cases": 124764,
+  "public_main_cases": 52070,
+  "public_auxiliary_cases": 1399,
+  "public_total_cases": 53469,
+  "public_matched_cases": 1053,
+  "public_matched_worlds": 1051,
+  "internal_annotation_panel_cases": 1803,
+  "internal_strict_qualified": 1711,
+  "internal_partial_unknown": 3,
+  "internal_bounded_exhausted": 89,
+  "internal_pending": 0,
+  "public_matched_splits": {
+    "development": 172,
+    "probe_support": 236,
+    "locked_test": 645
+  },
+  "public_families": {
+    "classification_extraction": 906,
+    "closed_book_qa": 310,
+    "coding": 800,
+    "documents_spreadsheets": 807,
+    "domain_knowledge": 2717,
+    "enterprise_crm_analysis": 956,
+    "enterprise_policy_approval": 22,
+    "finance_analysis": 17420,
+    "grounded_qa_retrieval": 5184,
+    "math_logic": 717,
+    "office_enterprise": 918,
+    "planning_scheduling": 10800,
+    "sql_data_analysis": 7822,
+    "summarization_synthesis": 334,
+    "terminal_operations": 3,
+    "tools_workflows": 2960,
+    "writing_instructions": 793
+  },
+  "public_phases": {
+    "compact": 1833,
+    "gather": 1574,
+    "plan": 3801,
+    "produce": 35052,
+    "recover": 4442,
+    "verify": 6767
+  },
+  "public_matched_families": {
+    "classification_extraction": 25,
+    "closed_book_qa": 41,
+    "coding": 149,
+    "documents_spreadsheets": 117,
+    "domain_knowledge": 6,
+    "enterprise_crm_analysis": 1,
+    "enterprise_policy_approval": 11,
+    "finance_analysis": 84,
+    "grounded_qa_retrieval": 146,
+    "math_logic": 4,
+    "office_enterprise": 5,
+    "planning_scheduling": 190,
+    "sql_data_analysis": 76,
+    "summarization_synthesis": 62,
+    "terminal_operations": 2,
+    "tools_workflows": 134
+  },
+  "public_matched_phases": {
+    "compact": 95,
+    "gather": 47,
+    "plan": 164,
+    "produce": 490,
+    "recover": 118,
+    "verify": 139
+  },
+  "withheld": [
+    {
+      "source": "ag_news",
+      "reason": "unresolved_custom_corpus_terms",
+      "cases": 300
+    },
+    {
+      "source": "aime2025",
+      "reason": "unresolved_original_problem_rights",
+      "cases": 30
+    },
+    {
+      "source": "appworld_completion_readiness",
+      "reason": "known_encrypted_redistribution_requirement",
+      "cases": 9
+    },
+    {
+      "source": "coqa",
+      "reason": "uncleared_native_subset",
+      "cases": 194
+    },
+    {
+      "source": "gdpval_financial_checkpoints",
+      "reason": "unresolved_data_rights",
+      "cases": 1
+    },
+    {
+      "source": "gdpval_professional_checkpoints",
+      "reason": "unresolved_data_rights",
+      "cases": 3
+    },
+    {
+      "source": "hellaswag",
+      "reason": "unresolved_data_rights",
+      "cases": 284
+    },
+    {
+      "source": "imdb",
+      "reason": "unresolved_review_text_rights",
+      "cases": 299
+    },
+    {
+      "source": "llmrouterbench",
+      "reason": "known_use_restriction_no_mirroring_grant",
+      "cases": 12436
+    },
+    {
+      "source": "qmsum_compaction",
+      "reason": "uncleared_native_subset",
+      "cases": 60
+    },
+    {
+      "source": "routerbench_items",
+      "reason": "unresolved_collection_data_rights",
+      "cases": 34128
+    },
+    {
+      "source": "searchqa",
+      "reason": "unresolved_embedded_source_rights",
+      "cases": 16973
+    },
+    {
+      "source": "sst2",
+      "reason": "unresolved_review_text_rights",
+      "cases": 300
+    },
+    {
+      "source": "swe_verified_coding_planning",
+      "reason": "nonportable_host_path_in_task",
+      "cases": 5
+    },
+    {
+      "source": "swegym_openhands_handoff",
+      "reason": "unresolved_external_trajectory_license",
+      "cases": 3
+    },
+    {
+      "source": "trivia_qa",
+      "reason": "known_third_party_rights_not_granted",
+      "cases": 159
+    },
+    {
+      "source": "xroutebench",
+      "reason": "unresolved_collection_data_rights",
+      "cases": 8429
+    }
+  ],
+  "no_worker_responses_in_public_export": true,
+  "candidate_roster_and_rate_card_external": true,
+  "cache_scenarios_simulated_externally": true,
+  "frozen_public_subset_selection": "recorded source/subset license review and portable source input only; no worker outcomes used",
+  "all_public_eight_views_match_original_frozen_hashes": true,
+  "uncleared_source_content_not_republished": true,
+  "public_splits": {
+    "locked_test": 16708,
+    "development": 28017,
+    "probe_support": 8744
+  },
+  "all_published_sources_have_locked_test": true,
+  "new_cases": 2318,
+  "all_parent_cases_and_splits_unchanged": true,
+  "new_strict_annotated_view_cases": 0
+}

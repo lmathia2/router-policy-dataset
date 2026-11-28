@@ -3,32 +3,32 @@ license: other
 license_name: mixed-source-licenses
 license_link: DATASET_CARD.md#original-sources-and-licensing
 language: [en]
-pretty_name: Router Policy Dataset 2026.11.28
+pretty_name: Router Policy Dataset 2026.11.28.1
 ---
 
-# Router Policy Dataset — 2026.11.28
+# Router Policy Dataset — 2026.11.28.1
 
-A new, versioned publication edition for **offline model–reasoning-effort routing** and pre-call decision-model research. It is a publication projection of the newer normalized and annotated dataset, not an overwrite of earlier files or the separate `router-policy-bench` repository. Tag: **`v2026.11.28`**.
+A new, versioned publication edition for **offline model–reasoning-effort routing** and pre-call decision-model research. It is a publication projection of the newer normalized and annotated dataset, not an overwrite of earlier files or the separate `router-policy-bench` repository. Tag: **`v2026.11.28.1`**.
 
 ## Scope and numbers
 
 | Scope | Cases |
 | --- | ---: |
-| Public primary task-quality track | 50,252 |
-| Public auxiliary native-metric track | 899 |
-| Total disjoint published task cases | 51,151 |
+| Public primary task-quality track | 52,070 |
+| Public auxiliary native-metric track | 1,399 |
+| Total disjoint published task cases | 53,469 |
 | Qualified matched checkpoints (subset, not additive) | 1,053 |
 | Qualified matched source worlds | 1,051 |
 
-The release covers **17 task families**, all six phases, **52 normalized source labels**, and **38 upstream entries including our original constructed collection**. Main and auxiliary tracks are disjoint; matched is a subset. All 1,803 local panel dispositions remain inventoried (1,711 strict, 3 partial unknown, 89 bounded annotation exclusions); publication/licensing holds are separate.
+The release covers **17 task families**, all six phases, **56 normalized source labels**, and **38 upstream entries including our original constructed collection**. Main and auxiliary tracks are disjoint; matched is a subset. All 1,803 local panel dispositions remain inventoried (1,711 strict, 3 partial unknown, 89 bounded annotation exclusions); publication/licensing holds are separate.
 
 ## Published instances by original dataset source
 
-Counts below are from the actual files in this edition, not the larger local catalogue or upstream download sizes. A case is a checkpoint; distinct tasks and source worlds use the preserved identity/group aliases. Qualified matched cases have source-grounded annotations and all eight frozen views. They are already included in the case count.
+Lineage rows include native-backed and explicitly constructed derivatives; task/world counts are not counts of original upstream tasks or real organizations. Counts below are from the actual files in this edition, not the larger local catalogue or upstream download sizes. A case is a checkpoint; distinct tasks and source worlds use the preserved identity/group aliases. Qualified matched cases have source-grounded annotations and all eight frozen views. They are already included in the case count.
 
-| Original dataset / upstream | Cases | Distinct tasks | Source worlds | Qualified matched | Development | Probe support | Locked test |
+| Source lineage (native-backed and documented derivatives) | Cases | Task identities | Split components | Qualified matched | Development | Probe support | Locked test |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| [Arc-Computer/CL-Bench](https://github.com/Arc-Computer/CL-Bench) | 56 | 35 | 1 | 1 | 0 | 0 | 56 |
+| [Arc-Computer/CL-Bench](https://github.com/Arc-Computer/CL-Bench) | 956 | 935 | 301 | 1 | 450 | 150 | 356 |
 | [NExTplusplus/TAT-QA](https://github.com/NExTplusplus/TAT-QA) | 15,450 | 14,152 | 168 | 74 | 4,383 | 3,058 | 8,009 |
 | [RUCKBReasoning/SpreadsheetBench](https://github.com/RUCKBReasoning/SpreadsheetBench) | 789 | 335 | 335 | 117 | 396 | 155 | 238 |
 | [TheAgentCompany/TheAgentCompany](https://github.com/TheAgentCompany/TheAgentCompany) | 9 | 7 | 1 | 3 | 0 | 0 | 9 |
@@ -37,7 +37,7 @@ Counts below are from the actual files in this edition, not the larger local cat
 | [google-deepmind/natural-plan](https://github.com/google-deepmind/natural-plan) | 10,800 | 3,600 | 3,600 | 190 | 6,435 | 2,148 | 2,217 |
 | [harbor-framework/terminal-bench-2](https://github.com/harbor-framework/terminal-bench-2) | 10 | 6 | 5 | 3 | 1 | 0 | 9 |
 | [sierra-research/tau2-bench](https://github.com/sierra-research/tau2-bench) | 66 | 22 | 21 | 11 | 51 | 0 | 15 |
-| [zlwang-cs/OfficeBench](https://github.com/zlwang-cs/OfficeBench) | 6 | 6 | 1 | 1 | 0 | 0 | 6 |
+| [zlwang-cs/OfficeBench](https://github.com/zlwang-cs/OfficeBench) | 924 | 924 | 307 | 1 | 450 | 150 | 324 |
 | [EleutherAI/hendrycks_math](https://huggingface.co/datasets/EleutherAI/hendrycks_math) | 220 | 220 | 220 | 0 | 164 | 20 | 36 |
 | [TIGER-Lab/MMLU-Pro](https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro) | 298 | 298 | 298 | 0 | 244 | 27 | 27 |
 | [allenai/IFBench_test](https://huggingface.co/datasets/allenai/IFBench_test) | 261 | 261 | 261 | 0 | 172 | 30 | 59 |
@@ -52,7 +52,7 @@ Counts below are from the actual files in this edition, not the larger local cat
 | [google-research-datasets/paws](https://huggingface.co/datasets/google-research-datasets/paws) | 300 | 300 | 300 | 8 | 212 | 30 | 58 |
 | [google/IFEval](https://huggingface.co/datasets/google/IFEval) | 532 | 532 | 532 | 0 | 360 | 69 | 103 |
 | [gorilla-llm/Berkeley-Function-Calling-Leaderboard](https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard) | 2,635 | 2,635 | 2,449 | 125 | 1,837 | 279 | 519 |
-| [hotpotqa/hotpot_qa](https://huggingface.co/datasets/hotpotqa/hotpot_qa) | 10 | 10 | 10 | 0 | 7 | 1 | 2 |
+| [hotpotqa/hotpot_qa](https://huggingface.co/datasets/hotpotqa/hotpot_qa) | 510 | 510 | 510 | 0 | 157 | 51 | 302 |
 | [legacy-datasets/banking77](https://huggingface.co/datasets/legacy-datasets/banking77) | 300 | 300 | 300 | 8 | 217 | 31 | 52 |
 | [lukaemon/bbh](https://huggingface.co/datasets/lukaemon/bbh) | 149 | 149 | 149 | 0 | 107 | 13 | 29 |
 | [nguha/legalbench](https://huggingface.co/datasets/nguha/legalbench) | 225 | 225 | 225 | 1 | 163 | 24 | 38 |
@@ -67,7 +67,8 @@ Counts below are from the actual files in this edition, not the larger local cat
 | [xlangai/spider](https://huggingface.co/datasets/xlangai/spider) | 7,822 | 7,822 | 160 | 76 | 4,731 | 1,259 | 1,832 |
 | original constructed checkpoint collection | 114 | 114 | 60 | 8 | 0 | 38 | 76 |
 
-See [the complete source coverage report](docs/SOURCE_COUNTS.md) for every normalized variant, distinct task/world definitions and split counts. Download [source-level CSV](data/releases/2026.11.28/source-counts.csv) or [upstream-level CSV](data/releases/2026.11.28/upstream-counts.csv). Split columns partition cases; distinct identities/worlds are not necessarily additive across variants. Every published source now has locked-test cases under the [new grouped split protocol](docs/SPLITS.md). CL-Bench and OfficeBench are test-only because each shares one source world. Previously exposed parent training cases require a fresh fit before evaluating this split.
+
+See [the complete source coverage report](docs/SOURCE_COUNTS.md) for every normalized variant, distinct task/world definitions and split counts. Download [source-level CSV](data/releases/2026.11.28.1/source-counts.csv) or [upstream-level CSV](data/releases/2026.11.28.1/upstream-counts.csv). Split columns partition cases; distinct identities/worlds are not necessarily additive across variants. Every published source now has locked-test cases under the [new grouped split protocol](docs/SPLITS.md). CL-Bench and OfficeBench are test-only because each shares one source world. Previously exposed parent training cases require a fresh fit before evaluating this split.
 
 ## Intended evaluation
 
@@ -128,15 +129,19 @@ The three accepted unknowns all preserve `search=null` and `retrieve_evidence=un
 - `annotations_json`: annotation facts, tags, demands and source witnesses, without private collection proofs. `routing_views_json`: eight already-qualified safe views, present only in strict matched cases.
 - `source_license`: per-source data declaration. Licenses are mixed, not uniformly MIT or CC-BY. Auxiliary conformance/EM/F1 metrics remain distinct from primary task success.
 
-Original sources were normalized with native/source readback, task-repeat and split checks, original-label recovery, deterministic choice-order repairs and source-specific controls. This publication preserves original worker strings/hashes and qualified routing view contents. Version 2026.11.28 changes 599 evaluation roles and corrects Spider native identity aliases; all old test cases remain test. See the full split protocol and its historical-exposure limitation before evaluation. It deliberately omits account data, credentials, raw provider logs, cached worker answers, private financial ledgers and local filesystem proof bundles.
+Original sources were normalized with native/source readback, task-repeat and split checks, original-label recovery, deterministic choice-order repairs and source-specific controls. This publication preserves original worker strings/hashes and qualified routing view contents. The parent 2026.11.28 protocol moved 599 cases and corrected Spider aliases. This additive edition preserves every parent case, split and payload, adding 2,318 cases. See [expansion scope and provenance](docs/EXPANSION.md). See the full split protocol and its historical-exposure limitation before evaluation. It deliberately omits account data, credentials, raw provider logs, cached worker answers, private financial ledgers and local filesystem proof bundles.
 
 This repository supplies data, integrity checks and safe loading. It does not bundle every native grader/runtime. SQL execution needs upstream databases; spreadsheets need original workbooks and evaluator dependencies; semantic rubric scoring still needs the frozen response-bound judging method and candidate responses. Source contracts alone do not establish full semantic success. Spreadsheet scored-cell checks do not certify every formatting/formula detail; code tests are not a proof of universal correctness. See [asset locations](docs/ASSETS.json) and the original publisher runtimes. Do not interpret an unavailable grader as a failing model answer.
 
+## Expansion and evidence tiers
+
+This edition adds 900 constructed CL-Bench-derived preflight cases, 900 constructed office cases, 18 native-workbook-derived cases and 500 original HotpotQA grounded questions. Synthetic graphs/records are **explicitly constructed**, not additional original organizations or upstream agent tasks. The HotpotQA additions use native annotation matching in the auxiliary track; they do not establish exhaustive semantic correctness. New worker labels/graders are source- or program-verified; independent state/demand annotations and the eight-view qualification panel remain unchanged at 1,053 cases. Report native-backed and procedural performance separately. See [the exact expansion report and commands](docs/EXPANSION.md).
+
 ## Original sources and licensing
 
-This is a mixed-license collection, not a blanket relicense. Source content included in this public edition is counted above. The inventory below includes every local prepared source, including held sources whose task content is absent from this release. **Full local dataset** is the prepared local catalogue count; **included in this public release** is the actual published case count. Zero means the source task content is excluded, not merely unannotated.
+This is a mixed-license collection, not a blanket relicense. Source content included in this public edition is counted above. The inventory below includes every local prepared source, including held sources whose task content is absent from this release. **Frozen parent catalogue cases** is the prior prepared local catalogue count; new additive sources have no rows in that frozen parent. **Included cases** is the actual count in this edition. Zero means the source task content is excluded, not merely unannotated.
 
-The completed review searched original publisher cards, repository notices, data-specific declarations, per-task licenses and author clarifications. A completed search does not imply permission was found. Exact decisions and evidence are in [the license review](docs/license-review.json); the edition-bound inventory is [sources.json](data/releases/2026.11.28/sources.json). Original notices and applicable license texts are in [licenses](licenses/).
+The completed review searched original publisher cards, repository notices, data-specific declarations, per-task licenses and author clarifications. A completed search does not imply permission was found. Exact decisions and evidence are in [the license review](docs/license-review.json); the edition-bound inventory is [sources.json](data/releases/2026.11.28.1/sources.json). Original notices and applicable license texts are in [licenses](licenses/).
 
 **Usage restrictions:** ANLI is CC-BY-NC-4.0 (noncommercial only). IFBench retains ODC-BY-1.0 and its publisher's stated research/education context and Responsible Use Guidelines. Embedded SWE repository excerpts retain their original licenses, including Pylint GPL terms; they are not all MIT. Filter by source and consult [SWE source notices](licenses/swe-source-notices.json) and [NOTICE](NOTICE.md) before reuse.
 
@@ -146,7 +151,7 @@ Only CoQA's literature/Wikipedia domains and QMSum's exact transcript-matched Ac
 
 AppWorld's bundle-derived plaintext is excluded because the publisher requires encrypted redistribution. LLMRouterBench's author allows noncommercial academic use but did not establish a public-mirroring grant in the checked evidence. Other unresolved collection, embedded-text and original-problem rights are recorded individually; access to a download or MIT evaluator code is not treated as a data redistribution grant.
 
-| Source / upstream | Full local dataset | Included in this public release | Qualified matched | Data declaration | Review disposition |
+| Source / upstream | Frozen parent catalogue cases | Included cases | Qualified matched | Data declaration | Review disposition |
 | --- | ---: | ---: | ---: | --- | --- |
 | [ag_news](https://huggingface.co/datasets/fancyzhx/ag_news) | 300 | 0 | 0 | [unknown](https://groups.di.unipi.it/~gulli/AG_corpus_of_news_articles.html) | unresolved_custom_corpus_terms |
 | [aime2025](https://huggingface.co/datasets/math-ai/aime25) | 30 | 0 | 0 | [apache-2.0](https://huggingface.co/datasets/math-ai/aime25) | unresolved_original_problem_rights |
@@ -214,6 +219,10 @@ AppWorld's bundle-derived plaintext is excluded because the publisher requires e
 | [truthful_qa](https://huggingface.co/datasets/truthfulqa/truthful_qa) | 300 | 300 | 41 | [apache-2.0](https://huggingface.co/datasets/truthfulqa/truthful_qa) | publisher_declaration_retained |
 | [winogrande](https://huggingface.co/datasets/allenai/winogrande) | 285 | 285 | 1 | [apache-2.0](https://github.com/allenai/winogrande/blob/master/LICENSE) | cleared_with_conditions |
 | [xroutebench](https://huggingface.co/datasets/ulab-ai/xRouteBench) | 8429 | 0 | 0 | [not declared](https://huggingface.co/datasets/ulab-ai/xRouteBench/blob/main/README.md) | unresolved_collection_data_rights |
+| [clbench_constructed_worlds_v1](https://github.com/Arc-Computer/CL-Bench) | — (new additive source) | 900 | 0 | [MIT AND CC-BY-4.0](https://github.com/lmathia2/router-policy-dataset/blob/main/NOTICE.md) | source_verified_additive_expansion |
+| [officebench_constructed_worlds_v1](https://github.com/zlwang-cs/OfficeBench) | — (new additive source) | 900 | 0 | [cc-by-4.0](https://github.com/lmathia2/router-policy-dataset/blob/main/NOTICE.md) | source_verified_additive_expansion |
+| [officebench_native_documents_v1](https://github.com/zlwang-cs/OfficeBench) | — (new additive source) | 18 | 0 | [apache-2.0](https://github.com/zlwang-cs/OfficeBench/blob/b978b808667c32b52ce19a67ce1def1de9ae02b7/LICENSE) | source_verified_additive_expansion |
+| [hotpotqa_grounded_native_v1](https://huggingface.co/datasets/hotpotqa/hotpot_qa) | — (new additive source) | 500 | 0 | [cc-by-sa-4.0](https://github.com/hotpotqa/hotpot/blob/master/README.md) | source_verified_additive_expansion |
 
 Retain source attribution, original copyright/permission notices, share-alike/noncommercial conditions where applicable, and identify normalization, constructed phases and annotations as modifications. New loader/export code and documentation are MIT. Original constructed/synthetic content is assigned CC-BY-4.0 in NOTICE.md; this does not relicense third-party source text.
 
@@ -223,7 +232,7 @@ This is an offline checkpoint dataset. Sparse public office, CRM and terminal ex
 
 Full-visible-context annotations do not establish hidden/unseen-context generalization. Model context/modality/tool eligibility is candidate-specific. No actual provider cache hits, TTLs, billed prices, online extractor quality, router latency, task completion cost or powered noninferiority result is established by these files. Rate cards and programmatically generated cache scenarios are external inputs. Missing/disputed worker grades remain unknown.
 
-This edition lives in `data/releases/2026.11.28/` and is pinned by its file manifest and Git tag. Future corrections get a new version and new data paths; published editions and older repositories are not overwritten. See [version policy](docs/VERSIONING.md). `scripts/export_public.py` reproduces the publication projection from the hash-bound normalized parent and qualified views; it is not a complete raw-source downloader or a replacement for the original native qualification environment. Readers need only the public files and the loader.
+This edition lives in `data/releases/2026.11.28.1/` and is pinned by its file manifest and Git tag. Future corrections get a new version and new data paths; published editions and older repositories are not overwritten. See [version policy](docs/VERSIONING.md). `scripts/export_public.py` reproduces the publication projection from the hash-bound normalized parent and qualified views; it is not a complete raw-source downloader or a replacement for the original native qualification environment. Readers need only the public files and the loader.
 
 ## Citation
 
@@ -232,9 +241,9 @@ Please cite the original datasets and papers linked in the source inventory, in 
 ```bibtex
 @misc{router_policy_dataset_2026_11_27,
   author = {lmathia2},
-  title = {Router Policy Dataset: Version 2026.11.28},
+  title = {Router Policy Dataset: Version 2026.11.28.1},
   year = {2026},
   howpublished = {\url{https://github.com/lmathia2/router-policy-dataset}},
-  note = {Version 2026.11.28; per-source licenses and publication subset documented in the dataset card}
+  note = {Version 2026.11.28.1; per-source licenses and publication subset documented in the dataset card}
 }
 ```

@@ -1,14 +1,14 @@
-# Published source coverage — 2026.11.28
+# Source coverage — 2026.11.28.1
 
-**51,151 cases**, **52 source labels**, **37 external upstream datasets plus our constructed collection**. Every source label and upstream entry has locked-test cases. Matched cases are a subset, not additive. Cases are checkpoints; distinct tasks count native identities; source worlds are original grouping components. Original dataset sizes are not these curated counts. Distinct worlds/tasks are not additive across variants.
+**53,469 cases**, **56 normalized source labels**, **37 external upstream dataset lineages plus our original collection**. Every source has test cases. Lineage counts below combine native-backed and explicitly constructed derivatives; they are not the sizes of the original upstream datasets. See [expansion provenance](EXPANSION.md) before aggregating them.
 
-The new [split protocol](SPLITS.md) uses whole related-input components and preserves all earlier test cases. The CSV/JSON tables add `split_components` and qualified-matched counts for each split. Source-level task holdout coverage does not imply all sources have qualified test annotations for four-view ablations. Small groups still limit precision.
+Matched cases are a subset, not extra cases. A split component is a related-input cluster, not a distinct organization or generator family. Component/native-identity counts are not additive across overlapping variants. New procedural worlds share their generators; they must not be described as independent real-world enterprises. Native HotpotQA additions are in the auxiliary native-metric track. Independently qualified annotation/view coverage remains 1,053 cases and is not universal across sources.
 
-## Original upstream dataset entries
+## Source lineages
 
-| Original dataset / upstream | Cases | Distinct tasks | Source worlds | Qualified matched | Development | Probe support | Locked test |
+| Source lineage | Cases | Task identities | Split components | Qualified matched | Development | Probe support | Locked test |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| [Arc-Computer/CL-Bench](https://github.com/Arc-Computer/CL-Bench) | 56 | 35 | 1 | 1 | 0 | 0 | 56 |
+| [Arc-Computer/CL-Bench](https://github.com/Arc-Computer/CL-Bench) | 956 | 935 | 301 | 1 | 450 | 150 | 356 |
 | [NExTplusplus/TAT-QA](https://github.com/NExTplusplus/TAT-QA) | 15,450 | 14,152 | 168 | 74 | 4,383 | 3,058 | 8,009 |
 | [RUCKBReasoning/SpreadsheetBench](https://github.com/RUCKBReasoning/SpreadsheetBench) | 789 | 335 | 335 | 117 | 396 | 155 | 238 |
 | [TheAgentCompany/TheAgentCompany](https://github.com/TheAgentCompany/TheAgentCompany) | 9 | 7 | 1 | 3 | 0 | 0 | 9 |
@@ -17,7 +17,7 @@ The new [split protocol](SPLITS.md) uses whole related-input components and pres
 | [google-deepmind/natural-plan](https://github.com/google-deepmind/natural-plan) | 10,800 | 3,600 | 3,600 | 190 | 6,435 | 2,148 | 2,217 |
 | [harbor-framework/terminal-bench-2](https://github.com/harbor-framework/terminal-bench-2) | 10 | 6 | 5 | 3 | 1 | 0 | 9 |
 | [sierra-research/tau2-bench](https://github.com/sierra-research/tau2-bench) | 66 | 22 | 21 | 11 | 51 | 0 | 15 |
-| [zlwang-cs/OfficeBench](https://github.com/zlwang-cs/OfficeBench) | 6 | 6 | 1 | 1 | 0 | 0 | 6 |
+| [zlwang-cs/OfficeBench](https://github.com/zlwang-cs/OfficeBench) | 924 | 924 | 307 | 1 | 450 | 150 | 324 |
 | [EleutherAI/hendrycks_math](https://huggingface.co/datasets/EleutherAI/hendrycks_math) | 220 | 220 | 220 | 0 | 164 | 20 | 36 |
 | [TIGER-Lab/MMLU-Pro](https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro) | 298 | 298 | 298 | 0 | 244 | 27 | 27 |
 | [allenai/IFBench_test](https://huggingface.co/datasets/allenai/IFBench_test) | 261 | 261 | 261 | 0 | 172 | 30 | 59 |
@@ -32,7 +32,7 @@ The new [split protocol](SPLITS.md) uses whole related-input components and pres
 | [google-research-datasets/paws](https://huggingface.co/datasets/google-research-datasets/paws) | 300 | 300 | 300 | 8 | 212 | 30 | 58 |
 | [google/IFEval](https://huggingface.co/datasets/google/IFEval) | 532 | 532 | 532 | 0 | 360 | 69 | 103 |
 | [gorilla-llm/Berkeley-Function-Calling-Leaderboard](https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard) | 2,635 | 2,635 | 2,449 | 125 | 1,837 | 279 | 519 |
-| [hotpotqa/hotpot_qa](https://huggingface.co/datasets/hotpotqa/hotpot_qa) | 10 | 10 | 10 | 0 | 7 | 1 | 2 |
+| [hotpotqa/hotpot_qa](https://huggingface.co/datasets/hotpotqa/hotpot_qa) | 510 | 510 | 510 | 0 | 157 | 51 | 302 |
 | [legacy-datasets/banking77](https://huggingface.co/datasets/legacy-datasets/banking77) | 300 | 300 | 300 | 8 | 217 | 31 | 52 |
 | [lukaemon/bbh](https://huggingface.co/datasets/lukaemon/bbh) | 149 | 149 | 149 | 0 | 107 | 13 | 29 |
 | [nguha/legalbench](https://huggingface.co/datasets/nguha/legalbench) | 225 | 225 | 225 | 1 | 163 | 24 | 38 |
@@ -47,9 +47,9 @@ The new [split protocol](SPLITS.md) uses whole related-input components and pres
 | [xlangai/spider](https://huggingface.co/datasets/xlangai/spider) | 7,822 | 7,822 | 160 | 76 | 4,731 | 1,259 | 1,832 |
 | original constructed checkpoint collection | 114 | 114 | 60 | 8 | 0 | 38 | 76 |
 
-## Normalized source variants
+## Exact source variants
 
-| Source label | Cases | Distinct tasks | Source worlds | Qualified matched | Development | Probe support | Locked test |
+| Published source label | Cases | Task identities | Split components | Qualified matched | Development | Probe support | Locked test |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | anli | 300 | 300 | 300 | 9 | 213 | 33 | 54 |
 | arc_challenge | 261 | 261 | 261 | 1 | 231 | 22 | 8 |
@@ -59,6 +59,7 @@ The new [split protocol](SPLITS.md) uses whole related-input components and pres
 | bbh | 149 | 149 | 149 | 0 | 107 | 13 | 29 |
 | bfcl | 2,635 | 2,635 | 2,449 | 125 | 1,837 | 279 | 519 |
 | bigcodebench | 91 | 91 | 91 | 20 | 64 | 10 | 17 |
+| clbench_constructed_worlds_v1 | 900 | 900 | 300 | 0 | 450 | 150 | 300 |
 | commonsense_qa | 299 | 299 | 299 | 0 | 204 | 23 | 72 |
 | constructed_decision_checks_v1 | 108 | 108 | 58 | 8 | 0 | 38 | 70 |
 | coqa | 106 | 106 | 53 | 0 | 98 | 4 | 4 |
@@ -69,6 +70,7 @@ The new [split protocol](SPLITS.md) uses whole related-input components and pres
 | gsm8k_bounded_plan | 76 | 76 | 76 | 1 | 61 | 0 | 15 |
 | hendrycks_math | 220 | 220 | 220 | 0 | 164 | 20 | 36 |
 | hotpotqa | 10 | 10 | 10 | 0 | 7 | 1 | 2 |
+| hotpotqa_grounded_native_v1 | 500 | 500 | 500 | 0 | 150 | 50 | 300 |
 | humanevalplus | 163 | 163 | 163 | 35 | 119 | 11 | 33 |
 | ifbench | 261 | 261 | 261 | 0 | 172 | 30 | 59 |
 | ifeval | 532 | 532 | 532 | 0 | 360 | 69 | 103 |
@@ -82,6 +84,8 @@ The new [split protocol](SPLITS.md) uses whole related-input components and pres
 | naturalplan_meeting | 3,000 | 1,000 | 1,000 | 128 | 1,800 | 600 | 600 |
 | naturalplan_trip | 4,800 | 1,600 | 1,600 | 39 | 2,856 | 948 | 996 |
 | office_mail_evidence | 6 | 6 | 1 | 1 | 0 | 0 | 6 |
+| officebench_constructed_worlds_v1 | 900 | 900 | 300 | 0 | 450 | 150 | 300 |
+| officebench_native_documents_v1 | 18 | 18 | 6 | 0 | 0 | 0 | 18 |
 | paws | 300 | 300 | 300 | 8 | 212 | 30 | 58 |
 | public_terminal_recovery_slice | 5 | 4 | 4 | 1 | 1 | 0 | 4 |
 | pubmedqa | 300 | 300 | 300 | 1 | 216 | 27 | 57 |
@@ -104,23 +108,23 @@ The new [split protocol](SPLITS.md) uses whole related-input components and pres
 | truthful_qa | 300 | 300 | 300 | 41 | 204 | 41 | 55 |
 | winogrande | 285 | 285 | 285 | 1 | 206 | 22 | 57 |
 
-Download [source CSV](../data/releases/2026.11.28/source-counts.csv), [source JSON](../data/releases/2026.11.28/source-counts.json), [upstream CSV](../data/releases/2026.11.28/upstream-counts.csv), or [upstream JSON](../data/releases/2026.11.28/upstream-counts.json). All tables are generated from actual published rows and included in the edition manifest.
+Download [source CSV](../data/releases/2026.11.28.1/source-counts.csv), [upstream CSV](../data/releases/2026.11.28.1/upstream-counts.csv), [source JSON](../data/releases/2026.11.28.1/source-counts.json), or [upstream JSON](../data/releases/2026.11.28.1/upstream-counts.json). CSV/JSON include main/auxiliary counts and matched counts by split.
 
 ## Task family
 
-| Task family | Published cases | Qualified matched subset |
+| Task family | Cases | Qualified matched subset |
 | --- | ---: | ---: |
 | classification_extraction | 906 | 25 |
 | closed_book_qa | 310 | 41 |
 | coding | 800 | 149 |
-| documents_spreadsheets | 789 | 117 |
+| documents_spreadsheets | 807 | 117 |
 | domain_knowledge | 2,717 | 6 |
-| enterprise_crm_analysis | 56 | 1 |
+| enterprise_crm_analysis | 956 | 1 |
 | enterprise_policy_approval | 22 | 11 |
 | finance_analysis | 17,420 | 84 |
-| grounded_qa_retrieval | 4,684 | 146 |
+| grounded_qa_retrieval | 5,184 | 146 |
 | math_logic | 717 | 4 |
-| office_enterprise | 18 | 5 |
+| office_enterprise | 918 | 5 |
 | planning_scheduling | 10,800 | 190 |
 | sql_data_analysis | 7,822 | 76 |
 | summarization_synthesis | 334 | 62 |
@@ -130,11 +134,11 @@ Download [source CSV](../data/releases/2026.11.28/source-counts.csv), [source JS
 
 ## Agent phase
 
-| Agent phase | Published cases | Qualified matched subset |
+| Agent phase | Cases | Qualified matched subset |
 | --- | ---: | ---: |
 | compact | 1,833 | 95 |
-| gather | 1,568 | 47 |
+| gather | 1,574 | 47 |
 | plan | 3,801 | 164 |
-| produce | 34,252 | 490 |
+| produce | 35,052 | 490 |
 | recover | 4,442 | 118 |
-| verify | 5,255 | 139 |
+| verify | 6,767 | 139 |

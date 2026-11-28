@@ -1,3 +1,7 @@
+# 2026.11.28.1
+
+Adds 2,318 cases without changing any previous case, split, grade, annotation or frozen view: 900 CL-Bench-derived procedural cases, 900 procedural office cases, 18 native-workbook-derived checkpoints and 500 native grounded HotpotQA questions. There are 53,469 cases, 56 source labels and 16,708 test cases. Native-backed and procedural test-group counts are reported separately. New source graders are portable and controlled; the 1,053 reviewed annotation/view cohort is unchanged. No model calls or model-effort generation occurred. Read EXPANSION.md for native-data limits, generator sharing, native-metric scope and exact reproduction.
+
 # 2026.11.28
 
 New grouped source-complete split edition. All 51,151 cases and 1,053 matched checkpoints retained; 599 development/support cases promoted to locked test, with every old test case preserved. Every published source label and upstream dataset has test cases. CL-Bench/OfficeBench single worlds are held out in full. Spider integer identity aliases are corrected to include native source split. Input/annotation/view contents and licenses are unchanged. Adds per-case split assignments, component IDs, exact/group leakage audit and qualified-matched counts by split. See SPLITS.md: historical training exposure requires a fresh fit, and exact/group checks cannot prove absence of all semantic duplicates or pretraining contamination.

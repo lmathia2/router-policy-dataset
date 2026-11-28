@@ -5,7 +5,7 @@ import json
 import re
 from pathlib import Path
 
-VERSION = '2026.11.28'
+VERSION = '2026.11.28.1'
 MODES = ('prompt_only', 'raw_history', 'typed_state', 'typed_state_judgments')
 
 def release_path(root='.', version=VERSION):

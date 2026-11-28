@@ -30,3 +30,5 @@ Model/effort responses and native runtime assets are not silently fabricated. Gr
 Version 2026.11.27.1 uses `docs/license-review.json` as the explicit publication policy; CoQA is domain-filtered and QMSum is limited to exact transcript-matched Academic/Product records. The selected LegalBench configurations are recorded in `docs/legalbench-case-subsets.json`. SWE repository notices are bundled per pinned instance/commit. The policy and statistics implementation hashes are in the edition manifest. `source-counts.*` and `upstream-counts.*` are generated inside the export from the actual published rows, not estimated from source inventory totals.
 
 For the current 2026.11.28 split edition, use `scripts/repartition_public.py` on the immutable public 2026.11.27.1 parent; see [the exact protocol](SPLITS.md). This needs neither private parent catalogues nor the internal view adapter.
+
+Current additive edition 2026.11.28.1: see [the expansion protocol](EXPANSION.md) for source-snapshot conversion, offline deterministic rebuild and portable grading. No internal annotation adapter or provider call is needed.

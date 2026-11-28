@@ -24,7 +24,7 @@ class DatasetTests(unittest.TestCase):
         self.assertEqual(policy('spreadsheetbench_verified', ROOT)['data_license'], 'cc-by-sa-4.0')
 
     def test_source_statistics_match_every_published_case(self):
-        columns = ['example_id', 'source', 'native_task_identity', 'task_group_id', 'evaluation_split']
+        columns = ['example_id', 'source', 'native_task_identity', 'task_group_id', 'evaluation_split', 'split_component_id']
         tracks = {t: load_cases(ROOT, track=t).select(columns).to_pylist() for t in ('main', 'auxiliary', 'matched')}
         rules = {r['source']: r for r in json.loads((release_path(ROOT) / 'sources.json').read_text())}
         actual = source_statistics(tracks, rules)

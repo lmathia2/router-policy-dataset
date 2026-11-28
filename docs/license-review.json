@@ -1096,6 +1096,69 @@
       "public_data_allowed": false,
       "note": "No explicit dataset redistribution grant found in original card; implementation MIT does not resolve embedded source rights, including LLMRouterBench-derived generic data.",
       "review_status": "unresolved_collection_data_rights"
+    },
+    {
+      "source": "clbench_constructed_worlds_v1",
+      "upstream": "https://github.com/Arc-Computer/CL-Bench",
+      "data_license": "MIT AND CC-BY-4.0",
+      "code_license": "MIT (new generator; pinned upstream code retains its original terms)",
+      "evidence_url": "https://github.com/lmathia2/router-policy-dataset/blob/main/NOTICE.md",
+      "checked_on": "2026-11-28",
+      "public_data_allowed": true,
+      "note": "New procedurally generated graphs, one pinned CL-Bench simulator; not extra native organizations or archived conversations.",
+      "review_status": "source_verified_additive_expansion",
+      "evidence_document_sha256": "065cbc5f106ada265576afb10ac899dc539ef58d3e3f7b5fca8b01b98a54811d",
+      "observed_declaration_not_a_blanket_relicense": true,
+      "additional_evidence_urls": [
+        "https://github.com/Arc-Computer/CL-Bench/blob/5bf1dc5b07dd941e30bbbfdee2bf03b8c7bb93c3/README.md"
+      ],
+      "data_origin_class": "constructed_procedural"
+    },
+    {
+      "source": "officebench_constructed_worlds_v1",
+      "upstream": "https://github.com/zlwang-cs/OfficeBench",
+      "data_license": "cc-by-4.0",
+      "code_license": "MIT (new generator; pinned upstream code retains its original terms)",
+      "evidence_url": "https://github.com/lmathia2/router-policy-dataset/blob/main/NOTICE.md",
+      "checked_on": "2026-11-28",
+      "public_data_allowed": true,
+      "note": "New constructed office records and explicit policies, inspired by OfficeBench operations; not native OfficeBench task completion.",
+      "review_status": "source_verified_additive_expansion",
+      "evidence_document_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "observed_declaration_not_a_blanket_relicense": true,
+      "additional_evidence_urls": [
+        "https://github.com/zlwang-cs/OfficeBench/blob/b978b808667c32b52ce19a67ce1def1de9ae02b7/LICENSE"
+      ],
+      "data_origin_class": "constructed_procedural"
+    },
+    {
+      "source": "officebench_native_documents_v1",
+      "upstream": "https://github.com/zlwang-cs/OfficeBench",
+      "data_license": "apache-2.0",
+      "code_license": "Apache-2.0",
+      "evidence_url": "https://github.com/zlwang-cs/OfficeBench/blob/b978b808667c32b52ce19a67ce1def1de9ae02b7/LICENSE",
+      "checked_on": "2026-11-28",
+      "public_data_allowed": true,
+      "note": "Unmodified authored source worksheet values; constructed extraction/aggregation/audit checkpoints. Shared files, partial row copies and native co-occurrence grouped.",
+      "review_status": "source_verified_additive_expansion",
+      "evidence_document_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "observed_declaration_not_a_blanket_relicense": true,
+      "data_origin_class": "native_asset_derived"
+    },
+    {
+      "source": "hotpotqa_grounded_native_v1",
+      "upstream": "https://huggingface.co/datasets/hotpotqa/hotpot_qa",
+      "data_license": "cc-by-sa-4.0",
+      "code_license": "Apache-2.0",
+      "evidence_url": "https://github.com/hotpotqa/hotpot/blob/master/README.md",
+      "checked_on": "2026-11-28",
+      "public_data_allowed": true,
+      "note": "Native distractor questions, answers and supporting-fact indices. Native EM/F1 auxiliary metrics, not exhaustive semantic correctness. Article-disjoint selected sources.",
+      "review_status": "source_verified_additive_expansion",
+      "evidence_document_sha256": "2a0a1758bb9a2e52b52e6a6528bbf72d46a5a01e0318cdea0473d0660d555998",
+      "observed_declaration_not_a_blanket_relicense": true,
+      "data_origin_class": "native_annotation"
     }
-  ]
+  ],
+  "last_additive_review": "2026-11-28"
 }

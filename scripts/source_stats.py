@@ -46,6 +46,6 @@ def write_statistics(out, tracks, source_rules):
         stem = 'source-counts' if grouping == 'source' else 'upstream-counts'
         (out / (stem + '.json')).write_text(json.dumps(values, indent=2) + '\n')
         with (out / (stem + '.csv')).open('w', newline='') as f:
-            writer = csv.DictWriter(f, fieldnames=list(values[0]))
+            writer = csv.DictWriter(f, fieldnames=list(values[0]), lineterminator='\n')
             writer.writeheader()
             writer.writerows(values)

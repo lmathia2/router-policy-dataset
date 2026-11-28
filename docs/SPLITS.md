@@ -1,3 +1,7 @@
+# Current additive edition
+
+Version 2026.11.28.1 preserves the base split assignments below and adds independently grouped native/source-derived and procedural worlds. See [the expansion protocol](EXPANSION.md) and its separate native/procedural coverage table. All 56 published source labels have test cases; no prior role changes occur.
+
 # Grouped source-complete split protocol — 2026.11.28
 
 This is a new retrospective split edition of v2026.11.27.1. Task membership, worker inputs, graders, annotations and all frozen router views are unchanged. 599 rows move from development/support into locked test. All previous test rows stay test. Nothing moves from test into training/support.

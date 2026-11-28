@@ -1,0 +1,87 @@
+{
+  "protocol": "router-policy-grouped-source-coverage-v1",
+  "parent_version": "2026.11.27.1",
+  "new_version": "2026.11.28",
+  "source_gap_repairs": [
+    {
+      "source": "arc_crm_native_preflight",
+      "available_components": 1,
+      "requested_test_cases": 12,
+      "assigned_test_cases": 56,
+      "whole_source_held_out": true
+    },
+    {
+      "source": "finqa_official",
+      "available_components": 387,
+      "requested_test_cases": 394,
+      "assigned_test_cases": 395,
+      "whole_source_held_out": false
+    },
+    {
+      "source": "gsm8k_arithmetic_recovery",
+      "available_components": 125,
+      "requested_test_cases": 25,
+      "assigned_test_cases": 25,
+      "whole_source_held_out": false
+    },
+    {
+      "source": "hotpotqa",
+      "available_components": 10,
+      "requested_test_cases": 2,
+      "assigned_test_cases": 2,
+      "whole_source_held_out": false
+    },
+    {
+      "source": "office_mail_evidence",
+      "available_components": 1,
+      "requested_test_cases": 2,
+      "assigned_test_cases": 6,
+      "whole_source_held_out": true
+    },
+    {
+      "source": "tau2_cancellation_checkpoint",
+      "available_components": 8,
+      "requested_test_cases": 5,
+      "assigned_test_cases": 6,
+      "whole_source_held_out": false
+    },
+    {
+      "source": "tau2_multi_operation_checkpoint",
+      "available_components": 13,
+      "requested_test_cases": 9,
+      "assigned_test_cases": 9,
+      "whole_source_held_out": false
+    },
+    {
+      "source": "terminal_bench_regex_checkpoints",
+      "available_components": 1,
+      "requested_test_cases": 1,
+      "assigned_test_cases": 2,
+      "whole_source_held_out": true
+    },
+    {
+      "source": "winogrande",
+      "available_components": 285,
+      "requested_test_cases": 57,
+      "assigned_test_cases": 57,
+      "whole_source_held_out": false
+    }
+  ],
+  "total_cases": 51151,
+  "changed_split_cases": 599,
+  "cross_split_worlds": 0,
+  "cross_split_native_identities": 0,
+  "cross_split_exact_worker_inputs": 0,
+  "cross_split_exact_nontrivial_states": 0,
+  "cross_split_components": 0,
+  "all_prior_test_cases_still_test": true,
+  "all_worker_inputs_graders_annotations_and_views_unchanged": true,
+  "spider_identity_correction": "Namespace original row index by original source split; old integer IDs collided across unrelated questions.",
+  "no_candidate_outcomes_or_gold_used_for_selection": true,
+  "validity": "Retrospective source-group holdout for fresh fits using this edition only. Not pristine if a router saw parent development/support cases.",
+  "limitations": [
+    "No guarantee against pretraining/public-data exposure or undetected semantic near-duplicates.",
+    "Single-world sources are test-only, with no within-source adaptation data.",
+    "Small source-level samples do not support precise domain-wide estimates."
+  ]
+}
