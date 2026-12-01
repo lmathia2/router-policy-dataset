@@ -3,12 +3,12 @@ license: other
 license_name: mixed-source-licenses
 license_link: DATASET_CARD.md#original-sources-and-licensing
 language: [en]
-pretty_name: Router Policy Dataset 2026.11.28.1
+pretty_name: Router Policy Dataset 2026.12.01
 ---
 
-# Router Policy Dataset — 2026.11.28.1
+# Router Policy Dataset — 2026.12.01
 
-A new, versioned publication edition for **offline model–reasoning-effort routing** and pre-call decision-model research. It is a publication projection of the newer normalized and annotated dataset, not an overwrite of earlier files or the separate `router-policy-bench` repository. Tag: **`v2026.11.28.1`**.
+A new, versioned publication edition for **offline model–reasoning-effort routing** and pre-call decision-model research. It is a publication projection of the newer normalized and annotated dataset, not an overwrite of earlier files or the separate `router-policy-bench` repository. Tag: **`v2026.12.01`**.
 
 ## Scope and numbers
 
@@ -17,7 +17,7 @@ A new, versioned publication edition for **offline model–reasoning-effort rout
 | Public primary task-quality track | 52,070 |
 | Public auxiliary native-metric track | 1,399 |
 | Total disjoint published task cases | 53,469 |
-| Qualified matched checkpoints (subset, not additive) | 1,053 |
+| Legacy-protocol-qualified matched checkpoints (subset, not additive) | 1,053 |
 | Qualified matched source worlds | 1,051 |
 
 The release covers **17 task families**, all six phases, **56 normalized source labels**, and **38 upstream entries including our original constructed collection**. Main and auxiliary tracks are disjoint; matched is a subset. All 1,803 local panel dispositions remain inventoried (1,711 strict, 3 partial unknown, 89 bounded annotation exclusions); publication/licensing holds are separate.
@@ -65,16 +65,16 @@ Lineage rows include native-backed and explicitly constructed derivatives; task/
 | [tau/commonsense_qa](https://huggingface.co/datasets/tau/commonsense_qa) | 299 | 299 | 299 | 0 | 204 | 23 | 72 |
 | [truthfulqa/truthful_qa](https://huggingface.co/datasets/truthfulqa/truthful_qa) | 300 | 300 | 300 | 41 | 204 | 41 | 55 |
 | [xlangai/spider](https://huggingface.co/datasets/xlangai/spider) | 7,822 | 7,822 | 160 | 76 | 4,731 | 1,259 | 1,832 |
-| original constructed checkpoint collection | 114 | 114 | 60 | 8 | 0 | 38 | 76 |
+| [original constructed checkpoint collection](original constructed checkpoint collection) | 114 | 114 | 60 | 8 | 0 | 38 | 76 |
 
 
-See [the complete source coverage report](docs/SOURCE_COUNTS.md) for every normalized variant, distinct task/world definitions and split counts. Download [source-level CSV](data/releases/2026.11.28.1/source-counts.csv) or [upstream-level CSV](data/releases/2026.11.28.1/upstream-counts.csv). Split columns partition cases; distinct identities/worlds are not necessarily additive across variants. Every published source now has locked-test cases under the [new grouped split protocol](docs/SPLITS.md). CL-Bench and OfficeBench are test-only because each shares one source world. Previously exposed parent training cases require a fresh fit before evaluating this split.
+See [the complete source coverage report](docs/SOURCE_COUNTS.md) for every normalized variant, distinct task/world definitions and split counts. Download [source-level CSV](data/releases/2026.12.01/source-counts.csv) or [upstream-level CSV](data/releases/2026.12.01/upstream-counts.csv). Split columns partition cases; distinct identities/worlds are not necessarily additive across variants. Every published source now has locked-test cases under the [new grouped split protocol](docs/SPLITS.md). Original single-world CL-Bench/OfficeBench subsets remain test-only; their procedural expansions have independent constructed worlds in development, support and test. Previously exposed parent training cases require a fresh fit before evaluating this split.
 
 ## Intended evaluation
 
 A router receives a task's pre-call state/question plus caller-supplied eligible `(model version, reasoning effort)` candidates, evidence/cards, a rate card and optional simulated cache scenario. It ranks candidate IDs; it does not answer the worker task itself. Use the authoritative evaluation splits: fit/calibrate on development and designated support data, freeze the router and policy, then evaluate locked test. The original source split is preserved separately and does not replace the evaluation split. Later candidate responses must be graded against the task-specific native contract to establish model/effort quality. This release contains no new worker-response matrix, model ranking ground truth, measured router savings or end-to-end agent results.
 
-The matched track contains all four source-qualified representations (`prompt_only`, `raw_history`, `typed_state`, `typed_state_judgments`) × phase off/on. Every exported view matches its original frozen view hash. View selection uses identical public case IDs. State/demand annotations comprise source-cited facts, eight operation tags and fifteen demand levels. They are precomputed teacher/oracle features; a deployed extractor must be evaluated and charged separately.
+The matched track retains all four legacy-protocol source-qualified representations (`prompt_only`, `raw_history`, `typed_state`, `typed_state_judgments`) × phase off/on. Every exported view matches its original frozen view hash. View selection uses identical public case IDs. State/demand annotations comprise source-cited facts, eight operation tags and fifteen demand levels. They are precomputed teacher/oracle features; a deployed extractor must be evaluated and charged separately.
 
 New annotation qualification used one source-grounded Codex author and a separate blind Codex nine-check critic. Historical Codex/Claude qualifications keep their actual method. Same-provider blind review is not independent-model verification. Valid negative reviews remained binding; at most two model annotation-correction rounds were used. Some explicit source-bound quote/locator or coverage-contract repairs are curator-authored, not native-exact model output. Raw provider receipts and their filesystem proofs are not publicly included.
 
@@ -129,7 +129,7 @@ The three accepted unknowns all preserve `search=null` and `retrieve_evidence=un
 - `annotations_json`: annotation facts, tags, demands and source witnesses, without private collection proofs. `routing_views_json`: eight already-qualified safe views, present only in strict matched cases.
 - `source_license`: per-source data declaration. Licenses are mixed, not uniformly MIT or CC-BY. Auxiliary conformance/EM/F1 metrics remain distinct from primary task success.
 
-Original sources were normalized with native/source readback, task-repeat and split checks, original-label recovery, deterministic choice-order repairs and source-specific controls. This publication preserves original worker strings/hashes and qualified routing view contents. The parent 2026.11.28 protocol moved 599 cases and corrected Spider aliases. This additive edition preserves every parent case, split and payload, adding 2,318 cases. See [expansion scope and provenance](docs/EXPANSION.md). See the full split protocol and its historical-exposure limitation before evaluation. It deliberately omits account data, credentials, raw provider logs, cached worker answers, private financial ledgers and local filesystem proof bundles.
+Original sources were normalized with native/source readback, task-repeat and split checks, original-label recovery, deterministic choice-order repairs and source-specific controls. This publication preserves original worker strings/hashes and qualified routing view contents. The parent 2026.11.28 protocol moved 599 cases and corrected Spider aliases. The preceding 2026.11.28.1 edition added 2,318 cases. This native-message edition preserves all 53,469 public case IDs, splits and legacy worker/grader/view payloads while adding typed messages and protocol-specific eligibility fields. See [expansion scope and provenance](docs/EXPANSION.md). See the full split protocol and its historical-exposure limitation before evaluation. It deliberately omits account data, credentials, raw provider logs, cached worker answers, private financial ledgers and local filesystem proof bundles.
 
 This repository supplies data, integrity checks and safe loading. It does not bundle every native grader/runtime. SQL execution needs upstream databases; spreadsheets need original workbooks and evaluator dependencies; semantic rubric scoring still needs the frozen response-bound judging method and candidate responses. Source contracts alone do not establish full semantic success. Spreadsheet scored-cell checks do not certify every formatting/formula detail; code tests are not a proof of universal correctness. See [asset locations](docs/ASSETS.json) and the original publisher runtimes. Do not interpret an unavailable grader as a failing model answer.
 
@@ -141,7 +141,7 @@ This edition adds 900 constructed CL-Bench-derived preflight cases, 900 construc
 
 This is a mixed-license collection, not a blanket relicense. Source content included in this public edition is counted above. The inventory below includes every local prepared source, including held sources whose task content is absent from this release. **Frozen parent catalogue cases** is the prior prepared local catalogue count; new additive sources have no rows in that frozen parent. **Included cases** is the actual count in this edition. Zero means the source task content is excluded, not merely unannotated.
 
-The completed review searched original publisher cards, repository notices, data-specific declarations, per-task licenses and author clarifications. A completed search does not imply permission was found. Exact decisions and evidence are in [the license review](docs/license-review.json); the edition-bound inventory is [sources.json](data/releases/2026.11.28.1/sources.json). Original notices and applicable license texts are in [licenses](licenses/).
+The completed review searched original publisher cards, repository notices, data-specific declarations, per-task licenses and author clarifications. A completed search does not imply permission was found. Exact decisions and evidence are in [the license review](docs/license-review.json); the edition-bound inventory is [sources.json](data/releases/2026.12.01/sources.json). Original notices and applicable license texts are in [licenses](licenses/).
 
 **Usage restrictions:** ANLI is CC-BY-NC-4.0 (noncommercial only). IFBench retains ODC-BY-1.0 and its publisher's stated research/education context and Responsible Use Guidelines. Embedded SWE repository excerpts retain their original licenses, including Pylint GPL terms; they are not all MIT. Filter by source and consult [SWE source notices](licenses/swe-source-notices.json) and [NOTICE](NOTICE.md) before reuse.
 
@@ -232,7 +232,7 @@ This is an offline checkpoint dataset. Sparse public office, CRM and terminal ex
 
 Full-visible-context annotations do not establish hidden/unseen-context generalization. Model context/modality/tool eligibility is candidate-specific. No actual provider cache hits, TTLs, billed prices, online extractor quality, router latency, task completion cost or powered noninferiority result is established by these files. Rate cards and programmatically generated cache scenarios are external inputs. Missing/disputed worker grades remain unknown.
 
-This edition lives in `data/releases/2026.11.28.1/` and is pinned by its file manifest and Git tag. Future corrections get a new version and new data paths; published editions and older repositories are not overwritten. See [version policy](docs/VERSIONING.md). `scripts/export_public.py` reproduces the publication projection from the hash-bound normalized parent and qualified views; it is not a complete raw-source downloader or a replacement for the original native qualification environment. Readers need only the public files and the loader.
+This edition lives in `data/releases/2026.12.01/` and is pinned by its file manifest and Git tag. Future corrections get a new version and new data paths; published editions and older repositories are not overwritten. See [version policy](docs/VERSIONING.md). `scripts/export_public.py` documents the original publication projection; `scripts/build_native_conversations.py` builds this message-format edition, with raw-trace and archive conversion scripts documented in CONVERSATIONS.md. These are not substitutes for missing source access rights or native-protocol grader qualification. Readers need only the public files and the loader.
 
 ## Citation
 
@@ -241,9 +241,30 @@ Please cite the original datasets and papers linked in the source inventory, in 
 ```bibtex
 @misc{router_policy_dataset_2026_11_27,
   author = {lmathia2},
-  title = {Router Policy Dataset: Version 2026.11.28.1},
+  title = {Router Policy Dataset: Version 2026.12.01},
   year = {2026},
   howpublished = {\url{https://github.com/lmathia2/router-policy-dataset}},
-  note = {Version 2026.11.28.1; per-source licenses and publication subset documented in the dataset card}
+  note = {Version 2026.12.01; per-source licenses and publication subset documented in the dataset card}
 }
 ```
+
+## Native-message edition
+
+Every published case now contains a typed `messages` sequence. Single-prompt
+cases use the same schema, with one user message. Source roles, message order,
+linked tool calls/results, content parts and provenance remain queryable; no
+missing history is invented. The old text worker inputs, grader references and
+qualified views are preserved under their original protocol. Native request
+construction is structurally tested but is not itself semantic grader or
+router-quality qualification. See [conversation conversion and loading](docs/CONVERSATIONS.md).
+
+The local extended catalogue contains 63,865 cases, including 10,396 ungraded
+trace checkpoints. The local archive retains 22,637 recoverable source prefixes;
+those archive rows are not extra independent evaluation cases. Raw trajectory
+publication holds remain explicit. No model-effort response generation occurred.
+
+The benchmark inventory still has gaps in ordinary enterprise chat, true ticket
+team/priority triage, sustained memory, and guardrail classification.
+[Source augmentation priorities](docs/SOURCE_AUGMENTATION.md) distinguish
+already-downloaded FinanceBench from proposed OfficeQA, ParseBench, BEAM,
+customer-support and safety sources. Proposed sources are not counted as included.

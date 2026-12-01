@@ -36,7 +36,7 @@ class ExpansionTests(unittest.TestCase):
 
     @classmethod
     def setUpClass(cls):
-        cls.rows = [r for t in ('main', 'auxiliary') for r in load_cases(ROOT, track=t).to_pylist()
+        cls.rows = [r for t in ('main', 'auxiliary') for r in load_cases(ROOT, version='2026.11.28.1', track=t).to_pylist()
                     if r['source'] in {CRM_SOURCE, OFFICE_SOURCE, NATIVE_OFFICE, HOTPOT_SOURCE}]
 
     def test_all_new_gold_labels_and_negative_controls(self):
@@ -116,7 +116,7 @@ class ExpansionTests(unittest.TestCase):
     def test_prior_cases_and_splits_are_unchanged(self):
         for track in ('main', 'auxiliary', 'matched'):
             old = {r['example_id']: r for r in load_cases(ROOT, '2026.11.28', track).to_pylist()}
-            new = {r['example_id']: r for r in load_cases(ROOT, track=track).to_pylist()}
+            new = {r['example_id']: r for r in load_cases(ROOT, version='2026.11.28.1', track=track).to_pylist()}
             self.assertLessEqual(set(old), set(new))
             for eid, row in old.items():
                 row.pop('dataset_version')

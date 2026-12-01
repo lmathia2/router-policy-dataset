@@ -1,3 +1,16 @@
+# 2026.12.01
+
+Adds uniform typed message storage and native request construction for all 53,469
+public cases, while preserving prior editions, text worker inputs, grader
+references, source annotations and frozen views. Separately builds a local
+63,865-case catalogue with 10,396 capped reconstructed trace checkpoints and a
+22,637-prefix typed archive. Splits union all raw-run aliases, including
+unselected trajectories; zero known cross-split/active-archive conflicts remain.
+Native request structure does not promote legacy grades to a new authority
+contract. Raw trace continuation graders remain missing; external trajectory
+content is held locally for source licensing review. Response generation remains
+deferred. Read CONVERSATIONS.md and SOURCE_AUGMENTATION.md.
+
 # 2026.11.28.1
 
 Adds 2,318 cases without changing any previous case, split, grade, annotation or frozen view: 900 CL-Bench-derived procedural cases, 900 procedural office cases, 18 native-workbook-derived checkpoints and 500 native grounded HotpotQA questions. There are 53,469 cases, 56 source labels and 16,708 test cases. Native-backed and procedural test-group counts are reported separately. New source graders are portable and controlled; the 1,053 reviewed annotation/view cohort is unchanged. No model calls or model-effort generation occurred. Read EXPANSION.md for native-data limits, generator sharing, native-metric scope and exact reproduction.

@@ -1,0 +1,743 @@
+{
+  "dataset_version": "2026.12.01",
+  "edition": "typed native-message storage; protocol-scoped legacy grades retained",
+  "internal_catalogue_cases": 124764,
+  "public_main_cases": 52070,
+  "public_auxiliary_cases": 1399,
+  "public_total_cases": 53469,
+  "public_matched_cases": 1053,
+  "public_matched_worlds": 1051,
+  "internal_annotation_panel_cases": 1803,
+  "internal_strict_qualified": 1711,
+  "internal_partial_unknown": 3,
+  "internal_bounded_exhausted": 89,
+  "internal_pending": 0,
+  "public_matched_splits": {
+    "development": 172,
+    "probe_support": 236,
+    "locked_test": 645
+  },
+  "public_families": {
+    "classification_extraction": 906,
+    "closed_book_qa": 310,
+    "coding": 800,
+    "documents_spreadsheets": 807,
+    "domain_knowledge": 2717,
+    "enterprise_crm_analysis": 956,
+    "enterprise_policy_approval": 22,
+    "finance_analysis": 17420,
+    "grounded_qa_retrieval": 5184,
+    "math_logic": 717,
+    "office_enterprise": 918,
+    "planning_scheduling": 10800,
+    "sql_data_analysis": 7822,
+    "summarization_synthesis": 334,
+    "terminal_operations": 3,
+    "tools_workflows": 2960,
+    "writing_instructions": 793
+  },
+  "public_phases": {
+    "compact": 1833,
+    "gather": 1574,
+    "plan": 3801,
+    "produce": 35052,
+    "recover": 4442,
+    "verify": 6767
+  },
+  "public_matched_families": {
+    "classification_extraction": 25,
+    "closed_book_qa": 41,
+    "coding": 149,
+    "documents_spreadsheets": 117,
+    "domain_knowledge": 6,
+    "enterprise_crm_analysis": 1,
+    "enterprise_policy_approval": 11,
+    "finance_analysis": 84,
+    "grounded_qa_retrieval": 146,
+    "math_logic": 4,
+    "office_enterprise": 5,
+    "planning_scheduling": 190,
+    "sql_data_analysis": 76,
+    "summarization_synthesis": 62,
+    "terminal_operations": 2,
+    "tools_workflows": 134
+  },
+  "public_matched_phases": {
+    "compact": 95,
+    "gather": 47,
+    "plan": 164,
+    "produce": 490,
+    "recover": 118,
+    "verify": 139
+  },
+  "withheld": [
+    {
+      "source": "ag_news",
+      "reason": "unresolved_custom_corpus_terms",
+      "cases": 300
+    },
+    {
+      "source": "aime2025",
+      "reason": "unresolved_original_problem_rights",
+      "cases": 30
+    },
+    {
+      "source": "appworld_completion_readiness",
+      "reason": "known_encrypted_redistribution_requirement",
+      "cases": 9
+    },
+    {
+      "source": "coqa",
+      "reason": "uncleared_native_subset",
+      "cases": 194
+    },
+    {
+      "source": "gdpval_financial_checkpoints",
+      "reason": "unresolved_data_rights",
+      "cases": 1
+    },
+    {
+      "source": "gdpval_professional_checkpoints",
+      "reason": "unresolved_data_rights",
+      "cases": 3
+    },
+    {
+      "source": "hellaswag",
+      "reason": "unresolved_data_rights",
+      "cases": 284
+    },
+    {
+      "source": "imdb",
+      "reason": "unresolved_review_text_rights",
+      "cases": 299
+    },
+    {
+      "source": "llmrouterbench",
+      "reason": "known_use_restriction_no_mirroring_grant",
+      "cases": 12436
+    },
+    {
+      "source": "qmsum_compaction",
+      "reason": "uncleared_native_subset",
+      "cases": 60
+    },
+    {
+      "source": "routerbench_items",
+      "reason": "unresolved_collection_data_rights",
+      "cases": 34128
+    },
+    {
+      "source": "searchqa",
+      "reason": "unresolved_embedded_source_rights",
+      "cases": 16973
+    },
+    {
+      "source": "sst2",
+      "reason": "unresolved_review_text_rights",
+      "cases": 300
+    },
+    {
+      "source": "swe_verified_coding_planning",
+      "reason": "nonportable_host_path_in_task",
+      "cases": 5
+    },
+    {
+      "source": "swegym_openhands_handoff",
+      "reason": "unresolved_external_trajectory_license",
+      "cases": 3
+    },
+    {
+      "source": "trivia_qa",
+      "reason": "known_third_party_rights_not_granted",
+      "cases": 159
+    },
+    {
+      "source": "xroutebench",
+      "reason": "unresolved_collection_data_rights",
+      "cases": 8429
+    }
+  ],
+  "no_worker_responses_in_public_export": true,
+  "candidate_roster_and_rate_card_external": true,
+  "cache_scenarios_simulated_externally": true,
+  "frozen_public_subset_selection": "recorded source/subset license review and portable source input only; no worker outcomes used",
+  "all_public_eight_views_match_original_frozen_hashes": true,
+  "uncleared_source_content_not_republished": true,
+  "public_splits": {
+    "locked_test": 16708,
+    "development": 28017,
+    "probe_support": 8744
+  },
+  "all_published_sources_have_locked_test": true,
+  "new_cases": 2318,
+  "all_parent_cases_and_splits_unchanged": true,
+  "new_strict_annotated_view_cases": 0,
+  "typed_message_cases": 53469,
+  "public_native_execution_qualified": 0,
+  "conversation_stats": {
+    "anli": {
+      "cases": 300,
+      "single_turn": 300,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 300,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 300
+    },
+    "arc_challenge": {
+      "cases": 261,
+      "single_turn": 261,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 261,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 261
+    },
+    "arc_crm_native_preflight": {
+      "cases": 56,
+      "structured_state": 56,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 56,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 56
+    },
+    "arc_easy": {
+      "cases": 300,
+      "single_turn": 300,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 300,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 300
+    },
+    "banking77": {
+      "cases": 300,
+      "single_turn": 300,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 300,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 300
+    },
+    "bbh": {
+      "cases": 149,
+      "single_turn": 149,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 149,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 149
+    },
+    "bfcl": {
+      "cases": 2635,
+      "single_turn": 2449,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 2635,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 2635,
+      "decision_on_trace": 186
+    },
+    "bigcodebench": {
+      "cases": 91,
+      "single_turn": 91,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 91,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 91
+    },
+    "clbench_constructed_worlds_v1": {
+      "cases": 900,
+      "structured_state": 900,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 900,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 900
+    },
+    "commonsense_qa": {
+      "cases": 299,
+      "single_turn": 299,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 299,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 299
+    },
+    "constructed_decision_checks_v1": {
+      "cases": 108,
+      "decision_on_trace": 108,
+      "multiple_messages": 84,
+      "with_tool_results": 48,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 60,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 108
+    },
+    "coqa": {
+      "cases": 106,
+      "native_continuation": 106,
+      "multiple_messages": 106,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 106,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 106
+    },
+    "finqa_official": {
+      "cases": 1970,
+      "single_turn": 1970,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 1970,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 1970
+    },
+    "glaive_fc": {
+      "cases": 173,
+      "native_continuation": 173,
+      "multiple_messages": 173,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 172,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 173
+    },
+    "gsm8k": {
+      "cases": 296,
+      "single_turn": 296,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 296,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 296
+    },
+    "gsm8k_arithmetic_recovery": {
+      "cases": 125,
+      "decision_on_trace": 125,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 125,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 125
+    },
+    "gsm8k_bounded_plan": {
+      "cases": 76,
+      "decision_on_trace": 76,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 76,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 76
+    },
+    "hendrycks_math": {
+      "cases": 220,
+      "single_turn": 220,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 220,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 220
+    },
+    "hotpotqa": {
+      "cases": 10,
+      "single_turn": 10,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 10,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 10
+    },
+    "hotpotqa_grounded_native_v1": {
+      "cases": 500,
+      "structured_state": 500,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 500,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 500
+    },
+    "humanevalplus": {
+      "cases": 163,
+      "single_turn": 163,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 163,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 163
+    },
+    "ifbench": {
+      "cases": 261,
+      "single_turn": 261,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 261,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 261
+    },
+    "ifeval": {
+      "cases": 532,
+      "single_turn": 532,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 532,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 532
+    },
+    "legalbench": {
+      "cases": 225,
+      "single_turn": 225,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 225,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 225
+    },
+    "mbpp": {
+      "cases": 286,
+      "single_turn": 286,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 286,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 286
+    },
+    "mbpp_coding_recovery": {
+      "cases": 47,
+      "decision_on_trace": 47,
+      "multiple_messages": 47,
+      "with_tool_results": 47,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 0,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 47
+    },
+    "medmcqa": {
+      "cases": 300,
+      "single_turn": 300,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 300,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 300
+    },
+    "medqa": {
+      "cases": 300,
+      "single_turn": 300,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 300,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 300
+    },
+    "mmlu_pro": {
+      "cases": 298,
+      "single_turn": 298,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 298,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 298
+    },
+    "naturalplan_calendar": {
+      "cases": 3000,
+      "structured_state": 3000,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 3000,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 3000
+    },
+    "naturalplan_meeting": {
+      "cases": 3000,
+      "single_turn": 1000,
+      "multiple_messages": 2000,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 3000,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 3000,
+      "native_continuation": 2000
+    },
+    "naturalplan_trip": {
+      "cases": 4800,
+      "structured_state": 4800,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 4800,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 4800
+    },
+    "office_mail_evidence": {
+      "cases": 6,
+      "decision_on_trace": 6,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 6,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 6
+    },
+    "officebench_constructed_worlds_v1": {
+      "cases": 900,
+      "structured_state": 900,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 900,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 900
+    },
+    "officebench_native_documents_v1": {
+      "cases": 18,
+      "structured_state": 18,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 18,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 18
+    },
+    "paws": {
+      "cases": 300,
+      "single_turn": 300,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 300,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 300
+    },
+    "public_terminal_recovery_slice": {
+      "cases": 5,
+      "decision_on_trace": 5,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 5,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 5
+    },
+    "pubmedqa": {
+      "cases": 300,
+      "single_turn": 300,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 300,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 300
+    },
+    "qasper_research_phase_extension": {
+      "cases": 2998,
+      "structured_state": 2998,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 2998,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 2998
+    },
+    "qasper_research_planning": {
+      "cases": 1580,
+      "structured_state": 1580,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 1580,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 1580
+    },
+    "qmsum_compaction": {
+      "cases": 334,
+      "structured_state": 334,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 334,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 334
+    },
+    "spider": {
+      "cases": 7705,
+      "single_turn": 7705,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 7705,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 7705
+    },
+    "spider_recovery": {
+      "cases": 117,
+      "decision_on_trace": 117,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 117,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 117
+    },
+    "spreadsheetbench_verified": {
+      "cases": 789,
+      "single_turn": 335,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 789,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 789,
+      "decision_on_trace": 454
+    },
+    "swe_verified_coding_gather": {
+      "cases": 64,
+      "decision_on_trace": 64,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 64,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 64
+    },
+    "swe_verified_coding_planning": {
+      "cases": 145,
+      "structured_state": 145,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 145,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 145
+    },
+    "synthetic": {
+      "cases": 6,
+      "single_turn": 6,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 6,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 6
+    },
+    "tatqa_checkpoint_proposal": {
+      "cases": 2596,
+      "decision_on_trace": 2596,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 2596,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 2596
+    },
+    "tatqa_native": {
+      "cases": 12854,
+      "decision_on_trace": 12854,
+      "multiple_messages": 10,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 12854,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 12854
+    },
+    "tau2_cancellation_checkpoint": {
+      "cases": 24,
+      "decision_on_trace": 24,
+      "multiple_messages": 24,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 24,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 24
+    },
+    "tau2_multi_operation_checkpoint": {
+      "cases": 42,
+      "decision_on_trace": 42,
+      "multiple_messages": 42,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 42,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 42
+    },
+    "terminal_bench_calendar_checkpoints": {
+      "cases": 3,
+      "decision_on_trace": 3,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 3,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 3
+    },
+    "terminal_bench_regex_checkpoints": {
+      "cases": 2,
+      "decision_on_trace": 2,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 2,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 2
+    },
+    "theagentcompany": {
+      "cases": 9,
+      "single_turn": 9,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 9,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 9
+    },
+    "truthful_qa": {
+      "cases": 300,
+      "single_turn": 300,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 300,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 300
+    },
+    "winogrande": {
+      "cases": 285,
+      "single_turn": 285,
+      "multiple_messages": 0,
+      "with_tool_results": 0,
+      "with_tool_calls": 0,
+      "request_structurally_eligible": 285,
+      "native_grader_qualified": 0,
+      "legacy_grader_ready": 285
+    }
+  },
+  "response_generation": false
+}

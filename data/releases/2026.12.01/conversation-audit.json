@@ -1,0 +1,420 @@
+{
+  "parent_version": "2026.11.28.1",
+  "new_version": "2026.12.01",
+  "public_cases": 53469,
+  "local_trace_checkpoint_cases": 10396,
+  "local_selected_task_groups": 3757,
+  "trace_conversion_holds": [],
+  "trace_cap_holds": [
+    {
+      "example_id": "native-trace/88949969a3ee281e0508de1543a32d3e",
+      "native_task_identity": "cmu_tau2bench/airline/21",
+      "reason": "three_case_cap_including_parent_variants"
+    },
+    {
+      "example_id": "native-trace/f1264d0da2022054a085cfe91bfdd512",
+      "native_task_identity": "cmu_tau2bench/airline/21",
+      "reason": "three_case_cap_including_parent_variants"
+    },
+    {
+      "example_id": "native-trace/e88e3b8e87bada7a083024130f657ec1",
+      "native_task_identity": "cmu_tau2bench/airline/21",
+      "reason": "three_case_cap_including_parent_variants"
+    },
+    {
+      "example_id": "native-trace/ff71ab38bf9fc5f1f28fd479ffc096f9",
+      "native_task_identity": "cmu_tau2bench/retail/0",
+      "reason": "three_case_cap_including_parent_variants"
+    },
+    {
+      "example_id": "native-trace/c497d57de48170d2d779eb26088fce17",
+      "native_task_identity": "cmu_tau2bench/retail/0",
+      "reason": "three_case_cap_including_parent_variants"
+    },
+    {
+      "example_id": "native-trace/25c8d9d40087451c70c84adbdecd0579",
+      "native_task_identity": "cmu_tau2bench/retail/0",
+      "reason": "three_case_cap_including_parent_variants"
+    },
+    {
+      "example_id": "native-trace/a409e94589b82606c1f0c8257d7376e6",
+      "native_task_identity": "cmu_tau2bench/retail/48",
+      "reason": "three_case_cap_including_parent_variants"
+    },
+    {
+      "example_id": "native-trace/225f49c7be14b3780faff57ca47593f5",
+      "native_task_identity": "cmu_tau2bench/retail/48",
+      "reason": "three_case_cap_including_parent_variants"
+    },
+    {
+      "example_id": "native-trace/6bca691bf1cb95543eb53578ba39094c",
+      "native_task_identity": "cmu_tau2bench/retail/48",
+      "reason": "three_case_cap_including_parent_variants"
+    },
+    {
+      "example_id": "native-trace/9fca7f3ce9607e6efb97d3df8bb15243",
+      "native_task_identity": "cmu_tau2bench/retail/52",
+      "reason": "three_case_cap_including_parent_variants"
+    },
+    {
+      "example_id": "native-trace/a3c23628dc334e035ab8c9425008d8ac",
+      "native_task_identity": "cmu_tau2bench/retail/52",
+      "reason": "three_case_cap_including_parent_variants"
+    },
+    {
+      "example_id": "native-trace/272740ce0daf699e960ce97d961fa03a",
+      "native_task_identity": "cmu_tau2bench/retail/52",
+      "reason": "three_case_cap_including_parent_variants"
+    }
+  ],
+  "exact_swe_question_cap_holds": [
+    {
+      "example_id": "native-trace/996ac6fe02f1d78018a7c7beab548d06",
+      "native_task_identity": "swe-issue/dask__dask-9349",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/d88c68625953114d1f92353677840e86",
+      "native_task_identity": "swe-issue/dask__dask-9349",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/92fe55623ee6c2c6dd776f12c31e3f6e",
+      "native_task_identity": "swe-issue/dask__dask-9349",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/89942a05ebd1a4bc3750cada4e0914c5",
+      "native_task_identity": "swe-issue/getmoto__moto-5515",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/9afdff7d0f7dd91bea8227fc091b6832",
+      "native_task_identity": "swe-issue/getmoto__moto-5515",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/6731058fcee2921c4e0f77c17c743e1d",
+      "native_task_identity": "swe-issue/getmoto__moto-5515",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/b5a1dde9d4936e25c1ce5521c1c6dcf5",
+      "native_task_identity": "swe-issue/getmoto__moto-6006",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/0ba0cfb3a4c552a08e957582b9ee0d30",
+      "native_task_identity": "swe-issue/getmoto__moto-6006",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/693fc55ef32c007143fa456359045fac",
+      "native_task_identity": "swe-issue/getmoto__moto-6006",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/69e2442dabf43466fd686833551ea7cd",
+      "native_task_identity": "swe-issue/getmoto__moto-6157",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/5e24f63506ba8882ea4f4891e35ef98b",
+      "native_task_identity": "swe-issue/getmoto__moto-6157",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/52a1474cb1bc448a34c2169221855342",
+      "native_task_identity": "swe-issue/getmoto__moto-6157",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/9a706f3f210836437e699a7657a1bcd3",
+      "native_task_identity": "swe-issue/getmoto__moto-7335",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/63092efa4b8ef9e19e034447504af671",
+      "native_task_identity": "swe-issue/getmoto__moto-7335",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/852ea53a1ec440a70dd1887862826623",
+      "native_task_identity": "swe-issue/getmoto__moto-7335",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/bb036d3beefef70af92656f9470c6aa6",
+      "native_task_identity": "swe-issue/getmoto__moto-7608",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/e1da50d448db0447e250f701c7c8530e",
+      "native_task_identity": "swe-issue/getmoto__moto-7608",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/36d062a4a27877c6b737bd700a6b988c",
+      "native_task_identity": "swe-issue/getmoto__moto-7608",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/b494caa51ba7a3690272ff074efcc76a",
+      "native_task_identity": "swe-issue/iterative__dvc-5188",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/a2dfa982d3fad4bf0731f1ece627f693",
+      "native_task_identity": "swe-issue/iterative__dvc-5188",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/2a98701cd68c0300db62e553def85702",
+      "native_task_identity": "swe-issue/iterative__dvc-5188",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/d5742f0d2a2d875b876551a15d8f9fa8",
+      "native_task_identity": "swe-issue/pandas-dev__pandas-49091",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/a9405f0d3a817c4b8393735d78b8e2f7",
+      "native_task_identity": "swe-issue/pandas-dev__pandas-49091",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/dde2c0a5bd103b50b47136955b68d389",
+      "native_task_identity": "swe-issue/pandas-dev__pandas-49091",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/afe4f1a80fb4a6ca023bb7fefabc8a6c",
+      "native_task_identity": "swe-issue/pandas-dev__pandas-53809",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/0acee8d05fd6c72cd6ed8ee80e778f3d",
+      "native_task_identity": "swe-issue/pandas-dev__pandas-53809",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/1a546878dca8142a75c0d1261346e036",
+      "native_task_identity": "swe-issue/pandas-dev__pandas-53809",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/8b95d16ee5c2a5e15aa0f7a27fed8628",
+      "native_task_identity": "swe-issue/pandas-dev__pandas-53830",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/f19016f8913a9c11eb2706973e37d2b4",
+      "native_task_identity": "swe-issue/pandas-dev__pandas-53830",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/3a126b3c6b6eca3f690d8f4bb390acc3",
+      "native_task_identity": "swe-issue/pandas-dev__pandas-53830",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/d41f1f9406f7aa5f699e5d4de1a8543e",
+      "native_task_identity": "swe-issue/pandas-dev__pandas-56757",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/db2ec0d6e597e81a03f71751311a477f",
+      "native_task_identity": "swe-issue/pandas-dev__pandas-56757",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/bfcec5520465efd1eb90fd60c740f312",
+      "native_task_identity": "swe-issue/pandas-dev__pandas-56757",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/e7d85e9723da49cb0c52c61195d26249",
+      "native_task_identity": "swe-issue/pandas-dev__pandas-57375",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/84f407bc46a38cd0a72fdfd5c102be25",
+      "native_task_identity": "swe-issue/pandas-dev__pandas-57375",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/cb26df49d52dcdfc3d3255bc14f25c5c",
+      "native_task_identity": "swe-issue/pandas-dev__pandas-57375",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/903551f2d2768546bd3502590967f111",
+      "native_task_identity": "swe-issue/project-monai__monai-1933",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/9ba26d18f404eeb11ce800336424dee5",
+      "native_task_identity": "swe-issue/project-monai__monai-1933",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/fbfaab3a3c473533365f2102a806ecc2",
+      "native_task_identity": "swe-issue/project-monai__monai-1933",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/782cdcb50cc398c03cec01d70591215b",
+      "native_task_identity": "swe-issue/project-monai__monai-2326",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/0e296edaa572be4ae8568442ca3b543d",
+      "native_task_identity": "swe-issue/project-monai__monai-2326",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/1fa649405054c4a9bc28b75ddabe58bb",
+      "native_task_identity": "swe-issue/project-monai__monai-2326",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/bfa92d2de5a63a2f16d109b9ab86ef0c",
+      "native_task_identity": "swe-issue/project-monai__monai-2393",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/293514048f8a1cec70ff350fe1f99be3",
+      "native_task_identity": "swe-issue/project-monai__monai-2393",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/86aa5e9493338529f2a41619cc462a02",
+      "native_task_identity": "swe-issue/project-monai__monai-2393",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/fe925d647f724a4ee7774848e0c69b10",
+      "native_task_identity": "swe-issue/project-monai__monai-2848",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/0f82e3ae34f51c8e29ea5c02316dee3a",
+      "native_task_identity": "swe-issue/project-monai__monai-2848",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/1407f15807ad2512b71bc6d37aa14887",
+      "native_task_identity": "swe-issue/project-monai__monai-2848",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/293797caf460877586e970d8ce8a403d",
+      "native_task_identity": "swe-issue/project-monai__monai-3113",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/857508885cda59239ced721535d34a4b",
+      "native_task_identity": "swe-issue/project-monai__monai-3113",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/cd4acef564ac01fd246e8d52717cee7f",
+      "native_task_identity": "swe-issue/project-monai__monai-3113",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/5bb9472bfaf005dd91741c387ecfbd90",
+      "native_task_identity": "swe-issue/project-monai__monai-3157",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/284853605ab4a19a919682e7d61d5a30",
+      "native_task_identity": "swe-issue/project-monai__monai-3157",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/4aa56dac3b6c30445b987c9b9569cfa9",
+      "native_task_identity": "swe-issue/project-monai__monai-3157",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/97b89aa78d1ddd6e946b3f9add78a3e3",
+      "native_task_identity": "swe-issue/project-monai__monai-3186",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/933e89cfb71820ed67879244653dc2cf",
+      "native_task_identity": "swe-issue/project-monai__monai-3186",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/50ce3db3b132ccf40c0bcd19d7809199",
+      "native_task_identity": "swe-issue/project-monai__monai-3186",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/00cbffaa0c1f1c7ec414865480d83a3a",
+      "native_task_identity": "swe-issue/project-monai__monai-3325",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/f8629566429615353f4df982172155b8",
+      "native_task_identity": "swe-issue/project-monai__monai-3325",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/56f5a253a95f6e20436fc20d45d32b66",
+      "native_task_identity": "swe-issue/project-monai__monai-3325",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/8921d197d5b2757a5f03f1b267984ec4",
+      "native_task_identity": "swe-issue/project-monai__monai-3785",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/baca0f7f93c934de0545463809dad7e6",
+      "native_task_identity": "swe-issue/project-monai__monai-3785",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/447f34ef4a673357298880bb46e62498",
+      "native_task_identity": "swe-issue/project-monai__monai-3785",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/1b6c148967beb3e888e524b400de2311",
+      "native_task_identity": "swe-issue/python__mypy-14586",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/46a9ed690190d860e0cf7f12f36dfdc9",
+      "native_task_identity": "swe-issue/python__mypy-14586",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    },
+    {
+      "example_id": "native-trace/760bd50b4a7602ba369af0592d681f4e",
+      "native_task_identity": "swe-issue/python__mypy-14586",
+      "reason": "exact_original_swe_question_cap_across_distinct_issue_ids"
+    }
+  ],
+  "split_audit": {
+    "components": 19808,
+    "parent_cases_promoted": 0
+  },
+  "cross_split_known_relationships": 0,
+  "archive_lineage_records_unioned": 22637,
+  "cross_split_archive_aliases": 0,
+  "prior_test_never_demoted": true,
+  "all_cases_have_typed_messages": true,
+  "public_raw_trajectory_additions": 0,
+  "public_raw_trajectory_hold": "External trajectory licenses remain unverified.",
+  "native_execution_scoring_not_qualified_by_format_conversion": true,
+  "legacy_inputs_grader_references_and_views_preserved": true,
+  "response_generation": false,
+  "limits": [
+    "No guarantee against public pretraining or unrecognized semantic near-duplicates.",
+    "New split memberships require fresh training/retrieval indexes; inherited exposure is not erased."
+  ]
+}

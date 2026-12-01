@@ -1,4 +1,4 @@
-# Source coverage — 2026.11.28.1
+# Source coverage — 2026.12.01
 
 **53,469 cases**, **56 normalized source labels**, **37 external upstream dataset lineages plus our original collection**. Every source has test cases. Lineage counts below combine native-backed and explicitly constructed derivatives; they are not the sizes of the original upstream datasets. See [expansion provenance](EXPANSION.md) before aggregating them.
 
@@ -108,7 +108,7 @@ Matched cases are a subset, not extra cases. A split component is a related-inpu
 | truthful_qa | 300 | 300 | 300 | 41 | 204 | 41 | 55 |
 | winogrande | 285 | 285 | 285 | 1 | 206 | 22 | 57 |
 
-Download [source CSV](../data/releases/2026.11.28.1/source-counts.csv), [upstream CSV](../data/releases/2026.11.28.1/upstream-counts.csv), [source JSON](../data/releases/2026.11.28.1/source-counts.json), or [upstream JSON](../data/releases/2026.11.28.1/upstream-counts.json). CSV/JSON include main/auxiliary counts and matched counts by split.
+Download [source CSV](../data/releases/2026.12.01/source-counts.csv), [upstream CSV](../data/releases/2026.12.01/upstream-counts.csv), [source JSON](../data/releases/2026.12.01/source-counts.json), or [upstream JSON](../data/releases/2026.12.01/upstream-counts.json). CSV/JSON include main/auxiliary counts and matched counts by split.
 
 ## Task family
 
