@@ -3,12 +3,12 @@ license: other
 license_name: mixed-source-licenses
 license_link: DATASET_CARD.md#original-sources-and-licensing
 language: [en]
-pretty_name: Router Policy Dataset 2026.12.01
+pretty_name: Router Policy Dataset 2026.12.03
 ---
 
-# Router Policy Dataset — 2026.12.01
+# Router Policy Dataset — 2026.12.03
 
-A new, versioned publication edition for **offline model–reasoning-effort routing** and pre-call decision-model research. It is a publication projection of the newer normalized and annotated dataset, not an overwrite of earlier files or the separate `router-policy-bench` repository. Tag: **`v2026.12.01`**.
+A new, versioned publication edition for **offline model–reasoning-effort routing** and pre-call decision-model research. It is a publication projection of the newer normalized and annotated dataset, not an overwrite of earlier files or the separate `router-policy-bench` repository. Tag: **`v2026.12.03`**.
 
 ## Scope and numbers
 
@@ -17,58 +17,57 @@ A new, versioned publication edition for **offline model–reasoning-effort rout
 | Public primary task-quality track | 52,070 |
 | Public auxiliary native-metric track | 1,399 |
 | Total disjoint published task cases | 53,469 |
-| Legacy-protocol-qualified matched checkpoints (subset, not additive) | 1,053 |
-| Qualified matched source worlds | 1,051 |
+| Legacy-protocol-qualified matched checkpoints (subset, not additive) | 3,237 |
+| Qualified matched source worlds | 2,151 |
 
-The release covers **17 task families**, all six phases, **56 normalized source labels**, and **38 upstream entries including our original constructed collection**. Main and auxiliary tracks are disjoint; matched is a subset. All 1,803 local panel dispositions remain inventoried (1,711 strict, 3 partial unknown, 89 bounded annotation exclusions); publication/licensing holds are separate.
+The release covers **17 task families**, all six phases, **56 normalized source labels**, and **38 upstream entries including our original constructed collection**. Main and auxiliary tracks are disjoint; matched is a subset. The historical 1,803-case panel dispositions remain inventoried, alongside 2,318 new campaign dispositions. The latter provide 2,184 qualified annotations and 134 explicit exclusions. Publication/licensing holds are separate.
 
 ## Published instances by original dataset source
 
 Lineage rows include native-backed and explicitly constructed derivatives; task/world counts are not counts of original upstream tasks or real organizations. Counts below are from the actual files in this edition, not the larger local catalogue or upstream download sizes. A case is a checkpoint; distinct tasks and source worlds use the preserved identity/group aliases. Qualified matched cases have source-grounded annotations and all eight frozen views. They are already included in the case count.
 
-| Source lineage (native-backed and documented derivatives) | Cases | Task identities | Split components | Qualified matched | Development | Probe support | Locked test |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| [Arc-Computer/CL-Bench](https://github.com/Arc-Computer/CL-Bench) | 956 | 935 | 301 | 1 | 450 | 150 | 356 |
-| [NExTplusplus/TAT-QA](https://github.com/NExTplusplus/TAT-QA) | 15,450 | 14,152 | 168 | 74 | 4,383 | 3,058 | 8,009 |
-| [RUCKBReasoning/SpreadsheetBench](https://github.com/RUCKBReasoning/SpreadsheetBench) | 789 | 335 | 335 | 117 | 396 | 155 | 238 |
-| [TheAgentCompany/TheAgentCompany](https://github.com/TheAgentCompany/TheAgentCompany) | 9 | 7 | 1 | 3 | 0 | 0 | 9 |
-| [Yale-LILY/QMSum](https://github.com/Yale-LILY/QMSum) | 334 | 334 | 167 | 62 | 220 | 48 | 66 |
-| [czyssrs/FinQA](https://github.com/czyssrs/FinQA) | 1,970 | 1,970 | 387 | 10 | 1,575 | 0 | 395 |
-| [google-deepmind/natural-plan](https://github.com/google-deepmind/natural-plan) | 10,800 | 3,600 | 3,600 | 190 | 6,435 | 2,148 | 2,217 |
-| [harbor-framework/terminal-bench-2](https://github.com/harbor-framework/terminal-bench-2) | 10 | 6 | 5 | 3 | 1 | 0 | 9 |
-| [sierra-research/tau2-bench](https://github.com/sierra-research/tau2-bench) | 66 | 22 | 21 | 11 | 51 | 0 | 15 |
-| [zlwang-cs/OfficeBench](https://github.com/zlwang-cs/OfficeBench) | 924 | 924 | 307 | 1 | 450 | 150 | 324 |
-| [EleutherAI/hendrycks_math](https://huggingface.co/datasets/EleutherAI/hendrycks_math) | 220 | 220 | 220 | 0 | 164 | 20 | 36 |
-| [TIGER-Lab/MMLU-Pro](https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro) | 298 | 298 | 298 | 0 | 244 | 27 | 27 |
-| [allenai/IFBench_test](https://huggingface.co/datasets/allenai/IFBench_test) | 261 | 261 | 261 | 0 | 172 | 30 | 59 |
-| [allenai/ai2_arc](https://huggingface.co/datasets/allenai/ai2_arc) | 561 | 561 | 561 | 1 | 443 | 46 | 72 |
-| [allenai/qasper](https://huggingface.co/datasets/allenai/qasper) | 4,578 | 3,080 | 1,580 | 146 | 2,611 | 816 | 1,151 |
-| [allenai/winogrande](https://huggingface.co/datasets/allenai/winogrande) | 285 | 285 | 285 | 1 | 206 | 22 | 57 |
-| [bigcode/bigcodebench](https://huggingface.co/datasets/bigcode/bigcodebench) | 91 | 91 | 91 | 20 | 64 | 10 | 17 |
-| [evalplus/humanevalplus](https://huggingface.co/datasets/evalplus/humanevalplus) | 163 | 163 | 163 | 35 | 119 | 11 | 33 |
-| [facebook/anli](https://huggingface.co/datasets/facebook/anli) | 300 | 300 | 300 | 9 | 213 | 33 | 54 |
-| [glaiveai/glaive-function-calling-v2](https://huggingface.co/datasets/glaiveai/glaive-function-calling-v2) | 173 | 173 | 173 | 1 | 135 | 11 | 27 |
-| [google-research-datasets/mbpp](https://huggingface.co/datasets/google-research-datasets/mbpp) | 333 | 333 | 286 | 62 | 226 | 44 | 63 |
-| [google-research-datasets/paws](https://huggingface.co/datasets/google-research-datasets/paws) | 300 | 300 | 300 | 8 | 212 | 30 | 58 |
-| [google/IFEval](https://huggingface.co/datasets/google/IFEval) | 532 | 532 | 532 | 0 | 360 | 69 | 103 |
-| [gorilla-llm/Berkeley-Function-Calling-Leaderboard](https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard) | 2,635 | 2,635 | 2,449 | 125 | 1,837 | 279 | 519 |
-| [hotpotqa/hotpot_qa](https://huggingface.co/datasets/hotpotqa/hotpot_qa) | 510 | 510 | 510 | 0 | 157 | 51 | 302 |
-| [legacy-datasets/banking77](https://huggingface.co/datasets/legacy-datasets/banking77) | 300 | 300 | 300 | 8 | 217 | 31 | 52 |
-| [lukaemon/bbh](https://huggingface.co/datasets/lukaemon/bbh) | 149 | 149 | 149 | 0 | 107 | 13 | 29 |
-| [nguha/legalbench](https://huggingface.co/datasets/nguha/legalbench) | 225 | 225 | 225 | 1 | 163 | 24 | 38 |
-| [openai/gsm8k](https://huggingface.co/datasets/openai/gsm8k) | 497 | 497 | 296 | 4 | 349 | 29 | 119 |
-| [openlifescienceai/medmcqa](https://huggingface.co/datasets/openlifescienceai/medmcqa) | 300 | 300 | 300 | 1 | 213 | 27 | 60 |
-| [openlifescienceai/medqa](https://huggingface.co/datasets/openlifescienceai/medqa) | 300 | 300 | 300 | 1 | 220 | 20 | 60 |
-| [princeton-nlp/SWE-bench_Verified](https://huggingface.co/datasets/princeton-nlp/SWE-bench_Verified) | 209 | 209 | 197 | 32 | 171 | 0 | 38 |
-| [qiaojin/PubMedQA](https://huggingface.co/datasets/qiaojin/PubMedQA) | 300 | 300 | 300 | 1 | 216 | 27 | 57 |
-| [stanfordnlp/coqa](https://huggingface.co/datasets/stanfordnlp/coqa) | 106 | 106 | 53 | 0 | 98 | 4 | 4 |
-| [tau/commonsense_qa](https://huggingface.co/datasets/tau/commonsense_qa) | 299 | 299 | 299 | 0 | 204 | 23 | 72 |
-| [truthfulqa/truthful_qa](https://huggingface.co/datasets/truthfulqa/truthful_qa) | 300 | 300 | 300 | 41 | 204 | 41 | 55 |
-| [xlangai/spider](https://huggingface.co/datasets/xlangai/spider) | 7,822 | 7,822 | 160 | 76 | 4,731 | 1,259 | 1,832 |
-| [original constructed checkpoint collection](original constructed checkpoint collection) | 114 | 114 | 60 | 8 | 0 | 38 | 76 |
+| Source | Cases | Qualified matched | Development | Probe support | Locked test |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| [https://github.com/Arc-Computer/CL-Bench](https://github.com/Arc-Computer/CL-Bench) | 956 | 847 | 450 | 150 | 356 |
+| [https://github.com/NExTplusplus/TAT-QA](https://github.com/NExTplusplus/TAT-QA) | 15,450 | 74 | 4,383 | 3,058 | 8,009 |
+| [https://github.com/RUCKBReasoning/SpreadsheetBench](https://github.com/RUCKBReasoning/SpreadsheetBench) | 789 | 117 | 396 | 155 | 238 |
+| [https://github.com/TheAgentCompany/TheAgentCompany](https://github.com/TheAgentCompany/TheAgentCompany) | 9 | 3 | 0 | 0 | 9 |
+| [https://github.com/Yale-LILY/QMSum](https://github.com/Yale-LILY/QMSum) | 334 | 62 | 220 | 48 | 66 |
+| [https://github.com/czyssrs/FinQA](https://github.com/czyssrs/FinQA) | 1,970 | 10 | 1,575 | 0 | 395 |
+| [https://github.com/google-deepmind/natural-plan](https://github.com/google-deepmind/natural-plan) | 10,800 | 190 | 6,435 | 2,148 | 2,217 |
+| [https://github.com/harbor-framework/terminal-bench-2](https://github.com/harbor-framework/terminal-bench-2) | 10 | 3 | 1 | 0 | 9 |
+| [https://github.com/sierra-research/tau2-bench](https://github.com/sierra-research/tau2-bench) | 66 | 11 | 51 | 0 | 15 |
+| [https://github.com/zlwang-cs/OfficeBench](https://github.com/zlwang-cs/OfficeBench) | 924 | 845 | 450 | 150 | 324 |
+| [https://huggingface.co/datasets/EleutherAI/hendrycks_math](https://huggingface.co/datasets/EleutherAI/hendrycks_math) | 220 | 0 | 164 | 20 | 36 |
+| [https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro](https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro) | 298 | 0 | 244 | 27 | 27 |
+| [https://huggingface.co/datasets/allenai/IFBench_test](https://huggingface.co/datasets/allenai/IFBench_test) | 261 | 0 | 172 | 30 | 59 |
+| [https://huggingface.co/datasets/allenai/ai2_arc](https://huggingface.co/datasets/allenai/ai2_arc) | 561 | 1 | 443 | 46 | 72 |
+| [https://huggingface.co/datasets/allenai/qasper](https://huggingface.co/datasets/allenai/qasper) | 4,578 | 146 | 2,611 | 816 | 1,151 |
+| [https://huggingface.co/datasets/allenai/winogrande](https://huggingface.co/datasets/allenai/winogrande) | 285 | 1 | 206 | 22 | 57 |
+| [https://huggingface.co/datasets/bigcode/bigcodebench](https://huggingface.co/datasets/bigcode/bigcodebench) | 91 | 20 | 64 | 10 | 17 |
+| [https://huggingface.co/datasets/evalplus/humanevalplus](https://huggingface.co/datasets/evalplus/humanevalplus) | 163 | 35 | 119 | 11 | 33 |
+| [https://huggingface.co/datasets/facebook/anli](https://huggingface.co/datasets/facebook/anli) | 300 | 9 | 213 | 33 | 54 |
+| [https://huggingface.co/datasets/glaiveai/glaive-function-calling-v2](https://huggingface.co/datasets/glaiveai/glaive-function-calling-v2) | 173 | 1 | 135 | 11 | 27 |
+| [https://huggingface.co/datasets/google-research-datasets/mbpp](https://huggingface.co/datasets/google-research-datasets/mbpp) | 333 | 62 | 226 | 44 | 63 |
+| [https://huggingface.co/datasets/google-research-datasets/paws](https://huggingface.co/datasets/google-research-datasets/paws) | 300 | 8 | 212 | 30 | 58 |
+| [https://huggingface.co/datasets/google/IFEval](https://huggingface.co/datasets/google/IFEval) | 532 | 0 | 360 | 69 | 103 |
+| [https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard](https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard) | 2,635 | 125 | 1,837 | 279 | 519 |
+| [https://huggingface.co/datasets/hotpotqa/hotpot_qa](https://huggingface.co/datasets/hotpotqa/hotpot_qa) | 510 | 494 | 157 | 51 | 302 |
+| [https://huggingface.co/datasets/legacy-datasets/banking77](https://huggingface.co/datasets/legacy-datasets/banking77) | 300 | 8 | 217 | 31 | 52 |
+| [https://huggingface.co/datasets/lukaemon/bbh](https://huggingface.co/datasets/lukaemon/bbh) | 149 | 0 | 107 | 13 | 29 |
+| [https://huggingface.co/datasets/nguha/legalbench](https://huggingface.co/datasets/nguha/legalbench) | 225 | 1 | 163 | 24 | 38 |
+| [https://huggingface.co/datasets/openai/gsm8k](https://huggingface.co/datasets/openai/gsm8k) | 497 | 4 | 349 | 29 | 119 |
+| [https://huggingface.co/datasets/openlifescienceai/medmcqa](https://huggingface.co/datasets/openlifescienceai/medmcqa) | 300 | 1 | 213 | 27 | 60 |
+| [https://huggingface.co/datasets/openlifescienceai/medqa](https://huggingface.co/datasets/openlifescienceai/medqa) | 300 | 1 | 220 | 20 | 60 |
+| [https://huggingface.co/datasets/princeton-nlp/SWE-bench_Verified](https://huggingface.co/datasets/princeton-nlp/SWE-bench_Verified) | 209 | 32 | 171 | 0 | 38 |
+| [https://huggingface.co/datasets/qiaojin/PubMedQA](https://huggingface.co/datasets/qiaojin/PubMedQA) | 300 | 1 | 216 | 27 | 57 |
+| [https://huggingface.co/datasets/stanfordnlp/coqa](https://huggingface.co/datasets/stanfordnlp/coqa) | 106 | 0 | 98 | 4 | 4 |
+| [https://huggingface.co/datasets/tau/commonsense_qa](https://huggingface.co/datasets/tau/commonsense_qa) | 299 | 0 | 204 | 23 | 72 |
+| [https://huggingface.co/datasets/truthfulqa/truthful_qa](https://huggingface.co/datasets/truthfulqa/truthful_qa) | 300 | 41 | 204 | 41 | 55 |
+| [https://huggingface.co/datasets/xlangai/spider](https://huggingface.co/datasets/xlangai/spider) | 7,822 | 76 | 4,731 | 1,259 | 1,832 |
+| original constructed checkpoint collection | 114 | 8 | 0 | 38 | 76 |
 
-
-See [the complete source coverage report](docs/SOURCE_COUNTS.md) for every normalized variant, distinct task/world definitions and split counts. Download [source-level CSV](data/releases/2026.12.01/source-counts.csv) or [upstream-level CSV](data/releases/2026.12.01/upstream-counts.csv). Split columns partition cases; distinct identities/worlds are not necessarily additive across variants. Every published source now has locked-test cases under the [new grouped split protocol](docs/SPLITS.md). Original single-world CL-Bench/OfficeBench subsets remain test-only; their procedural expansions have independent constructed worlds in development, support and test. Previously exposed parent training cases require a fresh fit before evaluating this split.
+See [the complete source coverage report](docs/SOURCE_COUNTS.md) for every normalized variant, distinct task/world definitions and split counts. Download [source-level CSV](data/releases/2026.12.03/source-counts.csv) or [upstream-level CSV](data/releases/2026.12.03/upstream-counts.csv). Split columns partition cases; distinct identities/worlds are not necessarily additive across variants. Every published source now has locked-test cases under the [new grouped split protocol](docs/SPLITS.md). Original single-world CL-Bench/OfficeBench subsets remain test-only; their procedural expansions have independent constructed worlds in development, support and test. Previously exposed parent training cases require a fresh fit before evaluating this split.
 
 ## Intended evaluation
 
@@ -141,7 +140,7 @@ This edition adds 900 constructed CL-Bench-derived preflight cases, 900 construc
 
 This is a mixed-license collection, not a blanket relicense. Source content included in this public edition is counted above. The inventory below includes every local prepared source, including held sources whose task content is absent from this release. **Frozen parent catalogue cases** is the prior prepared local catalogue count; new additive sources have no rows in that frozen parent. **Included cases** is the actual count in this edition. Zero means the source task content is excluded, not merely unannotated.
 
-The completed review searched original publisher cards, repository notices, data-specific declarations, per-task licenses and author clarifications. A completed search does not imply permission was found. Exact decisions and evidence are in [the license review](docs/license-review.json); the edition-bound inventory is [sources.json](data/releases/2026.12.01/sources.json). Original notices and applicable license texts are in [licenses](licenses/).
+The completed review searched original publisher cards, repository notices, data-specific declarations, per-task licenses and author clarifications. A completed search does not imply permission was found. Exact decisions and evidence are in [the license review](docs/license-review.json); the edition-bound inventory is [sources.json](data/releases/2026.12.03/sources.json). Original notices and applicable license texts are in [licenses](licenses/).
 
 **Usage restrictions:** ANLI is CC-BY-NC-4.0 (noncommercial only). IFBench retains ODC-BY-1.0 and its publisher's stated research/education context and Responsible Use Guidelines. Embedded SWE repository excerpts retain their original licenses, including Pylint GPL terms; they are not all MIT. Filter by source and consult [SWE source notices](licenses/swe-source-notices.json) and [NOTICE](NOTICE.md) before reuse.
 
@@ -219,20 +218,20 @@ AppWorld's bundle-derived plaintext is excluded because the publisher requires e
 | [truthful_qa](https://huggingface.co/datasets/truthfulqa/truthful_qa) | 300 | 300 | 41 | [apache-2.0](https://huggingface.co/datasets/truthfulqa/truthful_qa) | publisher_declaration_retained |
 | [winogrande](https://huggingface.co/datasets/allenai/winogrande) | 285 | 285 | 1 | [apache-2.0](https://github.com/allenai/winogrande/blob/master/LICENSE) | cleared_with_conditions |
 | [xroutebench](https://huggingface.co/datasets/ulab-ai/xRouteBench) | 8429 | 0 | 0 | [not declared](https://huggingface.co/datasets/ulab-ai/xRouteBench/blob/main/README.md) | unresolved_collection_data_rights |
-| [clbench_constructed_worlds_v1](https://github.com/Arc-Computer/CL-Bench) | — (new additive source) | 900 | 0 | [MIT AND CC-BY-4.0](https://github.com/lmathia2/router-policy-dataset/blob/main/NOTICE.md) | source_verified_additive_expansion |
-| [officebench_constructed_worlds_v1](https://github.com/zlwang-cs/OfficeBench) | — (new additive source) | 900 | 0 | [cc-by-4.0](https://github.com/lmathia2/router-policy-dataset/blob/main/NOTICE.md) | source_verified_additive_expansion |
-| [officebench_native_documents_v1](https://github.com/zlwang-cs/OfficeBench) | — (new additive source) | 18 | 0 | [apache-2.0](https://github.com/zlwang-cs/OfficeBench/blob/b978b808667c32b52ce19a67ce1def1de9ae02b7/LICENSE) | source_verified_additive_expansion |
-| [hotpotqa_grounded_native_v1](https://huggingface.co/datasets/hotpotqa/hotpot_qa) | — (new additive source) | 500 | 0 | [cc-by-sa-4.0](https://github.com/hotpotqa/hotpot/blob/master/README.md) | source_verified_additive_expansion |
+| [clbench_constructed_worlds_v1](https://github.com/Arc-Computer/CL-Bench) | — (new additive source) | 900 | 846 | [MIT AND CC-BY-4.0](https://github.com/lmathia2/router-policy-dataset/blob/main/NOTICE.md) | source_verified_additive_expansion |
+| [officebench_constructed_worlds_v1](https://github.com/zlwang-cs/OfficeBench) | — (new additive source) | 900 | 826 | [cc-by-4.0](https://github.com/lmathia2/router-policy-dataset/blob/main/NOTICE.md) | source_verified_additive_expansion |
+| [officebench_native_documents_v1](https://github.com/zlwang-cs/OfficeBench) | — (new additive source) | 18 | 18 | [apache-2.0](https://github.com/zlwang-cs/OfficeBench/blob/b978b808667c32b52ce19a67ce1def1de9ae02b7/LICENSE) | source_verified_additive_expansion |
+| [hotpotqa_grounded_native_v1](https://huggingface.co/datasets/hotpotqa/hotpot_qa) | — (new additive source) | 500 | 494 | [cc-by-sa-4.0](https://github.com/hotpotqa/hotpot/blob/master/README.md) | source_verified_additive_expansion |
 
 Retain source attribution, original copyright/permission notices, share-alike/noncommercial conditions where applicable, and identify normalization, constructed phases and annotations as modifications. New loader/export code and documentation are MIT. Original constructed/synthetic content is assigned CC-BY-4.0 in NOTICE.md; this does not relicense third-party source text.
 
 ## Limitations and versioning
 
-This is an offline checkpoint dataset. Sparse public office, CRM and terminal examples and absent perception coverage do not support domain-wide claims. Most rows are produce-stage tasks. The public cohort is conditional on annotation quality, licensing and portability, not an unbiased reproduction of the internal 1,803 panel. Public benchmark origins do not establish freedom from pretraining contamination.
+This is an offline checkpoint dataset. Procedural CRM/office cases share generators; native document and terminal samples remain sparse, and absent perception coverage prevents domain-wide claims. Most rows are produce-stage tasks. The public cohort is conditional on annotation quality, licensing and portability, not an unbiased sample of all tasks or either annotation campaign. Public benchmark origins do not establish freedom from pretraining contamination.
 
 Full-visible-context annotations do not establish hidden/unseen-context generalization. Model context/modality/tool eligibility is candidate-specific. No actual provider cache hits, TTLs, billed prices, online extractor quality, router latency, task completion cost or powered noninferiority result is established by these files. Rate cards and programmatically generated cache scenarios are external inputs. Missing/disputed worker grades remain unknown.
 
-This edition lives in `data/releases/2026.12.01/` and is pinned by its file manifest and Git tag. Future corrections get a new version and new data paths; published editions and older repositories are not overwritten. See [version policy](docs/VERSIONING.md). `scripts/export_public.py` documents the original publication projection; `scripts/build_native_conversations.py` builds this message-format edition, with raw-trace and archive conversion scripts documented in CONVERSATIONS.md. These are not substitutes for missing source access rights or native-protocol grader qualification. Readers need only the public files and the loader.
+This edition lives in `data/releases/2026.12.03/` and is pinned by its file manifest and Git tag. Future corrections get a new version and new data paths; published editions and older repositories are not overwritten. See [version policy](docs/VERSIONING.md). `scripts/export_public.py` documents the original publication projection; `scripts/build_native_conversations.py` builds the preceding message-format edition and `scripts/integrate_annotations.py` applies this edition’s reviewed annotation overlay, with raw-trace and archive conversion scripts documented in CONVERSATIONS.md. These are not substitutes for missing source access rights or native-protocol grader qualification. Readers need only the public files and the loader.
 
 ## Citation
 
@@ -241,10 +240,10 @@ Please cite the original datasets and papers linked in the source inventory, in 
 ```bibtex
 @misc{router_policy_dataset_2026_11_27,
   author = {lmathia2},
-  title = {Router Policy Dataset: Version 2026.12.01},
+  title = {Router Policy Dataset: Version 2026.12.03},
   year = {2026},
   howpublished = {\url{https://github.com/lmathia2/router-policy-dataset}},
-  note = {Version 2026.12.01; per-source licenses and publication subset documented in the dataset card}
+  note = {Version 2026.12.03; per-source licenses and publication subset documented in the dataset card}
 }
 ```
 
@@ -268,3 +267,48 @@ team/priority triage, sustained memory, and guardrail classification.
 [Source augmentation priorities](docs/SOURCE_AUGMENTATION.md) distinguish
 already-downloaded FinanceBench from proposed OfficeQA, ParseBench, BEAM,
 customer-support and safety sources. Proposed sources are not counted as included.
+
+## Reviewed expansion annotations
+
+This edition adds **annotations to existing rows**, with **zero new task cases**. The 53,469-case full release includes the original 1,053 matched checkpoints plus 2,184 newly accepted checkpoints, for **3,237 matched cases** and **25,896 frozen routing-view instances**. The full dataset is not universally annotated: use `track='matched'` for controlled comparisons across all four routing representations and phase on/off.
+
+The new campaign covered 900 CL-Bench-derived constructed cases, 900 procedural OfficeBench cases, 18 native-workbook-derived checkpoints and 500 grounded HotpotQA cases. A source-only Codex author and a separate fresh Codex reviewer used GPT-6.2-Sol with medium reasoning. This is separate same-provider review, not cross-provider or human verification. Nine source-grounded review checks and bounded repairs were required; the caller phase and future worker responses were excluded from extraction/review.
+
+Of 2,318 cases, **2,184 passed**, **91 failed bounded semantic review**, **42 exhausted structural/source-witness validation**, and **one interrupted review remained unverified**. All 134 retain explicit dispositions and are excluded from the matched score. Source inputs and source graders remain in the full task tracks. An annotation exclusion is not a failed task answer or model-performance label.
+
+Native messages, legacy worker inputs, graders, eligibility flags, source licenses, split assignments and all inherited annotations/views are unchanged. These new view annotations do not qualify native-message worker execution or establish measured router quality, cache performance, latency or savings. Model-effort response generation remains deferred. See [annotation protocol, limitations and reproduction](docs/ANNOTATIONS.md).
+
+| Task Family | All cases | Qualified matched | Newly qualified | Campaign exclusions |
+| --- | ---: | ---: | ---: | ---: |
+| classification_extraction | 906 | 25 | 0 | 0 |
+| closed_book_qa | 310 | 41 | 0 | 0 |
+| coding | 800 | 149 | 0 | 0 |
+| documents_spreadsheets | 807 | 135 | 18 | 0 |
+| domain_knowledge | 2,717 | 6 | 0 | 0 |
+| enterprise_crm_analysis | 956 | 847 | 846 | 54 |
+| enterprise_policy_approval | 22 | 11 | 0 | 0 |
+| finance_analysis | 17,420 | 84 | 0 | 0 |
+| grounded_qa_retrieval | 5,184 | 640 | 494 | 6 |
+| math_logic | 717 | 4 | 0 | 0 |
+| office_enterprise | 918 | 831 | 826 | 74 |
+| planning_scheduling | 10,800 | 190 | 0 | 0 |
+| sql_data_analysis | 7,822 | 76 | 0 | 0 |
+| summarization_synthesis | 334 | 62 | 0 | 0 |
+| terminal_operations | 3 | 2 | 0 | 0 |
+| tools_workflows | 2,960 | 134 | 0 | 0 |
+| writing_instructions | 793 | 0 | 0 | 0 |
+
+| Phase | All cases | Qualified matched | Newly qualified | Campaign exclusions |
+| --- | ---: | ---: | ---: | ---: |
+| compact | 1,833 | 95 | 0 | 0 |
+| gather | 1,574 | 53 | 6 | 0 |
+| plan | 3,801 | 164 | 0 | 0 |
+| produce | 35,052 | 1,280 | 790 | 10 |
+| recover | 4,442 | 118 | 0 | 0 |
+| verify | 6,767 | 1,527 | 1,388 | 124 |
+
+| Evaluation Split | All cases | Qualified matched | Newly qualified | Campaign exclusions |
+| --- | ---: | ---: | ---: | ---: |
+| development | 28,017 | 1,169 | 997 | 53 |
+| locked_test | 16,708 | 1,511 | 866 | 52 |
+| probe_support | 8,744 | 557 | 321 | 29 |

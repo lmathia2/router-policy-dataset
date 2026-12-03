@@ -1,0 +1,183 @@
+{
+  "message_projection_version": "native-messages-v1",
+  "fields": [
+    {
+      "name": "dataset_version",
+      "type": "string"
+    },
+    {
+      "name": "example_id",
+      "type": "string"
+    },
+    {
+      "name": "source",
+      "type": "string"
+    },
+    {
+      "name": "source_url",
+      "type": "string"
+    },
+    {
+      "name": "source_license",
+      "type": "string"
+    },
+    {
+      "name": "source_task_id",
+      "type": "string"
+    },
+    {
+      "name": "task_group_id",
+      "type": "string"
+    },
+    {
+      "name": "native_task_identity",
+      "type": "string"
+    },
+    {
+      "name": "evaluation_split",
+      "type": "string"
+    },
+    {
+      "name": "source_split",
+      "type": "string"
+    },
+    {
+      "name": "task_family",
+      "type": "string"
+    },
+    {
+      "name": "phase",
+      "type": "string"
+    },
+    {
+      "name": "phase_provenance",
+      "type": "string"
+    },
+    {
+      "name": "worker_protocol",
+      "type": "string"
+    },
+    {
+      "name": "router_input_json",
+      "type": "string"
+    },
+    {
+      "name": "prepared_worker_prompt",
+      "type": "string"
+    },
+    {
+      "name": "worker_prompt_sha256",
+      "type": "string"
+    },
+    {
+      "name": "grader_spec_json",
+      "type": "string"
+    },
+    {
+      "name": "grader_spec_original_sha256",
+      "type": "string"
+    },
+    {
+      "name": "source_provenance_json",
+      "type": "string"
+    },
+    {
+      "name": "annotation_disposition",
+      "type": "string"
+    },
+    {
+      "name": "annotation_method",
+      "type": "string"
+    },
+    {
+      "name": "annotations_json",
+      "type": "string"
+    },
+    {
+      "name": "annotation_source_payload_json",
+      "type": "string"
+    },
+    {
+      "name": "annotation_source_payload_sha256",
+      "type": "string"
+    },
+    {
+      "name": "routing_views_json",
+      "type": "string"
+    },
+    {
+      "name": "grader_requires_external_assets",
+      "type": "bool"
+    },
+    {
+      "name": "split_component_id",
+      "type": "string"
+    },
+    {
+      "name": "messages",
+      "type": "list<item: struct<role: string, content: list<item: struct<type: string, text: string, uri: string, mime_type: string, source_json: string>>, tool_calls: list<item: struct<id: string, type: string, name: string, arguments: string>>, tool_call_id: string, name: string, source_message_index: int32, source_metadata_json: string>>"
+    },
+    {
+      "name": "message_mode",
+      "type": "string"
+    },
+    {
+      "name": "messages_sha256",
+      "type": "string"
+    },
+    {
+      "name": "message_count",
+      "type": "int32"
+    },
+    {
+      "name": "tool_call_count",
+      "type": "int32"
+    },
+    {
+      "name": "tool_result_count",
+      "type": "int32"
+    },
+    {
+      "name": "execution_qualification",
+      "type": "string"
+    },
+    {
+      "name": "native_execution_eligible",
+      "type": "bool"
+    },
+    {
+      "name": "native_execution_reason",
+      "type": "string"
+    },
+    {
+      "name": "native_request_sha256",
+      "type": "string"
+    },
+    {
+      "name": "grader_ready",
+      "type": "bool"
+    },
+    {
+      "name": "evaluation_eligible",
+      "type": "bool"
+    },
+    {
+      "name": "case_track",
+      "type": "string"
+    },
+    {
+      "name": "lineage_anchors",
+      "type": "list<item: string>"
+    },
+    {
+      "name": "conversation_provenance_json",
+      "type": "string"
+    },
+    {
+      "name": "tool_registry_verified",
+      "type": "bool"
+    }
+  ],
+  "native_scoring_gate": "execution_qualification=qualified_native_messages AND grader_ready=true; structural eligibility alone is insufficient",
+  "compatibility": "Legacy prepared_worker_prompt, worker_protocol, grader and frozen views retain their original scope."
+}

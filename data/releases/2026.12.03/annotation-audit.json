@@ -1,0 +1,21 @@
+{
+  "parent_version": "2026.12.01",
+  "dataset_version": "2026.12.03",
+  "inherited_qualified_cases": 1053,
+  "new_qualified_cases": 2184,
+  "qualified_cases": 3237,
+  "annotation_campaign_cases": 2318,
+  "campaign_dispositions": {
+    "qualified_for_strict_comparison": 2184,
+    "excluded_after_bounded_review": 91,
+    "excluded_after_bounded_validation": 42,
+    "excluded_unverified_review_transport": 1
+  },
+  "public_task_cases": 53469,
+  "task_inputs_graders_native_messages_and_splits_unchanged": true,
+  "native_execution_qualification_promoted": false,
+  "all_matched_views": 8,
+  "independent_provider_claim": false,
+  "evaluation_protocol_scope": "Frozen legacy worker input; typed native-message execution still requires separate contract qualification",
+  "response_generation": false
+}

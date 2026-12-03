@@ -1,0 +1,17 @@
+{
+  "qualified_cases": 2184,
+  "campaign_cases": 2318,
+  "source_checkpoint_manifest_sha256": "70bbb3a4071329862d8c8e78ecff8482f9fede0d1d63938a322ff82cc0b1dc11",
+  "protocol": "source-only Codex annotation followed by a separate fresh Codex review",
+  "model": "gpt-6.2-sol",
+  "effort": "medium",
+  "independent_provider_claim": false,
+  "future_worker_responses_used": false,
+  "phase_visible_to_extractors": false,
+  "native_execution_qualification_promoted": false,
+  "model_effort_response_generation": false,
+  "files_sha256": {
+    "annotations.parquet": "fc72d70c3e95a5146f405ddc06bea0ec8a939ae7cbf171cc00d4dbb289210d0f",
+    "dispositions.parquet": "992ca952f4952308086f4fb42d87cf7b10e1763d34e1807d2b42cbeaadd28477"
+  }
+}

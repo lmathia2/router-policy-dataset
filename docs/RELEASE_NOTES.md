@@ -1,3 +1,19 @@
+# 2026.12.03
+
+Integrates 2,184 newly reviewed source-only state/demand annotations into the full
+53,469-case public dataset. The matched subset grows from 1,053 to 3,237 cases,
+with eight frozen views per case. Retains 134 expansion exclusions explicitly
+(91 semantic-review, 42 source/structural-validation, one unverified transport
+review). No task cases are added; native messages, worker inputs, graders,
+licenses, split assignments and inherited matched views are unchanged.
+
+Adds public-safe annotation inputs, an immutable reproducible integrator,
+per-source/family/phase/split coverage and updated licensing/source tables.
+No private collection paths, provider receipts, account/financial details or
+candidate responses are published. Native-message execution remains separately
+unqualified. Previous release directories and tags are preserved. Model-effort
+response generation remains deferred. See ANNOTATIONS.md.
+
 # 2026.12.01
 
 Adds uniform typed message storage and native request construction for all 53,469

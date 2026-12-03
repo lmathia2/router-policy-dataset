@@ -5,7 +5,7 @@ import json
 import re
 from pathlib import Path
 
-VERSION = '2026.12.01'
+VERSION = '2026.12.03'
 MODES = ('prompt_only', 'raw_history', 'typed_state', 'typed_state_judgments')
 from .messages import native_messages, worker_request, MESSAGE_PROJECTION_VERSION
 from .provider_requests import openai_responses_request, anthropic_messages_request

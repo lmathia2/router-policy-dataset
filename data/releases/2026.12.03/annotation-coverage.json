@@ -1,0 +1,658 @@
+[
+  {
+    "dimension": "source",
+    "value": "anli",
+    "cases": 300,
+    "qualified_matched": 9,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "arc_challenge",
+    "cases": 261,
+    "qualified_matched": 1,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "arc_crm_native_preflight",
+    "cases": 56,
+    "qualified_matched": 1,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "arc_easy",
+    "cases": 300,
+    "qualified_matched": 0,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "banking77",
+    "cases": 300,
+    "qualified_matched": 8,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "bbh",
+    "cases": 149,
+    "qualified_matched": 0,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "bfcl",
+    "cases": 2635,
+    "qualified_matched": 125,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "bigcodebench",
+    "cases": 91,
+    "qualified_matched": 20,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "clbench_constructed_worlds_v1",
+    "cases": 900,
+    "qualified_matched": 846,
+    "newly_qualified": 846,
+    "campaign_excluded": 54
+  },
+  {
+    "dimension": "source",
+    "value": "commonsense_qa",
+    "cases": 299,
+    "qualified_matched": 0,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "constructed_decision_checks_v1",
+    "cases": 108,
+    "qualified_matched": 8,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "coqa",
+    "cases": 106,
+    "qualified_matched": 0,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "finqa_official",
+    "cases": 1970,
+    "qualified_matched": 10,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "glaive_fc",
+    "cases": 173,
+    "qualified_matched": 1,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "gsm8k",
+    "cases": 296,
+    "qualified_matched": 2,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "gsm8k_arithmetic_recovery",
+    "cases": 125,
+    "qualified_matched": 1,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "gsm8k_bounded_plan",
+    "cases": 76,
+    "qualified_matched": 1,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "hendrycks_math",
+    "cases": 220,
+    "qualified_matched": 0,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "hotpotqa",
+    "cases": 10,
+    "qualified_matched": 0,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "hotpotqa_grounded_native_v1",
+    "cases": 500,
+    "qualified_matched": 494,
+    "newly_qualified": 494,
+    "campaign_excluded": 6
+  },
+  {
+    "dimension": "source",
+    "value": "humanevalplus",
+    "cases": 163,
+    "qualified_matched": 35,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "ifbench",
+    "cases": 261,
+    "qualified_matched": 0,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "ifeval",
+    "cases": 532,
+    "qualified_matched": 0,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "legalbench",
+    "cases": 225,
+    "qualified_matched": 1,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "mbpp",
+    "cases": 286,
+    "qualified_matched": 39,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "mbpp_coding_recovery",
+    "cases": 47,
+    "qualified_matched": 23,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "medmcqa",
+    "cases": 300,
+    "qualified_matched": 1,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "medqa",
+    "cases": 300,
+    "qualified_matched": 1,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "mmlu_pro",
+    "cases": 298,
+    "qualified_matched": 0,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "naturalplan_calendar",
+    "cases": 3000,
+    "qualified_matched": 23,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "naturalplan_meeting",
+    "cases": 3000,
+    "qualified_matched": 128,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "naturalplan_trip",
+    "cases": 4800,
+    "qualified_matched": 39,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "office_mail_evidence",
+    "cases": 6,
+    "qualified_matched": 1,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "officebench_constructed_worlds_v1",
+    "cases": 900,
+    "qualified_matched": 826,
+    "newly_qualified": 826,
+    "campaign_excluded": 74
+  },
+  {
+    "dimension": "source",
+    "value": "officebench_native_documents_v1",
+    "cases": 18,
+    "qualified_matched": 18,
+    "newly_qualified": 18,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "paws",
+    "cases": 300,
+    "qualified_matched": 8,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "public_terminal_recovery_slice",
+    "cases": 5,
+    "qualified_matched": 1,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "pubmedqa",
+    "cases": 300,
+    "qualified_matched": 1,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "qasper_research_phase_extension",
+    "cases": 2998,
+    "qualified_matched": 64,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "qasper_research_planning",
+    "cases": 1580,
+    "qualified_matched": 82,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "qmsum_compaction",
+    "cases": 334,
+    "qualified_matched": 62,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "spider",
+    "cases": 7705,
+    "qualified_matched": 60,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "spider_recovery",
+    "cases": 117,
+    "qualified_matched": 16,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "spreadsheetbench_verified",
+    "cases": 789,
+    "qualified_matched": 117,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "swe_verified_coding_gather",
+    "cases": 64,
+    "qualified_matched": 16,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "swe_verified_coding_planning",
+    "cases": 145,
+    "qualified_matched": 16,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "synthetic",
+    "cases": 6,
+    "qualified_matched": 0,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "tatqa_checkpoint_proposal",
+    "cases": 2596,
+    "qualified_matched": 34,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "tatqa_native",
+    "cases": 12854,
+    "qualified_matched": 40,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "tau2_cancellation_checkpoint",
+    "cases": 24,
+    "qualified_matched": 3,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "tau2_multi_operation_checkpoint",
+    "cases": 42,
+    "qualified_matched": 8,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "terminal_bench_calendar_checkpoints",
+    "cases": 3,
+    "qualified_matched": 1,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "terminal_bench_regex_checkpoints",
+    "cases": 2,
+    "qualified_matched": 1,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "theagentcompany",
+    "cases": 9,
+    "qualified_matched": 3,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "truthful_qa",
+    "cases": 300,
+    "qualified_matched": 41,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "source",
+    "value": "winogrande",
+    "cases": 285,
+    "qualified_matched": 1,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "task_family",
+    "value": "classification_extraction",
+    "cases": 906,
+    "qualified_matched": 25,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "task_family",
+    "value": "closed_book_qa",
+    "cases": 310,
+    "qualified_matched": 41,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "task_family",
+    "value": "coding",
+    "cases": 800,
+    "qualified_matched": 149,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "task_family",
+    "value": "documents_spreadsheets",
+    "cases": 807,
+    "qualified_matched": 135,
+    "newly_qualified": 18,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "task_family",
+    "value": "domain_knowledge",
+    "cases": 2717,
+    "qualified_matched": 6,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "task_family",
+    "value": "enterprise_crm_analysis",
+    "cases": 956,
+    "qualified_matched": 847,
+    "newly_qualified": 846,
+    "campaign_excluded": 54
+  },
+  {
+    "dimension": "task_family",
+    "value": "enterprise_policy_approval",
+    "cases": 22,
+    "qualified_matched": 11,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "task_family",
+    "value": "finance_analysis",
+    "cases": 17420,
+    "qualified_matched": 84,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "task_family",
+    "value": "grounded_qa_retrieval",
+    "cases": 5184,
+    "qualified_matched": 640,
+    "newly_qualified": 494,
+    "campaign_excluded": 6
+  },
+  {
+    "dimension": "task_family",
+    "value": "math_logic",
+    "cases": 717,
+    "qualified_matched": 4,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "task_family",
+    "value": "office_enterprise",
+    "cases": 918,
+    "qualified_matched": 831,
+    "newly_qualified": 826,
+    "campaign_excluded": 74
+  },
+  {
+    "dimension": "task_family",
+    "value": "planning_scheduling",
+    "cases": 10800,
+    "qualified_matched": 190,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "task_family",
+    "value": "sql_data_analysis",
+    "cases": 7822,
+    "qualified_matched": 76,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "task_family",
+    "value": "summarization_synthesis",
+    "cases": 334,
+    "qualified_matched": 62,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "task_family",
+    "value": "terminal_operations",
+    "cases": 3,
+    "qualified_matched": 2,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "task_family",
+    "value": "tools_workflows",
+    "cases": 2960,
+    "qualified_matched": 134,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "task_family",
+    "value": "writing_instructions",
+    "cases": 793,
+    "qualified_matched": 0,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "phase",
+    "value": "compact",
+    "cases": 1833,
+    "qualified_matched": 95,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "phase",
+    "value": "gather",
+    "cases": 1574,
+    "qualified_matched": 53,
+    "newly_qualified": 6,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "phase",
+    "value": "plan",
+    "cases": 3801,
+    "qualified_matched": 164,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "phase",
+    "value": "produce",
+    "cases": 35052,
+    "qualified_matched": 1280,
+    "newly_qualified": 790,
+    "campaign_excluded": 10
+  },
+  {
+    "dimension": "phase",
+    "value": "recover",
+    "cases": 4442,
+    "qualified_matched": 118,
+    "newly_qualified": 0,
+    "campaign_excluded": 0
+  },
+  {
+    "dimension": "phase",
+    "value": "verify",
+    "cases": 6767,
+    "qualified_matched": 1527,
+    "newly_qualified": 1388,
+    "campaign_excluded": 124
+  },
+  {
+    "dimension": "evaluation_split",
+    "value": "development",
+    "cases": 28017,
+    "qualified_matched": 1169,
+    "newly_qualified": 997,
+    "campaign_excluded": 53
+  },
+  {
+    "dimension": "evaluation_split",
+    "value": "locked_test",
+    "cases": 16708,
+    "qualified_matched": 1511,
+    "newly_qualified": 866,
+    "campaign_excluded": 52
+  },
+  {
+    "dimension": "evaluation_split",
+    "value": "probe_support",
+    "cases": 8744,
+    "qualified_matched": 557,
+    "newly_qualified": 321,
+    "campaign_excluded": 29
+  }
+]

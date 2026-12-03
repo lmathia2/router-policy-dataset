@@ -32,3 +32,5 @@ Version 2026.11.27.1 uses `docs/license-review.json` as the explicit publication
 For the current 2026.11.28 split edition, use `scripts/repartition_public.py` on the immutable public 2026.11.27.1 parent; see [the exact protocol](SPLITS.md). This needs neither private parent catalogues nor the internal view adapter.
 
 Current additive edition 2026.11.28.1: see [the expansion protocol](EXPANSION.md) for source-snapshot conversion, offline deterministic rebuild and portable grading. No internal annotation adapter or provider call is needed.
+
+Current reviewed annotation edition 2026.12.03: use [ANNOTATIONS.md](ANNOTATIONS.md) and `scripts/integrate_annotations.py`. The full 53,469 cases are retained; only 2,184 existing cases gain verified annotations. No model-effort response generation is part of the rebuild.

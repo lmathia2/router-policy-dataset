@@ -57,7 +57,7 @@ class NativeEditionTests(unittest.TestCase):
     def test_real_edition_is_uniform_and_legacy_payloads_stay_exact(self):
         verify(ROOT)
         original={r['example_id']:r for r in load_cases(ROOT,'2026.11.28.1','all').to_pylist()}
-        current=load_cases(ROOT,track='all').to_pylist()
+        current=load_cases(ROOT,'2026.12.01',track='all').to_pylist()
         self.assertEqual(len(current),53469)
         self.assertEqual(len(original),len(current))
         seen=defaultdict(set)
