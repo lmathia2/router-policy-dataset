@@ -1,3 +1,15 @@
+# 2026.12.06
+
+Publishes a quality-focused curated subset: 8,794 annotated cases (7,905 main/889 auxiliary), 54 source variants/38 upstream lineages, 17 families and 6 phases. All 54 variants retain locked-test cases. Matched equals 8,794 and is not additive. The 53,469-case 2026.12.03 archive and earlier data remain unchanged; old root documents are archived under docs/editions/2026.12.03.
+
+Splits are 7,305 development/549 probe-support/940 locked-test, with 7,431 components and 8,672 native identities. SWE reconciliation moves 13 former test conditions to development and 0 in reverse; historical exposure and sparse holdouts remain explicit. The 74 excluded candidates are 24 annotation-review negatives, 11 intrinsic source/grade restrictions, 31 financial/operational holds and 8 redundant legacy HotpotQA samples; 299 native grounded HotpotQA cases remain.
+
+Adds current source-policy corrections with reversible public provenance, exact source-copy/view bindings, and source-only qualified worker templates: 8,231 literal legacy-wrapper, 489 source-native delegated, 74 Glaive raw-first-call. Both provider builders preserve the qualified input protocol. Data-readiness/local format checks are distinct from live model or tool execution.
+
+Canonical 102 fields retain raw 8 operation/15 demand labels and 8 views. Router-facing `.06` defaults remove administrative coverage and constant `act`; 15 demands remain default, with an optional fixed global 8-axis experiment. Labels are workload features, not model-quality targets. The one-pass review of 202 annotation candidates accepts 178 and holds 24. Historical AI/source-policy provenance is retained; a fresh model review of all eight literal bodies or human review is not claimed for every row.
+
+No response matrix, empirical routing savings, actual routing-cost ground truth or end-to-end autonomous agent evaluation is included. Models/effort/caps, external rate cards and simulated cache policies remain caller-defined. Source licenses and external-grader-asset conditions remain unchanged; MIT applies to code only.
+
 # 2026.12.03
 
 Integrates 2,184 newly reviewed source-only state/demand annotations into the full

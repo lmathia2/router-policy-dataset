@@ -124,10 +124,18 @@ def _openai_content(content, *, images_allowed):
 def openai_responses_request(case, *, model, max_output_tokens=None):
     """Return a plain Responses API body without sending or scoring it.
 
-    Source system/developer roles remain explicit input items. The separate
+    The curated edition uses its exact qualified template. For older editions,
+    source system/developer roles remain explicit input items. The separate
     active benchmark instruction is bound to the API's ``instructions`` field;
     this does not assert priority equivalence with any legacy flattened prompt.
     """
+    if case.get('dataset_version') == '2026.12.06':
+        from .qualified_requests import request_template
+        body = request_template(case, 'openai')
+        body['model'] = _model(model)
+        if max_output_tokens is not None:
+            body['max_output_tokens'] = _tokens(max_output_tokens, allow_zero=False)
+        return body
     request = _source(case)
     items = []
     for message in request['messages']:
@@ -203,10 +211,17 @@ def _tool_errors(case):
 def anthropic_messages_request(case, *, model, max_tokens):
     """Return a plain first-party Claude Messages API body, without sending it.
 
-    Only an initial system/developer prefix can be represented by the declared
+    The curated edition uses its exact qualified template. For older editions,
+    only an initial system/developer prefix can be represented by the declared
     top-level system folding. Late/interleaved high-priority messages, assistant
     prefills, non-user-first histories and unsupported content fail closed.
     """
+    if case.get('dataset_version') == '2026.12.06':
+        from .qualified_requests import request_template
+        body = request_template(case, 'anthropic')
+        body['model'] = _model(model)
+        body['max_tokens'] = _tokens(max_tokens, allow_zero=False)
+        return body
     request = _source(case)
     tool_errors = _tool_errors(case)
     messages, system = [], []

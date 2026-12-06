@@ -1,0 +1,512 @@
+[
+  {
+    "name": "dataset_version",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "example_id",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "source",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "source_url",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "source_license",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "source_task_id",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "task_group_id",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "native_task_identity",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "evaluation_split",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "source_split",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "task_family",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "phase",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "phase_provenance",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "worker_protocol",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "router_input_json",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "prepared_worker_prompt",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "worker_prompt_sha256",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "grader_spec_json",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "grader_spec_original_sha256",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "source_provenance_json",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "annotation_disposition",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "annotation_method",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "annotations_json",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "annotation_source_payload_json",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "annotation_source_payload_sha256",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "routing_views_json",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "grader_requires_external_assets",
+    "nullable": true,
+    "type": "bool"
+  },
+  {
+    "name": "split_component_id",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "messages",
+    "nullable": true,
+    "type": "list<element: struct<content: list<element: struct<mime_type: null, source_json: null, text: string, type: string, uri: null>>, name: string, role: string, source_message_index: int64, source_metadata_json: string, tool_call_id: null, tool_calls: list<element: null>>>"
+  },
+  {
+    "name": "message_mode",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "messages_sha256",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "message_count",
+    "nullable": true,
+    "type": "int64"
+  },
+  {
+    "name": "tool_call_count",
+    "nullable": true,
+    "type": "int64"
+  },
+  {
+    "name": "tool_result_count",
+    "nullable": true,
+    "type": "int64"
+  },
+  {
+    "name": "execution_qualification",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "native_execution_eligible",
+    "nullable": true,
+    "type": "bool"
+  },
+  {
+    "name": "native_execution_reason",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "native_request_sha256",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "grader_ready",
+    "nullable": true,
+    "type": "bool"
+  },
+  {
+    "name": "evaluation_eligible",
+    "nullable": true,
+    "type": "bool"
+  },
+  {
+    "name": "case_track",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "lineage_anchors",
+    "nullable": true,
+    "type": "list<element: null>"
+  },
+  {
+    "name": "conversation_provenance_json",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "tool_registry_verified",
+    "nullable": true,
+    "type": "bool"
+  },
+  {
+    "name": "effective_input_protocol",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "native_contract_status",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "legacy_annotations_reusable",
+    "nullable": true,
+    "type": "bool"
+  },
+  {
+    "name": "legacy_responses_or_grades_reusable",
+    "nullable": true,
+    "type": "bool"
+  },
+  {
+    "name": "additional_independent_case",
+    "nullable": true,
+    "type": "bool"
+  },
+  {
+    "name": "archived_grader_spec_sha256",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "archived_worker_prompt_sha256",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "effective_input_replaces_parent_condition",
+    "nullable": true,
+    "type": "bool"
+  },
+  {
+    "name": "effective_input_variant_id",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "effective_native_request_anthropic_sha256",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "effective_native_request_openai_sha256",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "model_response_abi_changed",
+    "nullable": true,
+    "type": "bool"
+  },
+  {
+    "name": "upfront_model_information_changed",
+    "nullable": true,
+    "type": "bool"
+  },
+  {
+    "name": "annotation_provenance_json",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "routing_view_bindings_json",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "routing_views_provenance_json",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "annotation_record_profile",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "release_annotation_status",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "release_raw_annotation_disposition",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "release_annotation_origin",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "release_annotation_scope",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "release_annotation_proof_sha256",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "release_routing_view_status",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "release_native_protocol",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "release_message_shape",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "release_grader_kind",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "release_grader_spec_sha256",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "release_blockers_json",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "release_source_only_views_json",
+    "nullable": true,
+    "type": "null"
+  },
+  {
+    "name": "release_documented_limitation_json",
+    "nullable": true,
+    "type": "null"
+  },
+  {
+    "name": "release_execution_profile_json",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "release_grading_runtime_manifest_sha256",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "release_legacy_annotations_json",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "release_legacy_annotation_origin",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "release_consistency_policy_sha256",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "release_primary_scoring_disposition",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "release_primary_scoring_reason",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "release_source_contract_proof_json",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "release_source_contract_diagnostic_annotations_json",
+    "nullable": true,
+    "type": "null"
+  },
+  {
+    "name": "release_source_contract_diagnostic_views_json",
+    "nullable": true,
+    "type": "null"
+  },
+  {
+    "name": "release_assessed",
+    "nullable": true,
+    "type": "bool"
+  },
+  {
+    "name": "release_annotation_verified",
+    "nullable": true,
+    "type": "bool"
+  },
+  {
+    "name": "release_native_verified",
+    "nullable": true,
+    "type": "bool"
+  },
+  {
+    "name": "release_public_grader_closed",
+    "nullable": true,
+    "type": "bool"
+  },
+  {
+    "name": "release_generation_ready",
+    "nullable": true,
+    "type": "bool"
+  },
+  {
+    "name": "release_annotation_diagnostic_verified",
+    "nullable": true,
+    "type": "bool"
+  },
+  {
+    "name": "release_complete_eight_view_cohort_eligible",
+    "nullable": true,
+    "type": "bool"
+  },
+  {
+    "name": "release_unknown_request_hold",
+    "nullable": true,
+    "type": "bool"
+  },
+  {
+    "name": "release_retry_permitted",
+    "nullable": true,
+    "type": "bool"
+  },
+  {
+    "name": "release_consistency_policy_required",
+    "nullable": true,
+    "type": "bool"
+  },
+  {
+    "name": "release_consistency_policy_qualified",
+    "nullable": true,
+    "type": "bool"
+  },
+  {
+    "name": "release_legacy_annotation_verified",
+    "nullable": true,
+    "type": "bool"
+  },
+  {
+    "name": "release_primary_scoring_eligible",
+    "nullable": true,
+    "type": "bool"
+  },
+  {
+    "name": "release_root_demand_level_adjudicated",
+    "nullable": true,
+    "type": "bool"
+  },
+  {
+    "name": "release_annotation_exact_alias",
+    "nullable": true,
+    "type": "bool"
+  },
+  {
+    "name": "release_qualified_views",
+    "nullable": true,
+    "type": "int64"
+  },
+  {
+    "name": "release_legacy_readiness_json",
+    "nullable": true,
+    "type": "string"
+  },
+  {
+    "name": "release_grading_runtime_lineage_json",
+    "nullable": true,
+    "type": "string"
+  }
+]

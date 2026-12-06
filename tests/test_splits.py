@@ -22,7 +22,7 @@ class SplitTests(unittest.TestCase):
     def test_actual_release_has_source_coverage_and_no_known_input_overlap(self):
         columns = ['example_id', 'source', 'task_group_id', 'native_task_identity', 'source_split',
                    'source_task_id', 'worker_prompt_sha256', 'evaluation_split', 'router_input_json', 'split_component_id']
-        rows = [r for t in ('main', 'auxiliary') for r in load_cases(ROOT, track=t).select(columns).to_pylist()]
+        rows = [r for t in ('main', 'auxiliary') for r in load_cases(ROOT, version='2026.12.03', track=t).select(columns).to_pylist()]
         seen = defaultdict(set)
         report_splits = defaultdict(set)
         for row in rows:

@@ -1,0 +1,56 @@
+{
+  "candidate_pool": 8868,
+  "code_license": "MIT applies to code only",
+  "data_license": "Per-source licenses/attribution/conditions retained; no blanket relicense",
+  "dataset_version": "2026.12.06",
+  "easy_load": "from router_policy_dataset import load_cases; cases = load_cases(root='.', version='2026.12.06', track='matched')",
+  "excluded_metadata_counts": {
+    "annotation_review_negative": 24,
+    "financial": 31,
+    "intrinsic_source": 11,
+    "redundant_legacy_sampling": 8
+  },
+  "families": {
+    "classification_extraction": 738,
+    "closed_book_qa": 235,
+    "coding": 731,
+    "documents_spreadsheets": 315,
+    "domain_knowledge": 1083,
+    "enterprise_crm_analysis": 301,
+    "enterprise_policy_approval": 19,
+    "finance_analysis": 890,
+    "grounded_qa_retrieval": 996,
+    "math_logic": 586,
+    "office_enterprise": 305,
+    "planning_scheduling": 898,
+    "sql_data_analysis": 415,
+    "summarization_synthesis": 270,
+    "terminal_operations": 2,
+    "tools_workflows": 524,
+    "writing_instructions": 486
+  },
+  "independent_components": 7431,
+  "matched_is_subset_not_additive": true,
+  "parent_population_retained": 53469,
+  "parent_release": "2026.12.03",
+  "phases": {
+    "compact": 415,
+    "gather": 210,
+    "plan": 714,
+    "produce": 5692,
+    "recover": 718,
+    "verify": 1045
+  },
+  "public_auxiliary_cases": 889,
+  "public_main_cases": 7905,
+  "public_matched_cases": 8794,
+  "public_total_cases": 8794,
+  "reference_weight_definition": "Within each track and final split: equal family, then source, then component, then case. Main/auxiliary are separate; matched is an optional pooled reference. Sparse exploratory reference, not a mandatory workload mix.",
+  "sources": 54,
+  "splits": {
+    "development": 7305,
+    "locked_test": 940,
+    "probe_support": 549
+  },
+  "task_response_generation_authorized": false
+}

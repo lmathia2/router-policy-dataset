@@ -76,7 +76,7 @@ class NativeEditionTests(unittest.TestCase):
         self.assertTrue(all(len(s)==1 for s in seen.values()))
 
     def test_native_router_projection_excludes_evaluator_and_split(self):
-        row=load_cases(ROOT,track='all').slice(0,1).to_pylist()[0]
+        row=load_cases(ROOT,version='2026.12.01',track='all').slice(0,1).to_pylist()[0]
         row['grader_spec_json']='EVALUATOR_SENTINEL'
         row['annotations_json']='EVALUATOR_SENTINEL'
         row['evaluation_split']='EVALUATOR_SENTINEL'

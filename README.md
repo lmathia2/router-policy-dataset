@@ -1,71 +1,50 @@
 # Router Policy Dataset
 
-**Version 2026.12.03** — a new, versioned dataset publication for offline model/effort routing and pre-call decision research. The older `router-policy-bench` repository and internal dataset editions remain unchanged.
+**2026.12.06** is a curated, annotated release for offline model and reasoning-effort routing research: **8,794 cases**, comprising **7,905 primary tasks** and **889 auxiliary native-metric cases**. All cases have canonical state/demand annotations and eight routing views. The matched track contains the same 8,794 cases and is a subset, so it is never added to the main/auxiliary total.
 
-- **53,469 public task cases** across 17 families and all six phases.
-- **3,237 legacy-protocol-qualified checkpoints** with all four routing representations × phase off/on. This matched track is a subset of the task cases, not extra cases.
-- **All 1,803 historical panel dispositions plus 2,318 expansion dispositions** included as metadata, with licensing-held task content omitted.
-- **56 published source labels**; exact [original-dataset and source-level counts](docs/SOURCE_COUNTS.md), splits and distinct tasks/worlds.
-- Per-source data licenses, source links, publication holds, schema and checksums. **Code MIT does not relicense third-party data.**
-- **No model–effort response matrix yet.** Candidates, rate cards and simulated cache conditions remain external.
+The edition covers **17 families, six phases and 54 source variants**, with locked-test cases for every variant. Its evaluation splits contain **7,305 development / 549 probe-support / 940 locked-test cases**. There are 7,431 split components and 8,672 native identities. Small holdouts remain exploratory. [Coverage](docs/SOURCE_COUNTS.md) · [Splits](docs/SPLITS.md) · [Dataset card](DATASET_CARD.md)
 
-Read the [dataset card](DATASET_CARD.md), including its full [original-source licensing table](DATASET_CARD.md#original-sources-and-licensing), before reuse.
+This is a quality-focused subset of the retained **53,469-case 2026.12.03 archive**. It makes no claim that all 53,469 cases have the new annotation qualification. Earlier data and the [earlier root documents](docs/editions/README.md) remain available.
 
-## Quick start
+## Load and construct requests
 
 ```bash
-git clone --branch v2026.12.03 https://github.com/lmathia2/router-policy-dataset.git
-cd router-policy-dataset
 python -m pip install .
 ```
 
 ```python
-from router_policy_dataset import load_cases, verify, native_messages, worker_request, native_router_request
+from router_policy_dataset import load_cases, verify, worker_request, routing_view
+from router_policy_dataset import openai_responses_request
 
-verify('.')
-case = load_cases('.', track='all', split='development').slice(0, 1).to_pylist()[0]
-messages = native_messages(case)
-worker = worker_request(case)  # Build only; no generation or tool execution.
-
-# Candidate roster, prices and simulated cache state remain separate inputs.
-request = native_router_request(
-    case,
-    candidates=[{'id': 'candidate-1', 'model': 'your-model-id', 'effort': 'low'}],
-    rate_card={'unit': 'USD_per_million_tokens', 'rates': {}},
-    cache_scenario={'kind': 'cold', 'simulated': True},
-)
+verify('.', version='2026.12.06')
+cases = load_cases('.', version='2026.12.06', track='main', split='development')
+case = cases.slice(0, 1).to_pylist()[0]
+context = worker_request(case)  # Qualified worker context; no model call.
+view = routing_view(case, 'typed_state_judgments', include_phase=False)
+request = openai_responses_request(case, model='your-model-id', max_output_tokens=4096)
 ```
 
-The rate card above is an empty structural example, not a usable pricing policy. No provider calls occur. Give a router the returned safe context/request, **never the full Parquet row**, which contains evaluator-only references. `load_cases(track='main')` reads primary tasks; `track='auxiliary'` reads separately scored native metrics; `track='matched'` reads the qualified public comparison subset. Every matched row contains its own eight frozen views.
+Builders return dictionaries and send no requests. For this edition they use source-bound, qualified provider templates. The model, reasoning effort and experimental output budget are external choices. The shipped 1,024-token transport default is a placeholder; override it for the experiment and record the chosen cap. Read [request framing and grading scope](DATASET_CARD.md#worker-input-and-native-protocols).
 
-Data: [`data/releases/2026.12.03/`](data/releases/2026.12.03/). Validate with `python -m unittest discover -s tests -v`. Native assets/runtimes remain separate where required; see [asset references](docs/ASSETS.json). This is a data/loader release, not a complete portable native-grader runner or a measured routing benchmark result.
+Never give a router the full row: it includes evaluator-only references. Use `routing_view`/`router_request` for routing features and `worker_request` or provider builders for worker inputs. Stored `native_messages` are useful source records; they are not a replacement for the edition's qualified framing. Candidate rosters, rate cards and programmatically simulated cache scenarios remain external.
 
-## New editions
+## Canonical labels and routing features
 
-Use a new version directory and tag for every correction. The exporter refuses to overwrite an existing edition. See [versioning](docs/VERSIONING.md), [publication steps](docs/REPRODUCING.md), and [release notes](docs/RELEASE_NOTES.md).
-
-ANLI is noncommercial-only; SWE source excerpts retain original repository terms. Read the source-specific notices before reuse. Earlier editions remain unchanged. Version `v2026.12.03` adds grouped test coverage for every published source; see [split protocol and historical-exposure limitations](docs/SPLITS.md).
-
-All 56 published source labels now have locked-test cases. The base 2026.11.28 protocol promoted 599 earlier development/support cases. This additive edition preserves that protocol; a router trained on those older memberships still needs a fresh fit. Native single-world subsets remain held out in full.
-
-The earlier expansion added 2,318 task cases with portable graders; this annotation edition preserves them. [Expansion provenance and exact reproduction](docs/EXPANSION.md) distinguish native-backed inputs from constructed CRM/office worlds. The completed expansion review adds 2,184 qualified annotations to existing rows, bringing the matched annotation/view cohort to 3,237. The full dataset retains all 53,469 task cases; the matched subset is not additive.
-
-## Native messages and the extended catalogue
-
-Every case uses a typed message sequence, including single-prompt tasks.
+The canonical files retain **eight operation tags, 15 demand axes and all eight views**. For `.06`, the router getter removes administrative state-coverage flags and the constant response-only `act` feature. Fact statements, current blockers and source instructions stay available. Fifteen demand axes remain the default; a predeclared global eight-axis experiment can use:
 
 ```python
-from router_policy_dataset import load_cases, native_messages, worker_request
-case = load_cases('.', track='all').slice(0, 1).to_pylist()[0]
-messages = native_messages(case)
-request = worker_request(case)  # Constructs only; does not call a model.
+axes = ('retrieve_evidence', 'ground_claims', 'integrate_evidence',
+         'derive_result', 'plan_actions', 'maintain_state',
+         'reason_about_executable_behavior', 'satisfy_output_contract')
+view = routing_view(case, 'typed_state_judgments', demand_axes=axes)
 ```
 
-The current public edition preserves 53,469 licensed cases and the original
-3,237 protocol-qualified checkpoints, each with eight frozen views. The local extension adds 10,396 reconstructed
-agent checkpoints; those remain ungraded and outside native-protocol quality
-claims. External raw trajectories are not silently republished. See
-[CONVERSATIONS.md](docs/CONVERSATIONS.md) for native API adapters, scoped grader
-reuse, full-archive split unions, loading and reproduction, and
-[SOURCE_AUGMENTATION.md](docs/SOURCE_AUGMENTATION.md) for the enterprise/chat/
-ticket/safety coverage plan. The source annotation campaign is complete. Its 134 exclusions remain documented and outside the matched subset. See [annotation protocol and reproduction](docs/ANNOTATIONS.md). Model-effort response generation remains deferred.
+Use the same mask for every source and row. Canonical labels and worker inputs stay unchanged. Labels describe source workload features; they are not model-quality ground truth. Source-policy corrections and AI review histories are recorded honestly; no universal fresh eight-body model review or human-expert review is claimed. See [annotations](docs/ANNOTATIONS.md).
+
+## Evaluation and reuse
+
+There is **no model–effort response matrix, measured routing-cost table or empirical cache-saving result yet**. Response generation and source-specific grading remain separate work. The package includes grading specifications and portable helpers for their declared scope; external databases, workbooks and runtimes are still needed where referenced.
+
+Report primary and auxiliary results separately. Reference weights are supplied independently for `main`, `auxiliary` and `matched`, normalized within each final split by family → source → component → case. They are an exploratory balanced reference, not a mandatory workload mixture or a correction for selection bias.
+
+**MIT applies to code, not all data.** The [54-variant licensing table](DATASET_CARD.md#original-sources-and-licensing) retains upstream attribution and conditions, including ANLI's noncommercial restriction, SWE repository terms and the PAWS notice. Read [reproduction](docs/REPRODUCING.md) and [release notes](docs/RELEASE_NOTES.md) before reuse. No end-to-end agent results or genuinely autonomous trace coverage are claimed.

@@ -289,12 +289,15 @@ def _tool_registry(case, payload):
 
 
 def worker_request(case):
-    """Build a native-message request with explicit structural/scoring eligibility.
+    """Return the qualified worker request for the current curated edition.
 
-    Historical source roles remain native roles. The active benchmark instruction
-    is returned separately so a provider adapter must explicitly bind its priority.
-    Such framing needs contract review before old grades can be reused.
+    Older editions retain their structural source-role projection. Stored source
+    messages remain available through native_messages; the executed framing is
+    determined by the qualified worker protocol, including legacy wrappers.
     """
+    if case.get('dataset_version') == '2026.12.06':
+        from .qualified_requests import worker_request as qualified_worker_request
+        return qualified_worker_request(case)
     payload = _task_payload(case) if case.get('router_input_json') else {}
     mode = case.get('message_mode', 'native_continuation')
     if mode not in MODES:

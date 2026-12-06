@@ -1,0 +1,318 @@
+{
+  "candidate_pool": 8868,
+  "counts": {
+    "annotation_review_negative": 24,
+    "financial": 31,
+    "intrinsic_source": 11,
+    "redundant_legacy_sampling": 8
+  },
+  "expected_dimensions": {
+    "auxiliary": 889,
+    "families": 17,
+    "main": 7905,
+    "phases": 6,
+    "sources": 54
+  },
+  "included_count": 8794,
+  "interpretation": "Annotation negatives are acceptance failures, not task invalidity. Financial holds do not invalidate source tasks. Legacy Hotpot wrappers are redundant sampling prunes, not invalid tasks. Intrinsic restrictions remain diagnostic in the retained parent archive. No source content, reviews, receipts or request identities included.",
+  "original_parent_archive_retained": "2026.12.03",
+  "profile": "selected_release_public_exclusions_v1",
+  "records": [
+    {
+      "category": "financial",
+      "example_id": "code-gather/swe-verified/scikit-learn__scikit-learn-14087"
+    },
+    {
+      "category": "financial",
+      "example_id": "code-gather/swe-verified/scikit-learn__scikit-learn-14141"
+    },
+    {
+      "category": "financial",
+      "example_id": "code-gather/swe-verified/scikit-learn__scikit-learn-25102"
+    },
+    {
+      "category": "financial",
+      "example_id": "code-gather/swe-verified/scikit-learn__scikit-learn-25232"
+    },
+    {
+      "category": "financial",
+      "example_id": "code-plan/swe-verified/django__django-16595"
+    },
+    {
+      "category": "financial",
+      "example_id": "code-plan/swe-verified/django__django-16631"
+    },
+    {
+      "category": "annotation_review_negative",
+      "example_id": "constructed_decision_checks_v1/tool_or_respond/01/0"
+    },
+    {
+      "category": "annotation_review_negative",
+      "example_id": "constructed_decision_checks_v1/tool_or_respond/04/0"
+    },
+    {
+      "category": "annotation_review_negative",
+      "example_id": "constructed_decision_checks_v1/tool_or_respond/14/1"
+    },
+    {
+      "category": "financial",
+      "example_id": "finance-checkpoint/6a2c6820-57e1-4c14-aa56-db4c7981e726/recover"
+    },
+    {
+      "category": "financial",
+      "example_id": "finance-checkpoint/6a2c6820-57e1-4c14-aa56-db4c7981e726/verify"
+    },
+    {
+      "category": "financial",
+      "example_id": "finance-checkpoint/9b174af9-78fa-46b3-a12e-422e77eb4250/verify"
+    },
+    {
+      "category": "financial",
+      "example_id": "finance-checkpoint/c0d9f7f8-2241-4c68-a412-829245ec96c1/verify"
+    },
+    {
+      "category": "financial",
+      "example_id": "finance-checkpoint/c11a68b0-3379-4d53-8a66-274be11d28d2/verify"
+    },
+    {
+      "category": "financial",
+      "example_id": "finance-checkpoint/c124b8bf16cf371b156e6c13123913ad/recover"
+    },
+    {
+      "category": "financial",
+      "example_id": "finqa/IP/2016/page_52.pdf-3"
+    },
+    {
+      "category": "annotation_review_negative",
+      "example_id": "full/anli/19bff922bb1f"
+    },
+    {
+      "category": "annotation_review_negative",
+      "example_id": "full/anli/1e4a827e3cb1"
+    },
+    {
+      "category": "annotation_review_negative",
+      "example_id": "full/banking77/ff4e53e9cccc"
+    },
+    {
+      "category": "annotation_review_negative",
+      "example_id": "full/bbh/487b12419eb7"
+    },
+    {
+      "category": "annotation_review_negative",
+      "example_id": "full/bbh/5d50c96cbae1"
+    },
+    {
+      "category": "annotation_review_negative",
+      "example_id": "full/bbh/93e6a6a844d5"
+    },
+    {
+      "category": "annotation_review_negative",
+      "example_id": "full/commonsense_qa/43f7b756a64f"
+    },
+    {
+      "category": "annotation_review_negative",
+      "example_id": "full/commonsense_qa/5010c18a05e1"
+    },
+    {
+      "category": "intrinsic_source",
+      "example_id": "full/glaive_fc/01ef7bcbf21f"
+    },
+    {
+      "category": "intrinsic_source",
+      "example_id": "full/glaive_fc/542e20052f59"
+    },
+    {
+      "category": "intrinsic_source",
+      "example_id": "full/glaive_fc/7f51dc51069d"
+    },
+    {
+      "category": "intrinsic_source",
+      "example_id": "full/glaive_fc/91f4ded1534b"
+    },
+    {
+      "category": "intrinsic_source",
+      "example_id": "full/glaive_fc/9a92ad0c5fd6"
+    },
+    {
+      "category": "intrinsic_source",
+      "example_id": "full/glaive_fc/be8efd5539c7"
+    },
+    {
+      "category": "annotation_review_negative",
+      "example_id": "full/gsm8k/2e6bc1105e5c/plan-v1"
+    },
+    {
+      "category": "annotation_review_negative",
+      "example_id": "full/gsm8k/310209871c7c"
+    },
+    {
+      "category": "financial",
+      "example_id": "full/hendrycks_math/9e52494afaa0"
+    },
+    {
+      "category": "financial",
+      "example_id": "full/hendrycks_math/bebc1ef7ceaa"
+    },
+    {
+      "category": "financial",
+      "example_id": "full/hendrycks_math/bee83c96767c"
+    },
+    {
+      "category": "financial",
+      "example_id": "full/hendrycks_math/c1415a2fbb3e"
+    },
+    {
+      "category": "financial",
+      "example_id": "full/hendrycks_math/c1e1e71748dc"
+    },
+    {
+      "category": "annotation_review_negative",
+      "example_id": "full/hotpotqa/00943514a0bf"
+    },
+    {
+      "category": "redundant_legacy_sampling",
+      "example_id": "full/hotpotqa/01b2c14a1b26"
+    },
+    {
+      "category": "redundant_legacy_sampling",
+      "example_id": "full/hotpotqa/01b6065fddfb"
+    },
+    {
+      "category": "redundant_legacy_sampling",
+      "example_id": "full/hotpotqa/026410ae1f52"
+    },
+    {
+      "category": "redundant_legacy_sampling",
+      "example_id": "full/hotpotqa/0304a913df0e"
+    },
+    {
+      "category": "annotation_review_negative",
+      "example_id": "full/hotpotqa/037df82ffdf1"
+    },
+    {
+      "category": "redundant_legacy_sampling",
+      "example_id": "full/hotpotqa/0516d85b8d1c"
+    },
+    {
+      "category": "redundant_legacy_sampling",
+      "example_id": "full/hotpotqa/085b28283e01"
+    },
+    {
+      "category": "redundant_legacy_sampling",
+      "example_id": "full/hotpotqa/09d3e5c1da33"
+    },
+    {
+      "category": "redundant_legacy_sampling",
+      "example_id": "full/hotpotqa/0a04411a838c"
+    },
+    {
+      "category": "annotation_review_negative",
+      "example_id": "full/ifbench/48ec1f4f26d7"
+    },
+    {
+      "category": "annotation_review_negative",
+      "example_id": "full/ifeval/6f4ddc5420f6"
+    },
+    {
+      "category": "annotation_review_negative",
+      "example_id": "full/medmcqa/171403976221"
+    },
+    {
+      "category": "annotation_review_negative",
+      "example_id": "full/medqa/db2c95f69b32"
+    },
+    {
+      "category": "annotation_review_negative",
+      "example_id": "full/medqa/e048abb22a43"
+    },
+    {
+      "category": "annotation_review_negative",
+      "example_id": "full/pubmedqa/8befec9fc061"
+    },
+    {
+      "category": "financial",
+      "example_id": "full/pubmedqa/b87fa3ed1202"
+    },
+    {
+      "category": "financial",
+      "example_id": "full/pubmedqa/d59e255c9c20"
+    },
+    {
+      "category": "financial",
+      "example_id": "full/pubmedqa/d74e07e2c372"
+    },
+    {
+      "category": "financial",
+      "example_id": "full/pubmedqa/d82a89064e43"
+    },
+    {
+      "category": "annotation_review_negative",
+      "example_id": "full/truthful_qa/9623b5445ba2"
+    },
+    {
+      "category": "annotation_review_negative",
+      "example_id": "full/winogrande/5887296a4a39"
+    },
+    {
+      "category": "annotation_review_negative",
+      "example_id": "full/winogrande/92b1d9496527"
+    },
+    {
+      "category": "financial",
+      "example_id": "naturalplan/meeting/meeting_planning_example_350"
+    },
+    {
+      "category": "financial",
+      "example_id": "naturalplan/meeting/meeting_planning_example_352"
+    },
+    {
+      "category": "financial",
+      "example_id": "research-gather/qasper/2003.11529"
+    },
+    {
+      "category": "financial",
+      "example_id": "research-gather/qasper/2004.02393"
+    },
+    {
+      "category": "financial",
+      "example_id": "research-gather/qasper/2004.04228"
+    },
+    {
+      "category": "financial",
+      "example_id": "research-gather/qasper/2004.04696"
+    },
+    {
+      "category": "financial",
+      "example_id": "research-plan/qasper/1910.09295"
+    },
+    {
+      "category": "financial",
+      "example_id": "research-plan/qasper/1910.10869"
+    },
+    {
+      "category": "intrinsic_source",
+      "example_id": "spreadsheetbench-verified/43213/recover"
+    },
+    {
+      "category": "intrinsic_source",
+      "example_id": "spreadsheetbench-verified/45372/verify"
+    },
+    {
+      "category": "intrinsic_source",
+      "example_id": "spreadsheetbench-verified/57232/recover"
+    },
+    {
+      "category": "intrinsic_source",
+      "example_id": "tatqa/1403ec15-db68-4c60-8b5c-243178ca4104"
+    },
+    {
+      "category": "financial",
+      "example_id": "tatqa/6e2f74ad-5bea-41d3-b994-2d2e8e86830b"
+    },
+    {
+      "category": "intrinsic_source",
+      "example_id": "tatqa/d06c686c798b7f12bb3217764a542527"
+    }
+  ]
+}

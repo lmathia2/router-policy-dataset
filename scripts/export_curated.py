@@ -1,0 +1,83 @@
+"""Create-only typed public edition. Validate and copy; never reproject semantics."""
+from pathlib import Path
+from collections import Counter,defaultdict
+import argparse,ast,hashlib,importlib.util,json,re
+import pyarrow as pa
+import pyarrow.parquet as pq
+PARENT='2026.12.03';MAX_SHARD_BYTES=48_000_000
+HELPERS={'build_native_conversations.py':'034c1d781786dcda7ecf3a074c76c2247565ff3ff329091d4b735d085e8d592f','source_stats.py':'62e892431070a5fa149d9142a76a8e11c46d5b3ed12647e11e83893f9aeb7638'}
+E=lambda v:json.dumps(v,sort_keys=True,separators=(',',':'),ensure_ascii=False,allow_nan=False)
+D=lambda v:hashlib.sha256(E(v).encode()).hexdigest()
+S=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest()
+T=lambda v:hashlib.sha256(v.encode()).hexdigest()
+read_json=json.loads
+HOST=re.compile(r'/Users/|/private/(?:var|tmp)/|/var/folders/|work/benchmark_v6/|[A-Za-z]:\\Users\\')
+def need(v,message):
+ if not v:raise ValueError(message)
+PUBLIC_FIELDS=('dataset_version', 'example_id', 'source', 'source_url', 'source_license', 'source_task_id', 'task_group_id', 'native_task_identity', 'evaluation_split', 'source_split', 'task_family', 'phase', 'phase_provenance', 'worker_protocol', 'router_input_json', 'prepared_worker_prompt', 'worker_prompt_sha256', 'grader_spec_json', 'grader_spec_original_sha256', 'source_provenance_json', 'annotation_disposition', 'annotation_method', 'annotations_json', 'annotation_source_payload_json', 'annotation_source_payload_sha256', 'routing_views_json', 'grader_requires_external_assets', 'split_component_id', 'messages', 'message_mode', 'messages_sha256', 'message_count', 'tool_call_count', 'tool_result_count', 'execution_qualification', 'native_execution_eligible', 'native_execution_reason', 'native_request_sha256', 'grader_ready', 'evaluation_eligible', 'case_track', 'lineage_anchors', 'conversation_provenance_json', 'tool_registry_verified', 'effective_input_protocol', 'native_contract_status', 'legacy_annotations_reusable', 'legacy_responses_or_grades_reusable', 'additional_independent_case', 'archived_grader_spec_sha256', 'archived_worker_prompt_sha256', 'effective_input_replaces_parent_condition', 'effective_input_variant_id', 'effective_native_request_anthropic_sha256', 'effective_native_request_openai_sha256', 'model_response_abi_changed', 'upfront_model_information_changed', 'annotation_provenance_json', 'routing_view_bindings_json', 'routing_views_provenance_json', 'annotation_record_profile', 'release_annotation_status', 'release_raw_annotation_disposition', 'release_annotation_origin', 'release_annotation_scope', 'release_annotation_proof_sha256', 'release_routing_view_status', 'release_native_protocol', 'release_message_shape', 'release_grader_kind', 'release_grader_spec_sha256', 'release_blockers_json', 'release_source_only_views_json', 'release_documented_limitation_json', 'release_execution_profile_json', 'release_grading_runtime_manifest_sha256', 'release_legacy_annotations_json', 'release_legacy_annotation_origin', 'release_consistency_policy_sha256', 'release_primary_scoring_disposition', 'release_primary_scoring_reason', 'release_source_contract_proof_json', 'release_source_contract_diagnostic_annotations_json', 'release_source_contract_diagnostic_views_json', 'release_assessed', 'release_annotation_verified', 'release_native_verified', 'release_public_grader_closed', 'release_generation_ready', 'release_annotation_diagnostic_verified', 'release_complete_eight_view_cohort_eligible', 'release_unknown_request_hold', 'release_retry_permitted', 'release_consistency_policy_required', 'release_consistency_policy_qualified', 'release_legacy_annotation_verified', 'release_primary_scoring_eligible', 'release_root_demand_level_adjudicated', 'release_annotation_exact_alias', 'release_qualified_views', 'release_legacy_readiness_json', 'release_grading_runtime_lineage_json')
+
+# Exact qualified pure public-record checker (no workspace/runtime import).
+def public_record(row):
+ if row.get('annotation_provenance_json') is not None:
+  proof=read_json(row['annotation_provenance_json']);need(proof['profile']=='public_replay_provenance_summary_v1' and proof['physical_review_reexecuted'] is False,'Expected explicit public annotation snapshot profile');need(row['annotation_record_profile']=='public_saved_annotation_state_replay_v1' and hashlib.sha256(row['annotation_provenance_json'].encode()).hexdigest()==row['release_annotation_proof_sha256'],'Public annotation self-binding differs');need(proof['worker_prompt_sha256']==row['worker_prompt_sha256'] and proof['messages_sha256']==row['messages_sha256'] and proof['source_snapshot_annotation_verified']==row['release_annotation_verified'],'Public annotation source/gate differs');need(proof['annotation_sha256']==(D(read_json(row['annotations_json'])) if row.get('annotations_json') else None),'Public annotation digest differs')
+ if row.get('routing_views_json') is not None:
+  body=read_json(row['routing_views_json']);bound=read_json(row['routing_view_bindings_json']);need(bound['profile']=='public_current_view_snapshot_bindings_v1' and bound['physical_review_reexecuted'] is False,'Expected explicit public view snapshot profile');need(bound['example_id']==row['example_id'] and bound['worker_prompt_sha256']==row['worker_prompt_sha256'] and bound['messages_sha256']==row['messages_sha256'] and bound['source_payload_sha256']==row['annotation_source_payload_sha256'],'Public view source binding differs');annotation=read_json(row['annotations_json']) if row.get('annotations_json') else None;need(bound['annotation_sha256']==(D(annotation) if annotation is not None else None) and bound['body_sha256']=={k:D(v) for k,v in body.items()},'Public body/annotation self-binding differs')
+ return True
+
+def validate_row(row,version):
+ need(tuple(row)==PUBLIC_FIELDS and row['dataset_version']==version,'Exact public102/version required');need(isinstance(row['source_license'],str)and row['source_license'].strip(),'Source data license must remain explicit');need(row['case_track']in('main','auxiliary'),'Only main/aux source rows');need(row['evaluation_split']in('development','probe_support','locked_test'),'Original named split required')
+ for key in ['release_annotation_verified','release_native_verified','release_public_grader_closed','release_assessed','release_complete_eight_view_cohort_eligible','release_generation_ready']:need(row[key]is True,'DATA gate unqualified: '+key)
+ need(row['release_qualified_views']==8 and not row['release_unknown_request_hold']and not json.loads(row['release_blockers_json'])and(not row['release_consistency_policy_required']or row['release_consistency_policy_qualified']),'Financial/consistency/source blocker');need(row['case_track']=='auxiliary'or row['release_primary_scoring_eligible']is True,'Main intrinsic primary restriction');need(T(row['prepared_worker_prompt'])==row['worker_prompt_sha256']and D(row['messages'])==row['messages_sha256'],'Worker/native hash mismatch');need(D(json.loads(row['annotation_source_payload_json']))==row['annotation_source_payload_sha256']and T(row['grader_spec_json'])==row['release_grader_spec_sha256'],'Source/opaque grader hash mismatch');public_record(row);need(len(json.loads(row['routing_views_json']))==8,'Eight current bodies required');need(not HOST.search(E(row)),'Private workspace path in public row')
+ for field in ['annotation_provenance_json','routing_views_provenance_json']:
+  proof=json.loads(row[field]);need(proof['profile']=='public_replay_provenance_summary_v1'and proof['physical_review_reexecuted']is False and proof['private_physical_review_records_required']is False,'Raw/private physical provenance forbidden')
+ profile=json.loads(row['release_execution_profile_json'])['qualified_native_request_profile_v1'];need(profile['schema_version']==1 and profile['native_contract_protocol']==row['release_native_protocol']and profile['source_only']is True and profile['tools_execution_allowed']is False,'Qualified source-only native profile missing');need(profile['source_binding']==dict(example_id=row['example_id'],worker_prompt_sha256=row['worker_prompt_sha256'],messages_sha256=row['messages_sha256'],router_input_sha256=T(row['router_input_json']),worker_protocol=row['worker_protocol']),'Native profile current input differs');need(D(profile['neutral_worker_context'])==profile['neutral_worker_context_sha256'],'Neutral native context hash')
+ for provider,column in [('openai','effective_native_request_openai_sha256'),('anthropic','effective_native_request_anthropic_sha256')]:
+  body=profile['provider_templates'][provider];need('model'not in body,'Public template must be model-neutral');inputs={k:v for k,v in body.items()if k not in('model','max_output_tokens','max_tokens')};need(D(inputs)==profile['provider_input_sha256'][provider]==row[column],'Qualified provider input hash mismatch')
+
+def helpers(repo):
+ for name,pin in HELPERS.items():need(S(repo/'scripts'/name)==pin,'Existing public helper changed: '+name)
+ path=repo/'scripts/build_native_conversations.py';tree=ast.parse(path.read_text());nodes=[n for n in tree.body if isinstance(n,ast.FunctionDef)and n.name=='write_shards'];need(len(nodes)==1,'Existing shard helper missing');scope=dict(Counter=Counter,defaultdict=defaultdict,pa=pa,pq=pq);exec(compile(ast.Module(body=nodes,type_ignores=[]),str(path),'exec'),scope)
+ path=repo/'scripts/source_stats.py';spec=importlib.util.spec_from_file_location('existing_public_source_stats',path);module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module);return scope['write_shards'],module.write_statistics
+
+def shards(out,track,rows,schema,writer):
+ writer(out,track,rows,schema)
+ for original in list((out/track).glob('*.parquet')):
+  queue=[original]
+  while queue:
+   path=queue.pop()
+   if path.stat().st_size<=MAX_SHARD_BYTES:continue
+   table=pq.read_table(path);need(table.num_rows>1,'One unmodified case exceeds48MB; never truncate');middle=table.num_rows//2
+   for suffix,part in [('a',table.slice(0,middle)),('b',table.slice(middle))]:
+    child=path.with_name(path.stem+'-'+suffix+'.parquet');need(not child.exists(),'Shard collision');pq.write_table(part,child,compression='zstd');queue.append(child)
+   path.unlink() # Only this new edition's oversized temporary shard.
+
+def weights(rows):
+ result={}
+ for split in sorted({r['evaluation_split']for r in rows}):
+  groups=defaultdict(lambda:defaultdict(lambda:defaultdict(list)))
+  for r in rows:
+   if r['evaluation_split']==split:groups[r['task_family']][r['source']][r['split_component_id']].append(r['example_id'])
+  result[split]={key:1/len(groups)/len(sources)/len(components)/len(ids)for sources in groups.values()for components in sources.values()for ids in components.values()for key in ids};need(abs(sum(result[split].values())-1)<1e-9,'Final split weights do not sum1')
+ return result
+
+def run(args):
+ repo=Path(args.repo).resolve();need(re.fullmatch(r'\d{4}\.\d{2}\.\d{2}(?:\.\d+)?',args.version),'Explicit safe new version required');out=repo/'data/releases'/args.version;need(not out.exists(),'Immutable edition exists; never overwrite');need(S(args.input)==args.sha256 and S(args.exclusions)==args.exclusions_sha256,'Exact final public input/metadata pins required');table=pq.read_table(args.input);need(tuple(table.schema.names)==PUBLIC_FIELDS,'Typed102 public schema only');rows=table.to_pylist();ids={r['example_id']for r in rows};need(len(ids)==len(rows),'Duplicate public IDs');bundle=json.loads(Path(args.exclusions).read_text());excluded=bundle['records'];need(set(bundle)<={'profile','candidate_pool','included_count','counts','records','expected_dimensions','interpretation','original_parent_archive_retained'}and not HOST.search(E(bundle)),'Only clean exclusion metadata may be exported');need(all(set(r)<={'example_id','category','source'}for r in excluded),'Metadata-only exclusions; no raw reviews/proofs');need(len({r['example_id']for r in excluded})==len(excluded)and not(ids&{r['example_id']for r in excluded}),'Exclusion/member collision');need(bundle['included_count']==len(rows)and bundle['candidate_pool']==len(rows)+len(excluded),'Candidate-pool accounting');need({r['category']for r in excluded}<={'annotation_review_negative','intrinsic_source','financial','redundant_legacy_sampling'}and dict(Counter(r['category']for r in excluded))==bundle['counts'],'Exclusion categories disagree')
+ dimensions=dict(sources=len({r['source']for r in rows}),families=len({r['task_family']for r in rows}),phases=len({r['phase']for r in rows}),main=sum(r['case_track']=='main'for r in rows),auxiliary=sum(r['case_track']=='auxiliary'for r in rows));need(all(dimensions[k]==v for k,v in bundle.get('expected_dimensions',{}).items()),'Root metadata membership dimensions differ')
+ for r in rows:validate_row(r,args.version)
+ components=defaultdict(set)
+ for r in rows:components[r['split_component_id']].add(r['evaluation_split'])
+ need(all(len(v)==1 for v in components.values()),'Final component split leakage');parent=repo/'data/releases'/PARENT;pm=json.loads((parent/'manifest.json').read_text());need(S(parent/'sources.json')==pm['files_sha256']['sources.json'],'Parent license/source inventory changed');rules={r['source']:r for r in json.loads((parent/'sources.json').read_text())};sources={r['source']for r in rows};need(all(re.fullmatch(r'[A-Za-z0-9_-]+',k)for k in sources)and sources<=set(rules)and all(rules[k]['public_data_allowed']is True for k in sources),'Source redistribution conditions unresolved');writer,stats=helpers(repo);tracks={t:[r for r in rows if r['case_track']==t]for t in('main','auxiliary')};tracks['matched']=rows
+ out.mkdir(parents=True,exist_ok=False)
+ try:
+  for track,values in tracks.items():shards(out,track,values,table.schema,writer)
+  counts=Counter(r['source']for r in rows);public_rules=[dict(rules[k],public_cases=counts[k],public_matched_cases=counts[k],publication_status='included_under_original_source_conditions')for k in sorted(sources)]
+  save=lambda name,value:(out/name).write_text(json.dumps(value,sort_keys=True,indent=2,ensure_ascii=False,allow_nan=False)+'\n');save('sources.json',public_rules);stats(out,tracks,rules);save('schema.json',[dict(name=f.name,type=str(f.type),nullable=f.nullable)for f in table.schema]);save('exclusions.json',bundle);save('plan-weights.json',{track:weights(values)for track,values in tracks.items()});summary=dict(dataset_version=args.version,public_total_cases=len(rows),public_main_cases=len(tracks['main']),public_auxiliary_cases=len(tracks['auxiliary']),public_matched_cases=len(rows),matched_is_subset_not_additive=True,reference_weight_definition='Within each track and final split: equal family, then source, then component, then case. Main/auxiliary are separate; matched is an optional pooled reference. Sparse exploratory reference, not a mandatory workload mix.',sources=len(sources),families=dict(Counter(r['task_family']for r in rows)),phases=dict(Counter(r['phase']for r in rows)),splits=dict(Counter(r['evaluation_split']for r in rows)),independent_components=len(components),candidate_pool=bundle['candidate_pool'],excluded_metadata_counts=bundle['counts'],parent_release=PARENT,parent_population_retained=json.loads((parent/'summary.json').read_text())['public_total_cases'],task_response_generation_authorized=False,code_license='MIT applies to code only',data_license='Per-source licenses/attribution/conditions retained; no blanket relicense',easy_load=f"from router_policy_dataset import load_cases; cases = load_cases(root='.', version='{args.version}', track='matched')")
+  save('summary.json',summary);need(S(args.input)==args.sha256,'Input changed during export');save('manifest.json',dict(dataset_version=args.version,parent_release=PARENT,parent_release_manifest_sha256=S(parent/'manifest.json'),input_parquet_sha256=args.sha256,exclusions_metadata_sha256=args.exclusions_sha256,export_code_sha256=S(__file__),helper_code_sha256=HELPERS,files_sha256={str(p.relative_to(out)):S(p)for p in out.rglob('*')if p.is_file()},publication_or_push_performed=False,source_worker_native_GT_annotations_views_strings_unchanged=True,task_response_generation_authorized=False));return summary
+ except Exception:
+  (out/'FAILED.json').write_text('{"not_publishable":true}\n');raise
+if __name__=='__main__':
+ p=argparse.ArgumentParser()
+ for k in ['input','repo']:p.add_argument('--'+k,type=Path,required=True)
+ for k in ['sha256','version']:p.add_argument('--'+k,required=True)
+ p.add_argument('--exclusions',type=Path,default=Path(__file__).with_name('exclusions74-public.json'));p.add_argument('--exclusions-sha256',default='5dc0342ea97c7d5bad0039c42f117a8a5fd69c8d3d0373f3c7bbb2cd22e4a980')
+ print(E(run(p.parse_args())))
