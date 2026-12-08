@@ -1,39 +1,38 @@
 # Router Policy Dataset
 
-**2026.12.06.1** is a curated, source-bound snapshot for offline model/effort routing: **42,408 selected cases**, comprising **41,220 main** and **1,188 auxiliary** cases. Matched contains the same selected cases and is not additive. The original population is 53,469; **11,061** cases remain outside this selected edition for recorded reasons. This is not full-archive annotation completion.
+**2026.12.07.1** adds qualified tasks over recovered tool histories to the unchanged **42,408** cases in `2026.12.06.1`.
 
-Actual coverage: **55 source variants, 17 families, 6 phases**; splits are **26,438 development / 8,266 probe-support / 7,704 locked-test**. [Counts](docs/SOURCE_COUNTS.md) · [Dataset card](DATASET_CARD.md) · [Edition evidence](docs/editions/2026.12.06.1/QUALIFICATION.md) · [Earlier docs](docs/editions/README.md).
+| Coverage | Cases |
+| --- | ---: |
+| Cumulative release | 43,060 |
+| Main track | 41,736 |
+| Auxiliary track | 1,324 |
+| Added observed-history audit tasks | 516 |
+| Added exact-prefix publisher tier-label tasks | 136 |
+| Added cases containing linked tool histories | 548 |
 
-## Load and construct requests
+There are **59 source variants, 18 task families and six phase categories**. The additions use a constructed verify checkpoint; they do not add observed original-agent phase labels. The additions are split into **199 development, 52 probe-support and 401 locked-test cases**. Finding the Right Fit additions are all locked-test. Existing splits and all 410 inherited case shards are unchanged. Matched contains 42,924 cases and is a subset, not extra data.
 
-From a clone of this repository:
-
-```bash
-python -m pip install .
-```
+## Load
 
 ```python
-from router_policy_dataset import load_cases, verify, worker_request, routing_view, openai_responses_request
-verify('.', version='2026.12.06.1')
-cases = load_cases('.', version='2026.12.06.1', track='main', split='development')
-case = cases.slice(0, 1).to_pylist()[0]
-view = routing_view(case, 'typed_state_judgments', include_phase=False)
-context = worker_request(case)
-request = openai_responses_request(case, model='your-model-id', max_output_tokens=4096)
+from router_policy_dataset import load_cases, worker_request, native_router_request
+cases = load_cases('.', version='2026.12.07.1', track='all')
+import pyarrow.compute as pc
+history_cases = cases.filter(pc.equal(cases['dataset_version'], '2026.12.07.1'))
+case = history_cases.slice(0, 1).to_pylist()[0]
+request = worker_request(case)  # constructs native messages; sends nothing
+assert request['tools_execution_allowed'] is False
 ```
 
-Builders return dictionaries and send no requests. Never give a router a full evaluator row. Use routing views for router features and qualified source-only worker/provider templates for worker inputs. Models, effort and experimental caps are external.
+Each case remains self-contained. Row `dataset_version` identifies its task/protocol edition: inherited rows retain `2026.12.06.1`; added rows use `2026.12.07.1`. The containing release is identified by its directory/manifest. Stored tool histories reach the new worker templates as native assistant calls and linked tool results, rather than a flattened user prompt. Historical transport schemas are explicitly constructed, do not claim to recover original tool menus, and are disabled with `tool_choice=none`.
 
-## Labels and views
+## What is qualified
 
-This edition retains canonical eight operation tags, 15 demand axes and eight routing views. `.06.1` returns its stored canonical views; the `.06`-only coverage/constant-act/eight-demand analysis projection is not silently applied to this edition. Labels describe workload features, not candidate success or model quality.
+The 516 new main tasks produce a factual handoff audit of the last three completed calls and apply an explicit supplied gate rule. Their exact JSON graders are recomputable from pre-call observations. The 136 auxiliary cases measure agreement with the publisher's original TwinRouterBench BFCL tier label at its exact original prefix; they do not establish quality for a new model roster. Main/auxiliary scores must be reported separately.
 
-## Evidence and limitations
+Every addition was checked against its original raw prefix and file hash, both provider templates, positive/negative grader controls, and the graph including 22,637 archived runs. These are offline qualification checks; no live provider acceptance or original-agent continuation correctness is claimed. Candidate response generation remains deferred.
 
-The qualified current worker contexts contain 276 assistant-bearing inputs and 0 linked assistant/tool histories. These are attributed source records, not a model-response matrix or proof of autonomous agent execution. Authentic agent/tool trajectories newly executed by this release: **zero**. No end-to-end agent benchmark is claimed. Phase labels may be constructed task/checkpoint conventions; they do not establish observed execution history.
+[Dataset card](DATASET_CARD.md) · [Exact source counts](docs/SOURCE_COUNTS.md) · [History tasks, exclusions and reproduction](docs/HISTORY_CHECKPOINTS.md)
 
-Task-response generation remains deferred. There is no measured model–effort quality matrix, routing-cost result or empirical cache-saving claim. Candidate models/effort, rate cards, output budgets and optional cache simulations are external. Existing grader contracts/helpers retain their declared scope and external assets/runtime prerequisites. Annotation review negatives and operational exclusions do **not** mean the underlying task is invalid or a worker failed.
-
-Collection ended before full-archive annotation coverage. Current annotations remain incomplete across the full original 53,469 population; the selected public cohort and clean exclusion metadata are distinct from the retained full assessment archive. Source-policy and mechanical inverse checks do not imply fresh all-eight-body native review or human expert review for every case. Main and auxiliary results must be reported separately. Sparse strata and conditional annotation availability limit generalization; reference weights do not remove selection bias.
-
-**Data retain mixed upstream licenses.** See the [source terms table](DATASET_CARD.md#original-sources-and-licensing); MIT covers code only. Old `.03`/`.06` data and tags are preserved.
+**Mixed source licenses remain in force.** Finding the Right Fit additions are noncommercial, analysis/evaluation only: no training, fine-tuning or distillation. See the dataset card and source terms. Earlier release tags are preserved.

@@ -5,7 +5,7 @@ import json
 import re
 from pathlib import Path
 
-VERSION = '2026.12.06.1'
+VERSION = '2026.12.07.1'
 MODES = ('prompt_only', 'raw_history', 'typed_state', 'typed_state_judgments')
 from .messages import native_messages, worker_request, MESSAGE_PROJECTION_VERSION
 from .provider_requests import openai_responses_request, anthropic_messages_request
@@ -35,6 +35,7 @@ def verify(root='.', version=VERSION):
     return manifest
 
 def load_cases(root='.', version=VERSION, track='main', split=None, columns=None):
+    import pyarrow as pa
     import pyarrow.parquet as pq
     if track not in ('main', 'auxiliary', 'matched', 'all'):
         raise ValueError('track must be main, auxiliary, matched or all')
@@ -47,7 +48,8 @@ def load_cases(root='.', version=VERSION, track='main', split=None, columns=None
         raise ValueError('Unsafe data shard path')
     if not files:
         raise ValueError('No published data in this track')
-    return pq.read_table(files, columns=columns, filters=[('evaluation_split', '=', split)] if split else None)
+    schema = pa.unify_schemas([pq.read_schema(p) for p in files], promote_options='permissive')
+    return pq.read_table(files, schema=schema, columns=columns, filters=[('evaluation_split', '=', split)] if split else None)
 
 
 def load_catalogue(path, *, split=None, columns=None, include_ungraded=True):
@@ -56,6 +58,7 @@ def load_catalogue(path, *, split=None, columns=None, include_ungraded=True):
     This reads only case shards, never the matched subset, split map, annotation
     audits, or full trajectory archive. No runtime joins are needed.
     """
+    import pyarrow as pa
     import pyarrow.parquet as pq
     path=Path(path).resolve()
     manifest=json.loads((path/'manifest.json').read_text())
@@ -70,7 +73,8 @@ def load_catalogue(path, *, split=None, columns=None, include_ungraded=True):
         files.append(target)
     if not files:
         raise ValueError('No case shards in catalogue')
-    return pq.read_table(files,columns=columns,filters=[('evaluation_split','=',split)] if split else None)
+    schema=pa.unify_schemas([pq.read_schema(p) for p in files], promote_options='permissive')
+    return pq.read_table(files,schema=schema,columns=columns,filters=[('evaluation_split','=',split)] if split else None)
 
 
 def native_router_request(case, candidates, rate_card, cache_scenario=None):

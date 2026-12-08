@@ -1,0 +1,85 @@
+{
+  "added_by_source": {
+    "trace_audit__finding_the_right_fit": 358,
+    "trace_audit__replay_gap": 106,
+    "trace_audit__twinrouterbench": 52,
+    "twinrouterbench_tier": 136
+  },
+  "added_cases": 652,
+  "added_source_split_components": {
+    "trace_audit__finding_the_right_fit": 82,
+    "trace_audit__replay_gap": 53,
+    "trace_audit__twinrouterbench": 20,
+    "twinrouterbench_tier": 124
+  },
+  "added_splits": {
+    "development": 199,
+    "locked_test": 401,
+    "probe_support": 52
+  },
+  "added_tool_result_messages": 10534,
+  "added_with_linked_tool_history": 548,
+  "archived_trajectory_alias_rows_unioned": 22637,
+  "dataset_version": "2026.12.07.1",
+  "exact_original_agent_continuation_qualification_claimed": false,
+  "families": {
+    "classification_extraction": 893,
+    "closed_book_qa": 246,
+    "coding": 792,
+    "documents_spreadsheets": 736,
+    "domain_knowledge": 2629,
+    "enterprise_crm_analysis": 394,
+    "enterprise_policy_approval": 19,
+    "finance_analysis": 9492,
+    "grounded_qa_retrieval": 4287,
+    "math_logic": 709,
+    "office_enterprise": 293,
+    "planning_scheduling": 10540,
+    "routing_supervision": 136,
+    "sql_data_analysis": 7529,
+    "summarization_synthesis": 313,
+    "terminal_operations": 2,
+    "tools_workflows": 3273,
+    "writing_instructions": 777
+  },
+  "inherited_cases": 42408,
+  "inherited_task_protocol_versions_retained": true,
+  "known_cross_split_alias_conflicts": 0,
+  "local_qualified_by_source": {
+    "cmu_mcpbench": 88,
+    "cmu_search": 251,
+    "cmu_swebench": 68,
+    "cmu_terminalbench": 118,
+    "finding_the_right_fit": 358,
+    "replay_gap": 106,
+    "swegym_openhands": 4688,
+    "twinrouterbench": 121
+  },
+  "locally_qualified_total": 5798,
+  "matched_is_subset_not_additive": true,
+  "no_model_effort_responses_generated": true,
+  "original_population_and_parent_exclusions_retained": true,
+  "parent_split_promotions": 0,
+  "parent_version": "2026.12.06.1",
+  "phases": {
+    "compact": 1640,
+    "gather": 1468,
+    "plan": 3341,
+    "produce": 27263,
+    "recover": 3660,
+    "verify": 5688
+  },
+  "prior_locked_test_never_demoted": true,
+  "provider_calls": 0,
+  "public_auxiliary_cases": 1324,
+  "public_main_cases": 41736,
+  "public_matched_cases": 42924,
+  "public_total_cases": 43060,
+  "source_tier_labels_not_local_execution_verified": true,
+  "sources": 59,
+  "splits": {
+    "development": 26637,
+    "locked_test": 8105,
+    "probe_support": 8318
+  }
+}

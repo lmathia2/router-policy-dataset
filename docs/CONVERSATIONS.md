@@ -1,4 +1,12 @@
-# Source messages and qualified worker contexts — 2026.12.06.1
+# Source messages and qualified worker contexts — 2026.12.07.1
+
+The cumulative release adds 652 cases to the unchanged 42,408 prior cases. **548 additions have linked native assistant-call/tool-result histories**, including all 516 new main-track audit tasks and 32 auxiliary tier-label tasks. They contain 10,534 tool-result messages. Historical calls and results reach the qualified worker templates as native messages; no new live tool execution is enabled. The other 104 auxiliary tier-label cases have no tool-result history at their exact original prefix.
+
+The new main tasks are constructed observation/handoff audits. Auxiliary tasks measure original publisher tier-label agreement. These do not establish original next-action correctness, current-roster model quality, live API acceptance or final agent success. New transport schemas are explicitly not original menus. See [contracts, qualification and reproduction](HISTORY_CHECKPOINTS.md).
+
+Row dataset_version retains each task's original protocol edition. For inherited cases, existing worker framing and graders remain unchanged. The following section describes that inherited 2026.12.06.1 population only.
+
+## Inherited 2026.12.06.1 contexts
 
 This is a source-grounded pre-call/phase-decision routing dataset, not a corpus of newly executed autonomous agent trajectories. Source messages, constructed checkpoints and attributed reported work are distinct from generated worker responses.
 

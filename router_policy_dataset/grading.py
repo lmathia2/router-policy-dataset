@@ -25,7 +25,8 @@ def equivalent(a, b):
 
 def grade(case, response):
     spec = json.loads(case['grader_spec_json'])
-    if spec['kind'] not in ('expansion_json_exact_v1', 'expansion_hotpot_native_v1'):
+    if spec['kind'] not in ('expansion_json_exact_v1', 'expansion_hotpot_native_v1',
+                            'trace_observation_audit_v1', 'source_tier_agreement_v1'):
         raise ValueError('Unsupported grader kind')
     if response is None:
         return dict(status='unknown', passed_all=None, reason='no_response')
@@ -42,9 +43,24 @@ def grade(case, response):
     except (ValueError, TypeError):
         return dict(status='graded', passed_all=False, quality=0.0, reason='invalid_json')
     reference = spec['reference']
-    if spec['kind'] == 'expansion_json_exact_v1':
+    if spec['kind'] == 'trace_observation_audit_v1':
+        if (not isinstance(value, dict) or set(value) != {'recent_calls', 'gate'}
+                or not isinstance(value['recent_calls'], list)
+                or any(not isinstance(c, dict) or set(c) != {'tool', 'arguments', 'exit_code', 'status'}
+                       or not isinstance(c['arguments'], dict)
+                       or (c['exit_code'] is not None and type(c['exit_code']) is not int)
+                       for c in value['recent_calls'])):
+            return dict(status='graded', passed_all=False, quality=0.0, reason='output_contract')
+    if spec['kind'] in ('expansion_json_exact_v1', 'trace_observation_audit_v1', 'source_tier_agreement_v1'):
         passed = equivalent(value, reference)
-        return dict(status='graded', passed_all=passed, quality=float(passed))
+        result = dict(status='graded', passed_all=passed, quality=float(passed))
+        if spec['kind'] == 'trace_observation_audit_v1':
+            result['gate_accuracy'] = float(isinstance(value, dict) and value.get('gate') == reference['gate'])
+            result['recent_call_exact'] = float(isinstance(value, dict) and equivalent(value.get('recent_calls'), reference['recent_calls']))
+            result['metric_scope'] = 'constructed_observation_audit_not_original_task_success'
+        elif spec['kind'] == 'source_tier_agreement_v1':
+            result['metric_scope'] = 'publisher_tier_agreement_not_candidate_response_quality'
+        return result
     if spec['kind'] != 'expansion_hotpot_native_v1':
         raise ValueError('Unsupported grader kind')
     if not isinstance(value, dict) or set(value) != {'answer', 'supporting_facts'} or not isinstance(value['answer'], str):

@@ -1,0 +1,38 @@
+[
+  {
+    "cases": 107,
+    "original_dataset": "ale-cli",
+    "original_source": "finding_the_right_fit",
+    "task_variant": "trace_audit__finding_the_right_fit"
+  },
+  {
+    "cases": 42,
+    "original_dataset": "terminal-bench-4",
+    "original_source": "finding_the_right_fit",
+    "task_variant": "trace_audit__finding_the_right_fit"
+  },
+  {
+    "cases": 209,
+    "original_dataset": "tua-bench",
+    "original_source": "finding_the_right_fit",
+    "task_variant": "trace_audit__finding_the_right_fit"
+  },
+  {
+    "cases": 106,
+    "original_dataset": "swebench_verified",
+    "original_source": "replay_gap",
+    "task_variant": "trace_audit__replay_gap"
+  },
+  {
+    "cases": 52,
+    "original_dataset": "bfcl",
+    "original_source": "twinrouterbench",
+    "task_variant": "trace_audit__twinrouterbench"
+  },
+  {
+    "cases": 136,
+    "original_dataset": "bfcl",
+    "original_source": "twinrouterbench",
+    "task_variant": "twinrouterbench_tier"
+  }
+]

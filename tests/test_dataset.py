@@ -48,7 +48,7 @@ class DatasetTests(unittest.TestCase):
         self.assertGreater(len(rows), 0)
         self.assertEqual(len({r['example_id'] for r in rows}), len(rows))
         for row in rows:
-            self.assertEqual(row['dataset_version'], VERSION)
+            self.assertIn(row['dataset_version'], [VERSION] + manifest.get('inherited_row_dataset_versions', []))
             self.assertEqual(hashlib.sha256(row['prepared_worker_prompt'].encode()).hexdigest(), row['worker_prompt_sha256'])
             modes = json.loads(row['routing_views_json'])
             self.assertEqual(len(modes), 8)

@@ -1,0 +1,53 @@
+{
+  "archived_runs_in_lineage_graph": 22637,
+  "checked_new_cases": 652,
+  "constructed_gate_distribution": {
+    "inspect_unknown_status": 353,
+    "investigate_failure": 70,
+    "proceed_to_next_step": 93
+  },
+  "cross_split_known_alias_groups": 0,
+  "grader_controls": "gold, wrong gate/tool/tier, malformed JSON, duplicate keys, absent response",
+  "inherited_shards_byte_identical": 410,
+  "live_provider_acceptance_tested": false,
+  "model_effort_response_generation": false,
+  "native_histories_flattened": false,
+  "provider_calls": 0,
+  "provider_templates_checked_per_case": 2,
+  "raw_prefixes_verified": 652,
+  "source_counts": {
+    "trace_audit__finding_the_right_fit": 358,
+    "trace_audit__replay_gap": 106,
+    "trace_audit__twinrouterbench": 52,
+    "twinrouterbench_tier": 136
+  },
+  "source_files_rehashed": 25,
+  "source_files_sha256": {
+    "finding_the_right_fit/viewer/claude-code/ale-cli.parquet": "6a201e0f4d33a61064b3beb894114047f358b9834a075836517fab54eeda23fc",
+    "finding_the_right_fit/viewer/claude-code/terminal-bench-4.parquet": "f2a7bd34b2eb3114c676260aa858c7bbae91c7e8c74718991e4fc00bf1a23978",
+    "finding_the_right_fit/viewer/claude-code/tua-bench.parquet": "c81c1d20587ee198201133ecc32412d08eaba30313bba716959b13afdaffe801",
+    "finding_the_right_fit/viewer/codex/ale-cli.parquet": "f000fee95b30714d35ab9a6aed19116365b91742c45754b59a52275c51780fff",
+    "finding_the_right_fit/viewer/codex/terminal-bench-4.parquet": "e85de44041d83eb81d45934421313f9c13454596c163940cae0eeeddac129931",
+    "finding_the_right_fit/viewer/codex/tua-bench.parquet": "d13bdf9c38ee81410eadafb849bd77831180f1b34691613bc9cd17e3a72eb6fa",
+    "finding_the_right_fit/viewer/deepseek-harness/ale-cli.parquet": "831c2d12972265293e0005a75c3a8d613c14909d95c37ebc5a1cb2139e703f24",
+    "finding_the_right_fit/viewer/deepseek-harness/terminal-bench-4.parquet": "aa78ec4b7ddab63441afd959b3381363de34779050ccbd9b6d36e2f06a45f114",
+    "finding_the_right_fit/viewer/deepseek-harness/tua-bench.parquet": "72a7104a0f8630ae52b88f7661a5675424342be82f337a79f46801dbd32cf2a0",
+    "finding_the_right_fit/viewer/openhands/ale-cli.parquet": "104aaf86ab72b06f2ddaad1664a29d209e1b7bf636376c47daf763be14b00ac3",
+    "finding_the_right_fit/viewer/openhands/terminal-bench-4.parquet": "a4bc0c0ce0532663bdb2db4d90ee746b2a205722f79835fcdfc90f2f8b04f63d",
+    "finding_the_right_fit/viewer/openhands/tua-bench.parquet": "1715dffe52309e06cae7cb3140dda22df3ab3f024a01d8e4e61854f2d50e7860",
+    "finding_the_right_fit/viewer/openjiuwen/ale-cli.parquet": "c9937059c0765d729f45d6e3045ecb7b85caf677d3c914fc06b013130414515d",
+    "finding_the_right_fit/viewer/openjiuwen/terminal-bench-4.parquet": "b08baf6440692027a4ffa54c66a883d762dd723f7ba92d71ef7d52596c55bbfc",
+    "finding_the_right_fit/viewer/openjiuwen/tua-bench.parquet": "eddb983d6eaa220456da92ea4722c267ccfdec04d13cc784aa62bbe4854d1c50",
+    "finding_the_right_fit/viewer/pi/ale-cli.parquet": "7d25c11a9ac4d3ff01c903f7c3c7e167fd63d79f77c881c64ab576de15e353e7",
+    "finding_the_right_fit/viewer/pi/terminal-bench-4.parquet": "3016cd490340a7b98e3434efd028654d695d0462488b245f2a57d8e68899d9b4",
+    "finding_the_right_fit/viewer/pi/tua-bench.parquet": "99a62e1106cc4d21c2903b74df55240b8929d6af1cd33ae0f5a45f492cc16db2",
+    "replay_gap/easy.jsonl.gz": "05cc4c9e3963322c86f15b611cf7886471f60ada589f0258ce04ebdde2c6dd90",
+    "replay_gap/easy_rev.jsonl.gz": "51dfff0503ab76f396d47989bd0efd59a4c089377a18b37dba4f869458049a98",
+    "replay_gap/nudge.jsonl.gz": "b073ad455a5ccc9ced076ab21a0900165eb4aa0e73ddd5ce1ca5ddbb57374b8d",
+    "replay_gap/nudge_rev.jsonl.gz": "7d47d37f214c04947f77bc0fe15419c7119bd45a3f6d0f84c24201a5eac360c2",
+    "replay_gap/pilot30.jsonl.gz": "fbe81affb5fb9e510a9e99f75b39add69f7f8b006d67caf33b7a66ca98aadf33",
+    "replay_gap/pilot30_rev.jsonl.gz": "79bc68d39a4ad39afb159e54cb241085503f0c36430cc78d1d87f8124c96e9ce",
+    "twinrouterbench/data/train.parquet": "28070bd3e807565cc0144d8b558167d2a7035c6400b5fd55f97ea10383780427"
+  },
+  "status": "passed"
+}

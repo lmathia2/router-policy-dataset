@@ -1,76 +1,65 @@
-# Actual source counts — 2026.12.06.1
+# Exact published source counts — 2026.12.07.1
 
-Total disjoint selected cases:42,408; matched is the same subset, not additive.
+43,060 disjoint cases. Matched is a subset. Additions: 199 development / 52 probe-support / 401 locked-test. Finding the Right Fit is evaluation-only and test-only.
 
-| Source variant | Cases |
-| --- | --- |
-| anli | 288 |
-| arc_challenge | 259 |
-| arc_crm_native_preflight | 56 |
-| arc_easy | 300 |
-| banking77 | 299 |
-| bbh | 145 |
-| bfcl | 2456 |
-| bigcodebench | 91 |
-| clbench_constructed_worlds_v1 | 338 |
-| commonsense_qa | 292 |
-| constructed_decision_checks_v1 | 105 |
-| coqa | 106 |
-| finqa_official | 1932 |
-| glaive_fc | 162 |
-| gsm8k | 294 |
-| gsm8k_arithmetic_recovery | 125 |
-| gsm8k_bounded_plan | 75 |
-| hendrycks_math | 215 |
-| hotpotqa_grounded_native_v1 | 305 |
-| humanevalplus | 162 |
-| ifbench | 252 |
-| ifeval | 525 |
-| legalbench | 219 |
-| mbpp | 286 |
-| mbpp_coding_recovery | 47 |
-| medmcqa | 298 |
-| medqa | 295 |
-| mmlu_pro | 298 |
-| naturalplan_calendar | 2937 |
-| naturalplan_meeting | 2954 |
-| naturalplan_trip | 4649 |
-| office_mail_evidence | 6 |
-| officebench_constructed_worlds_v1 | 283 |
-| officebench_native_documents_v1 | 18 |
-| paws | 300 |
-| public_terminal_recovery_slice | 4 |
-| pubmedqa | 290 |
-| qasper_research_phase_extension | 2724 |
-| qasper_research_planning | 1152 |
-| qmsum_compaction | 313 |
-| spider | 7412 |
-| spider_recovery | 117 |
-| spreadsheetbench_verified | 718 |
-| swe_verified_coding_gather | 60 |
-| swe_verified_coding_planning | 143 |
-| synthetic | 6 |
-| tatqa_checkpoint_proposal | 1280 |
-| tatqa_native | 6280 |
-| tau2_cancellation_checkpoint | 19 |
-| tau2_multi_operation_checkpoint | 34 |
-| terminal_bench_calendar_checkpoints | 1 |
-| terminal_bench_regex_checkpoints | 1 |
-| theagentcompany | 3 |
-| truthful_qa | 246 |
-| winogrande | 233 |
-
-| Split | Cases |
-| --- | --- |
-| development | 26438 |
-| locked_test | 7704 |
-| probe_support | 8266 |
-
-| Phase | Cases |
-| --- | --- |
-| compact | 1640 |
-| gather | 1468 |
-| plan | 3341 |
-| produce | 27263 |
-| recover | 3660 |
-| verify | 5036 |
+| Source | Cases | Main | Auxiliary | Development | Probe-support | Locked-test |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| anli | 288 | 288 | 0 | 209 | 30 | 49 |
+| arc_challenge | 259 | 259 | 0 | 229 | 22 | 8 |
+| arc_crm_native_preflight | 56 | 56 | 0 | 0 | 0 | 56 |
+| arc_easy | 300 | 300 | 0 | 212 | 24 | 64 |
+| banking77 | 299 | 299 | 0 | 217 | 31 | 51 |
+| bbh | 145 | 145 | 0 | 106 | 13 | 26 |
+| bfcl | 2,456 | 2,456 | 0 | 1,762 | 265 | 429 |
+| bigcodebench | 91 | 91 | 0 | 64 | 10 | 17 |
+| clbench_constructed_worlds_v1 | 338 | 338 | 0 | 161 | 57 | 120 |
+| commonsense_qa | 292 | 292 | 0 | 203 | 23 | 66 |
+| constructed_decision_checks_v1 | 105 | 105 | 0 | 0 | 38 | 67 |
+| coqa | 106 | 0 | 106 | 98 | 4 | 4 |
+| finqa_official | 1,932 | 1,932 | 0 | 1,542 | 0 | 390 |
+| glaive_fc | 162 | 162 | 0 | 124 | 11 | 27 |
+| gsm8k | 294 | 294 | 0 | 188 | 29 | 77 |
+| gsm8k_arithmetic_recovery | 125 | 125 | 0 | 100 | 0 | 25 |
+| gsm8k_bounded_plan | 75 | 75 | 0 | 61 | 0 | 14 |
+| hendrycks_math | 215 | 215 | 0 | 159 | 20 | 36 |
+| hotpotqa_grounded_native_v1 | 305 | 0 | 305 | 90 | 26 | 189 |
+| humanevalplus | 162 | 162 | 0 | 119 | 10 | 33 |
+| ifbench | 252 | 0 | 252 | 168 | 29 | 55 |
+| ifeval | 525 | 0 | 525 | 358 | 69 | 98 |
+| legalbench | 219 | 219 | 0 | 157 | 24 | 38 |
+| mbpp | 286 | 286 | 0 | 211 | 30 | 45 |
+| mbpp_coding_recovery | 47 | 47 | 0 | 15 | 14 | 18 |
+| medmcqa | 298 | 298 | 0 | 212 | 27 | 59 |
+| medqa | 295 | 295 | 0 | 217 | 20 | 58 |
+| mmlu_pro | 298 | 298 | 0 | 244 | 27 | 27 |
+| naturalplan_calendar | 2,937 | 2,937 | 0 | 1,750 | 589 | 598 |
+| naturalplan_meeting | 2,954 | 2,954 | 0 | 1,781 | 592 | 581 |
+| naturalplan_trip | 4,649 | 4,649 | 0 | 2,762 | 932 | 955 |
+| office_mail_evidence | 6 | 6 | 0 | 0 | 0 | 6 |
+| officebench_constructed_worlds_v1 | 283 | 283 | 0 | 134 | 46 | 103 |
+| officebench_native_documents_v1 | 18 | 18 | 0 | 0 | 0 | 18 |
+| paws | 300 | 300 | 0 | 212 | 30 | 58 |
+| public_terminal_recovery_slice | 4 | 4 | 0 | 1 | 0 | 3 |
+| pubmedqa | 290 | 290 | 0 | 208 | 26 | 56 |
+| qasper_research_phase_extension | 2,724 | 2,724 | 0 | 1,580 | 497 | 647 |
+| qasper_research_planning | 1,152 | 1,152 | 0 | 536 | 263 | 353 |
+| qmsum_compaction | 313 | 313 | 0 | 220 | 40 | 53 |
+| spider | 7,412 | 7,412 | 0 | 4,584 | 1,218 | 1,610 |
+| spider_recovery | 117 | 117 | 0 | 100 | 0 | 17 |
+| spreadsheetbench_verified | 718 | 718 | 0 | 390 | 127 | 201 |
+| swe_verified_coding_gather | 60 | 60 | 0 | 38 | 0 | 22 |
+| swe_verified_coding_planning | 143 | 143 | 0 | 140 | 0 | 3 |
+| synthetic | 6 | 6 | 0 | 0 | 0 | 6 |
+| tatqa_checkpoint_proposal | 1,280 | 1,280 | 0 | 1,044 | 0 | 236 |
+| tatqa_native | 6,280 | 6,280 | 0 | 3,276 | 2,996 | 8 |
+| tau2_cancellation_checkpoint | 19 | 19 | 0 | 18 | 0 | 1 |
+| tau2_multi_operation_checkpoint | 34 | 34 | 0 | 33 | 0 | 1 |
+| terminal_bench_calendar_checkpoints | 1 | 1 | 0 | 0 | 0 | 1 |
+| terminal_bench_regex_checkpoints | 1 | 1 | 0 | 0 | 0 | 1 |
+| theagentcompany | 3 | 3 | 0 | 0 | 0 | 3 |
+| trace_audit__finding_the_right_fit | 358 | 358 | 0 | 0 | 0 | 358 |
+| trace_audit__replay_gap | 106 | 106 | 0 | 72 | 18 | 16 |
+| trace_audit__twinrouterbench | 52 | 52 | 0 | 34 | 10 | 8 |
+| truthful_qa | 246 | 246 | 0 | 202 | 35 | 9 |
+| twinrouterbench_tier | 136 | 0 | 136 | 93 | 24 | 19 |
+| winogrande | 233 | 233 | 0 | 203 | 22 | 8 |

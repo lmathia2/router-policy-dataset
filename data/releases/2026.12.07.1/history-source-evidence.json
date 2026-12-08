@@ -1,0 +1,20 @@
+{
+  "finding_the_right_fit": {
+    "license": "cc-by-nc-4.0",
+    "license_document_sha256": "98d18ffaf3d6c6ed9824e0544e8bf8f97ec4c5a12043a5aa896d781eefc42378",
+    "revision": "92ffbd7daf5ce7bc4b1e996e962a46ca52876820",
+    "upstream": "https://huggingface.co/datasets/yixuanli97/finding-the-right-fit"
+  },
+  "replay_gap": {
+    "license": "cc-by-4.0",
+    "license_document_sha256": "460ef5a0a72ccee9ceed91487a86477eead15540a7e320e3cd0a1e98de14ca73",
+    "revision": "3f3e9f544819afc7fe7faf4a4f5955554e4a15db",
+    "upstream": "https://huggingface.co/datasets/ashritha0907/replay-gap-trajectories"
+  },
+  "twinrouterbench": {
+    "license": "apache-2.0",
+    "license_document_sha256": "0eed6a2cf151a35b6d51d8a3d2adef641ec60f8092de73afa78ad41075da6858",
+    "revision": "c2907f006455d9d3b4bf69472a527536c7baa195",
+    "upstream": "https://huggingface.co/datasets/Amorph/TwinRouterBench"
+  }
+}

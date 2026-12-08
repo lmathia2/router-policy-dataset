@@ -5,7 +5,7 @@ import json
 
 PROFILE = 'qualified_native_request_profile_v1'
 VERSION = '2026.12.06'
-SUPPORTED_VERSIONS = ('2026.12.06', '2026.12.06.1')
+SUPPORTED_VERSIONS = ('2026.12.06', '2026.12.06.1', '2026.12.07.1')
 
 
 def encoded(value):
