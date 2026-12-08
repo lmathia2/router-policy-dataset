@@ -1,0 +1,21 @@
+{
+  "checked_on": "2026-11-27",
+  "sources": [
+    {
+      "source": "NaturalPlan",
+      "data_license": "CC-BY-4.0",
+      "code_license": "Apache-2.0",
+      "url": "https://github.com/google-deepmind/natural-plan/blob/ca76db336072ff8931db43bc1ca8d381038cf073/README.md",
+      "declaration": "All other materials are licensed under the Creative Commons Attribution 4.0 International License (CC-BY).",
+      "revision": "ca76db336072ff8931db43bc1ca8d381038cf073"
+    },
+    {
+      "source": "TAT-QA",
+      "data_license": "CC-BY-4.0",
+      "code_license": "MIT",
+      "url": "https://github.com/NExTplusplus/TAT-QA/blob/870accc41953dcde885aabeb963d94aabdc0fbc3/README.md",
+      "declaration": "The TAT-QA dataset is under the license of Creative Commons (CC BY) Attribution 4.0 International",
+      "revision": "870accc41953dcde885aabeb963d94aabdc0fbc3"
+    }
+  ]
+}

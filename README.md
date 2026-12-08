@@ -1,50 +1,39 @@
 # Router Policy Dataset
 
-**2026.12.06** is a curated, annotated release for offline model and reasoning-effort routing research: **8,794 cases**, comprising **7,905 primary tasks** and **889 auxiliary native-metric cases**. All cases have canonical state/demand annotations and eight routing views. The matched track contains the same 8,794 cases and is a subset, so it is never added to the main/auxiliary total.
+**2026.12.06.1** is a curated, source-bound snapshot for offline model/effort routing: **42,408 selected cases**, comprising **41,220 main** and **1,188 auxiliary** cases. Matched contains the same selected cases and is not additive. The original population is 53,469; **11,061** cases remain outside this selected edition for recorded reasons. This is not full-archive annotation completion.
 
-The edition covers **17 families, six phases and 54 source variants**, with locked-test cases for every variant. Its evaluation splits contain **7,305 development / 549 probe-support / 940 locked-test cases**. There are 7,431 split components and 8,672 native identities. Small holdouts remain exploratory. [Coverage](docs/SOURCE_COUNTS.md) · [Splits](docs/SPLITS.md) · [Dataset card](DATASET_CARD.md)
-
-This is a quality-focused subset of the retained **53,469-case 2026.12.03 archive**. It makes no claim that all 53,469 cases have the new annotation qualification. Earlier data and the [earlier root documents](docs/editions/README.md) remain available.
+Actual coverage: **55 source variants, 17 families, 6 phases**; splits are **26,438 development / 8,266 probe-support / 7,704 locked-test**. [Counts](docs/SOURCE_COUNTS.md) · [Dataset card](DATASET_CARD.md) · [Edition evidence](docs/editions/2026.12.06.1/QUALIFICATION.md) · [Earlier docs](docs/editions/README.md).
 
 ## Load and construct requests
+
+From a clone of this repository:
 
 ```bash
 python -m pip install .
 ```
 
 ```python
-from router_policy_dataset import load_cases, verify, worker_request, routing_view
-from router_policy_dataset import openai_responses_request
-
-verify('.', version='2026.12.06')
-cases = load_cases('.', version='2026.12.06', track='main', split='development')
+from router_policy_dataset import load_cases, verify, worker_request, routing_view, openai_responses_request
+verify('.', version='2026.12.06.1')
+cases = load_cases('.', version='2026.12.06.1', track='main', split='development')
 case = cases.slice(0, 1).to_pylist()[0]
-context = worker_request(case)  # Qualified worker context; no model call.
 view = routing_view(case, 'typed_state_judgments', include_phase=False)
+context = worker_request(case)
 request = openai_responses_request(case, model='your-model-id', max_output_tokens=4096)
 ```
 
-Builders return dictionaries and send no requests. For this edition they use source-bound, qualified provider templates. The model, reasoning effort and experimental output budget are external choices. The shipped 1,024-token transport default is a placeholder; override it for the experiment and record the chosen cap. Read [request framing and grading scope](DATASET_CARD.md#worker-input-and-native-protocols).
+Builders return dictionaries and send no requests. Never give a router a full evaluator row. Use routing views for router features and qualified source-only worker/provider templates for worker inputs. Models, effort and experimental caps are external.
 
-Never give a router the full row: it includes evaluator-only references. Use `routing_view`/`router_request` for routing features and `worker_request` or provider builders for worker inputs. Stored `native_messages` are useful source records; they are not a replacement for the edition's qualified framing. Candidate rosters, rate cards and programmatically simulated cache scenarios remain external.
+## Labels and views
 
-## Canonical labels and routing features
+This edition retains canonical eight operation tags, 15 demand axes and eight routing views. `.06.1` returns its stored canonical views; the `.06`-only coverage/constant-act/eight-demand analysis projection is not silently applied to this edition. Labels describe workload features, not candidate success or model quality.
 
-The canonical files retain **eight operation tags, 15 demand axes and all eight views**. For `.06`, the router getter removes administrative state-coverage flags and the constant response-only `act` feature. Fact statements, current blockers and source instructions stay available. Fifteen demand axes remain the default; a predeclared global eight-axis experiment can use:
+## Evidence and limitations
 
-```python
-axes = ('retrieve_evidence', 'ground_claims', 'integrate_evidence',
-         'derive_result', 'plan_actions', 'maintain_state',
-         'reason_about_executable_behavior', 'satisfy_output_contract')
-view = routing_view(case, 'typed_state_judgments', demand_axes=axes)
-```
+The qualified current worker contexts contain 276 assistant-bearing inputs and 0 linked assistant/tool histories. These are attributed source records, not a model-response matrix or proof of autonomous agent execution. Authentic agent/tool trajectories newly executed by this release: **zero**. No end-to-end agent benchmark is claimed. Phase labels may be constructed task/checkpoint conventions; they do not establish observed execution history.
 
-Use the same mask for every source and row. Canonical labels and worker inputs stay unchanged. Labels describe source workload features; they are not model-quality ground truth. Source-policy corrections and AI review histories are recorded honestly; no universal fresh eight-body model review or human-expert review is claimed. See [annotations](docs/ANNOTATIONS.md).
+Task-response generation remains deferred. There is no measured model–effort quality matrix, routing-cost result or empirical cache-saving claim. Candidate models/effort, rate cards, output budgets and optional cache simulations are external. Existing grader contracts/helpers retain their declared scope and external assets/runtime prerequisites. Annotation review negatives and operational exclusions do **not** mean the underlying task is invalid or a worker failed.
 
-## Evaluation and reuse
+Collection ended before full-archive annotation coverage. Current annotations remain incomplete across the full original 53,469 population; the selected public cohort and clean exclusion metadata are distinct from the retained full assessment archive. Source-policy and mechanical inverse checks do not imply fresh all-eight-body native review or human expert review for every case. Main and auxiliary results must be reported separately. Sparse strata and conditional annotation availability limit generalization; reference weights do not remove selection bias.
 
-There is **no model–effort response matrix, measured routing-cost table or empirical cache-saving result yet**. Response generation and source-specific grading remain separate work. The package includes grading specifications and portable helpers for their declared scope; external databases, workbooks and runtimes are still needed where referenced.
-
-Report primary and auxiliary results separately. Reference weights are supplied independently for `main`, `auxiliary` and `matched`, normalized within each final split by family → source → component → case. They are an exploratory balanced reference, not a mandatory workload mixture or a correction for selection bias.
-
-**MIT applies to code, not all data.** The [54-variant licensing table](DATASET_CARD.md#original-sources-and-licensing) retains upstream attribution and conditions, including ANLI's noncommercial restriction, SWE repository terms and the PAWS notice. Read [reproduction](docs/REPRODUCING.md) and [release notes](docs/RELEASE_NOTES.md) before reuse. No end-to-end agent results or genuinely autonomous trace coverage are claimed.
+**Data retain mixed upstream licenses.** See the [source terms table](DATASET_CARD.md#original-sources-and-licensing); MIT covers code only. Old `.03`/`.06` data and tags are preserved.

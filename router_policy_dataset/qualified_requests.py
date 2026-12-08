@@ -5,6 +5,7 @@ import json
 
 PROFILE = 'qualified_native_request_profile_v1'
 VERSION = '2026.12.06'
+SUPPORTED_VERSIONS = ('2026.12.06', '2026.12.06.1')
 
 
 def encoded(value):
@@ -20,8 +21,8 @@ def input_signature(body):
 
 
 def profile(case):
-    if case.get('dataset_version') != VERSION:
-        raise ValueError('Qualified request templates require dataset version ' + VERSION)
+    if case.get('dataset_version') not in SUPPORTED_VERSIONS:
+        raise ValueError('Qualified request templates require one of ' + ', '.join(SUPPORTED_VERSIONS))
     value = json.loads(case.get('release_execution_profile_json') or '{}').get(PROFILE)
     if (not isinstance(value, dict) or type(value.get('schema_version')) is not int
             or value['schema_version'] != 1 or value.get('source_only') is not True

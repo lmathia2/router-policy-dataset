@@ -1,3 +1,5 @@
+> Historical source-construction contract. Dates/counts below describe its original edition, not the current selected 2026.12.06.1 cohort. Use the current [dataset card](../DATASET_CARD.md), [source counts](SOURCE_COUNTS.md) and [release notes](RELEASE_NOTES.md) for delivered membership. This history is retained; it is not a new task-response or full-archive completion claim.
+
 # Additive source expansion — 2026.11.28.1
 
 This edition adds **2,318 cases** to the immutable 2026.11.28 parent. It preserves all 51,151 parent inputs, worker hashes, graders, labels, annotations, frozen views and split assignments. No Codex, Claude or other model calls occurred; no model-effort responses were generated.

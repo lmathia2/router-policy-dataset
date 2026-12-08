@@ -1,0 +1,20 @@
+{
+  "dataset_version": "2026.12.03",
+  "byte_identical_manifest": true,
+  "all_release_files_byte_identical": true,
+  "files_verified": 317,
+  "provider_calls": 0,
+  "model_effort_response_generation": false,
+  "test_count": 67,
+  "tests_passed": true,
+  "independent_review": "no remaining publication blockers",
+  "public_task_cases": 53469,
+  "public_source_labels": 56,
+  "public_matched_cases": 3237,
+  "newly_qualified_annotations": 2184,
+  "campaign_exclusions": 134,
+  "all_previous_editions_verified": true,
+  "task_inputs_messages_graders_splits_unchanged": true,
+  "source_licensing_fields_unchanged": true,
+  "native_execution_qualification_promoted": false
+}

@@ -295,7 +295,7 @@ def worker_request(case):
     messages remain available through native_messages; the executed framing is
     determined by the qualified worker protocol, including legacy wrappers.
     """
-    if case.get('dataset_version') == '2026.12.06':
+    if case.get('dataset_version') in ('2026.12.06', '2026.12.06.1'):
         from .qualified_requests import worker_request as qualified_worker_request
         return qualified_worker_request(case)
     payload = _task_payload(case) if case.get('router_input_json') else {}

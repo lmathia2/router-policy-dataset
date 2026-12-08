@@ -1,0 +1,11 @@
+{
+  "asset": "router-policy-2026.12.06.1-normalized-base.parquet",
+  "cases": 53469,
+  "current_annotation_qualification_claimed": false,
+  "private_workspace_paths_detected": 0,
+  "provider_calls": 0,
+  "purpose": "Historical normalized reconstruction base; not the current qualified benchmark",
+  "row_level_source_license_readback_passed": 53469,
+  "sha256": "b3cd130dc289117e22847e7b56cad77ce30555edff1bee80ee3465f92592b561",
+  "source_licenses": "Per-source terms; MIT applies to code only"
+}

@@ -1,24 +1,22 @@
-# Evaluation splits — 2026.12.06
+# Evaluation splits — 2026.12.06.1
 
-| Split | Cases |
+| Split | Selected cases |
 | --- | ---: |
-| Development | 7,305 |
-| Probe support | 549 |
-| Locked test | 940 |
-| Total | 8,794 |
+| Development | 26,438 |
+| Probe support | 8,266 |
+| Locked test | 7,704 |
+| Total | 42,408 |
 
-All 54 source variants have locked-test cases. The release contains 7,431 split components, 8,672 native identities and 7,521 task-group aliases. Current native identity, task-group and component memberships do not cross evaluation splits; source-native identity repetition is capped at three. These are alias/grouping controls, not a proof that all semantic near-duplicates or shared provenance have been found.
+The actual selected rows contain **15,379 split components, 33,130 native identities and 15,469 task groups**. None of those grouping keys crosses the delivered evaluation splits. These are exact grouping/alias controls, not a guarantee that every semantic near-duplicate or shared upstream context was discovered.
 
-Use `evaluation_split` for fitting/calibration/evaluation. The original `source_split` is retained separately. Fit and select policies on development/designated support, freeze the full policy and candidate/rate/cache setup, then evaluate locked test. Keep components intact for resampling and uncertainty estimates, and report source/family sample sizes as well as pooled results.
+All **55 selected source variants** have at least one locked-test row. This does not establish an adequate holdout size for every source.
 
-## Retrospective membership and SWE reconciliation
+The seven redundant legacy HotpotQA samples are excluded under the existing sampling policy; no split is moved to create coverage. The retained native grounded HotpotQA source has 305 cases, including 189 locked-test cases. See the actual [per-source split table](../data/releases/2026.12.06.1/source-counts.csv).
 
-This curated subset inherits the source/group protocol and explicit source-context reconciliation. SWE metadata uses the new source/current-context components: 13 former test conditions move to development, and 0 development conditions move into test. Do not reuse a prior split map or infer a newly unseen test cohort from a changed version number. The previous 2026.11.28 protocol had also promoted 599 development/support rows into test; those historical exposure risks are retained.
+## Context and historical exposure
 
-A model/router, support cache or retrieval index trained on older public memberships may already have seen current evaluation cases. Refit/calibrate with this edition's grouping and disclose earlier exposure. Public upstream tasks may also have been in model pretraining. Split checks establish the recorded grouping invariants, not absence of contamination.
+The scoped delivered-context/source-ID check reports no context crossings, no retained ANLI exclusion violations and no SWE metadata-projection mismatches. Ten ANLI cases were excluded by the source-context policy; the existing admitted SWE context/split repair is retained. This check covers its declared exact context keys and supplied source IDs; it does not certify unseen documents or all semantic paraphrases. Earlier editions remain available and may have exposed current cases. A new version does not erase historical exposure.
 
-## Sparse and constructed conditions
+Use `evaluation_split` for fitting/calibration/evaluation and keep `source_split` separate. Fit and select on development/designated support, freeze the complete policy/candidates/rates/cache setup, then evaluate locked test. Keep components intact for resampling and report family/source sample sizes alongside aggregate results. Reference weights do not remove selection bias.
 
-Locked-test counts are 2 for enterprise policy approval, 2 for terminal operations, 9 for closed-book QA and 18 for writing/instructions. Treat these as exploratory; a few test worlds cannot establish domain-wide performance. Constructed CRM/office worlds and phase fixtures share procedures, and multiple checkpoints do not become independent enterprises or autonomous episodes.
-
-Use the exact [source/family counts](SOURCE_COUNTS.md) and release [reference weights](../data/releases/2026.12.06/plan-weights.json). Weights are normalized separately for each track and final split, by family→source→component→case. They are a declared balanced reference, not a required user workload mix. Auxiliary metrics stay separate from primary task success. All earlier release data and their historical split documents remain in the original tags/directories.
+**Sparse strata remain exploratory:** enterprise policy approval has 19 cases (2 locked test), and terminal operations has 2 cases (both locked test). Broad family coverage is not adequate within-family statistical power.

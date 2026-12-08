@@ -129,7 +129,7 @@ def openai_responses_request(case, *, model, max_output_tokens=None):
     active benchmark instruction is bound to the API's ``instructions`` field;
     this does not assert priority equivalence with any legacy flattened prompt.
     """
-    if case.get('dataset_version') == '2026.12.06':
+    if case.get('dataset_version') in ('2026.12.06', '2026.12.06.1'):
         from .qualified_requests import request_template
         body = request_template(case, 'openai')
         body['model'] = _model(model)
@@ -216,7 +216,7 @@ def anthropic_messages_request(case, *, model, max_tokens):
     top-level system folding. Late/interleaved high-priority messages, assistant
     prefills, non-user-first histories and unsupported content fail closed.
     """
-    if case.get('dataset_version') == '2026.12.06':
+    if case.get('dataset_version') in ('2026.12.06', '2026.12.06.1'):
         from .qualified_requests import request_template
         body = request_template(case, 'anthropic')
         body['model'] = _model(model)

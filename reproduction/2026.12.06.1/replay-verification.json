@@ -1,0 +1,13 @@
+{
+  "actual_Arrow_readback": true,
+  "annotation_sampling_reexecuted": false,
+  "bundle_manifest_sha256": "6343e289502627cde1101f5254c19e19d0090f5de00d9b7129357644a58b88dd",
+  "cases": 42408,
+  "logical_rows_sha256": "30709de5cea92ad790e5968e590186d4011b82866a6e8e7fdf5ba352f2e38d3a",
+  "native_API_newly_qualified": false,
+  "provider_calls": 0,
+  "publication_authorized": false,
+  "raw_base_sha256": "b3cd130dc289117e22847e7b56cad77ce30555edff1bee80ee3465f92592b561",
+  "raw_source_rebuild_required": true,
+  "saved_state_replayed": true
+}

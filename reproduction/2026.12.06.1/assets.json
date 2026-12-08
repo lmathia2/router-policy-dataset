@@ -1,0 +1,32 @@
+{
+  "assets": [
+    {
+      "bytes": 360546560,
+      "name": "router-policy-2026.12.06.1-normalized-base.parquet",
+      "sha256": "b3cd130dc289117e22847e7b56cad77ce30555edff1bee80ee3465f92592b561",
+      "url": "https://github.com/lmathia2/router-policy-dataset/releases/download/v2026.12.06.1/router-policy-2026.12.06.1-normalized-base.parquet"
+    },
+    {
+      "bytes": 146288616,
+      "name": "router-policy-2026.12.06.1-raw-constructor.tar.gz",
+      "sha256": "9a2c8dc6823e466cf8ad374f8f5d90607057473ad582347646c25103a86ac6d2",
+      "url": "https://github.com/lmathia2/router-policy-dataset/releases/download/v2026.12.06.1/router-policy-2026.12.06.1-raw-constructor.tar.gz"
+    },
+    {
+      "bytes": 538149365,
+      "name": "router-policy-2026.12.06.1-selected-replay.tar.gz",
+      "sha256": "91d2e0899f6ce06868ca1c32de36a38307ae6342c8c61e2c2b8d27c3465dd7f0",
+      "url": "https://github.com/lmathia2/router-policy-dataset/releases/download/v2026.12.06.1/router-policy-2026.12.06.1-selected-replay.tar.gz"
+    },
+    {
+      "bytes": 74596,
+      "name": "SOURCE-LICENSES.json",
+      "sha256": "d74591cc37dda7376f72ce621bbd6ead3ab457ba7a0080ade7a6d35a7ff9baf9",
+      "url": "https://github.com/lmathia2/router-policy-dataset/releases/download/v2026.12.06.1/SOURCE-LICENSES.json"
+    }
+  ],
+  "dataset_version": "2026.12.06.1",
+  "normalized_base_is_not_current_qualified_benchmark": true,
+  "provider_calls": 0,
+  "source_data_license": "Mixed upstream terms; MIT applies to code only"
+}

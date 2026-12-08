@@ -1,3 +1,5 @@
+> Historical source-construction contract. Dates/counts below describe its original edition, not the current selected 2026.12.06.1 cohort. Use the current [dataset card](../DATASET_CARD.md), [source counts](SOURCE_COUNTS.md) and [release notes](RELEASE_NOTES.md) for delivered membership. This history is retained; it is not a new task-response or full-archive completion claim.
+
 # Next source additions for broader routing coverage
 
 Checked December 1, 2026. This is an augmentation plan, not a claim that the
