@@ -8,3 +8,11 @@ __pycache__/
 *.log
 dist/
 build/
+
+# Local recovery material and companion downloads are not public dataset assets.
+/private-archive/
+/cleanup-*/
+/unified-replay/
+/raw/
+/downloads/
+/prior-model-runs/

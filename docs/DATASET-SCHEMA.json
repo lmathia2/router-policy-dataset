@@ -1,0 +1,418 @@
+{
+  "canonical_history_schema": "messages: MESSAGE_TYPE; lineage_anchors: list<string>; null-only old columns unified by loader",
+  "fields": [
+    {
+      "name": "dataset_version",
+      "type": "string"
+    },
+    {
+      "name": "example_id",
+      "type": "string"
+    },
+    {
+      "name": "source",
+      "type": "string"
+    },
+    {
+      "name": "source_url",
+      "type": "string"
+    },
+    {
+      "name": "source_license",
+      "type": "string"
+    },
+    {
+      "name": "source_task_id",
+      "type": "string"
+    },
+    {
+      "name": "task_group_id",
+      "type": "string"
+    },
+    {
+      "name": "native_task_identity",
+      "type": "string"
+    },
+    {
+      "name": "evaluation_split",
+      "type": "string"
+    },
+    {
+      "name": "source_split",
+      "type": "string"
+    },
+    {
+      "name": "task_family",
+      "type": "string"
+    },
+    {
+      "name": "phase",
+      "type": "string"
+    },
+    {
+      "name": "phase_provenance",
+      "type": "string"
+    },
+    {
+      "name": "worker_protocol",
+      "type": "string"
+    },
+    {
+      "name": "router_input_json",
+      "type": "string"
+    },
+    {
+      "name": "prepared_worker_prompt",
+      "type": "string"
+    },
+    {
+      "name": "worker_prompt_sha256",
+      "type": "string"
+    },
+    {
+      "name": "grader_spec_json",
+      "type": "string"
+    },
+    {
+      "name": "grader_spec_original_sha256",
+      "type": "string"
+    },
+    {
+      "name": "source_provenance_json",
+      "type": "string"
+    },
+    {
+      "name": "annotation_disposition",
+      "type": "string"
+    },
+    {
+      "name": "annotation_method",
+      "type": "string"
+    },
+    {
+      "name": "annotations_json",
+      "type": "string"
+    },
+    {
+      "name": "annotation_source_payload_json",
+      "type": "string"
+    },
+    {
+      "name": "annotation_source_payload_sha256",
+      "type": "string"
+    },
+    {
+      "name": "routing_views_json",
+      "type": "string"
+    },
+    {
+      "name": "grader_requires_external_assets",
+      "type": "bool"
+    },
+    {
+      "name": "split_component_id",
+      "type": "string"
+    },
+    {
+      "name": "messages",
+      "type": "list<item: struct<role: string, content: list<item: struct<type: string, text: string, uri: string, mime_type: string, source_json: string>>, tool_calls: list<item: struct<id: string, type: string, name: string, arguments: string>>, tool_call_id: string, name: string, source_message_index: int32, source_metadata_json: string>>"
+    },
+    {
+      "name": "message_mode",
+      "type": "string"
+    },
+    {
+      "name": "messages_sha256",
+      "type": "string"
+    },
+    {
+      "name": "message_count",
+      "type": "int64"
+    },
+    {
+      "name": "tool_call_count",
+      "type": "int64"
+    },
+    {
+      "name": "tool_result_count",
+      "type": "int64"
+    },
+    {
+      "name": "execution_qualification",
+      "type": "string"
+    },
+    {
+      "name": "native_execution_eligible",
+      "type": "bool"
+    },
+    {
+      "name": "native_execution_reason",
+      "type": "string"
+    },
+    {
+      "name": "native_request_sha256",
+      "type": "string"
+    },
+    {
+      "name": "grader_ready",
+      "type": "bool"
+    },
+    {
+      "name": "evaluation_eligible",
+      "type": "bool"
+    },
+    {
+      "name": "case_track",
+      "type": "string"
+    },
+    {
+      "name": "lineage_anchors",
+      "type": "list<item: string>"
+    },
+    {
+      "name": "conversation_provenance_json",
+      "type": "string"
+    },
+    {
+      "name": "tool_registry_verified",
+      "type": "bool"
+    },
+    {
+      "name": "effective_input_protocol",
+      "type": "string"
+    },
+    {
+      "name": "native_contract_status",
+      "type": "string"
+    },
+    {
+      "name": "legacy_annotations_reusable",
+      "type": "bool"
+    },
+    {
+      "name": "legacy_responses_or_grades_reusable",
+      "type": "bool"
+    },
+    {
+      "name": "additional_independent_case",
+      "type": "bool"
+    },
+    {
+      "name": "archived_grader_spec_sha256",
+      "type": "string"
+    },
+    {
+      "name": "archived_worker_prompt_sha256",
+      "type": "string"
+    },
+    {
+      "name": "effective_input_replaces_parent_condition",
+      "type": "bool"
+    },
+    {
+      "name": "effective_input_variant_id",
+      "type": "string"
+    },
+    {
+      "name": "effective_native_request_anthropic_sha256",
+      "type": "string"
+    },
+    {
+      "name": "effective_native_request_openai_sha256",
+      "type": "string"
+    },
+    {
+      "name": "model_response_abi_changed",
+      "type": "bool"
+    },
+    {
+      "name": "upfront_model_information_changed",
+      "type": "bool"
+    },
+    {
+      "name": "annotation_provenance_json",
+      "type": "string"
+    },
+    {
+      "name": "routing_view_bindings_json",
+      "type": "string"
+    },
+    {
+      "name": "routing_views_provenance_json",
+      "type": "string"
+    },
+    {
+      "name": "annotation_record_profile",
+      "type": "string"
+    },
+    {
+      "name": "release_annotation_status",
+      "type": "string"
+    },
+    {
+      "name": "release_raw_annotation_disposition",
+      "type": "string"
+    },
+    {
+      "name": "release_annotation_origin",
+      "type": "string"
+    },
+    {
+      "name": "release_annotation_scope",
+      "type": "string"
+    },
+    {
+      "name": "release_annotation_proof_sha256",
+      "type": "string"
+    },
+    {
+      "name": "release_routing_view_status",
+      "type": "string"
+    },
+    {
+      "name": "release_native_protocol",
+      "type": "string"
+    },
+    {
+      "name": "release_message_shape",
+      "type": "string"
+    },
+    {
+      "name": "release_grader_kind",
+      "type": "string"
+    },
+    {
+      "name": "release_grader_spec_sha256",
+      "type": "string"
+    },
+    {
+      "name": "release_blockers_json",
+      "type": "string"
+    },
+    {
+      "name": "release_source_only_views_json",
+      "type": "string"
+    },
+    {
+      "name": "release_documented_limitation_json",
+      "type": "string"
+    },
+    {
+      "name": "release_execution_profile_json",
+      "type": "string"
+    },
+    {
+      "name": "release_grading_runtime_manifest_sha256",
+      "type": "string"
+    },
+    {
+      "name": "release_legacy_annotations_json",
+      "type": "string"
+    },
+    {
+      "name": "release_legacy_annotation_origin",
+      "type": "string"
+    },
+    {
+      "name": "release_consistency_policy_sha256",
+      "type": "string"
+    },
+    {
+      "name": "release_primary_scoring_disposition",
+      "type": "string"
+    },
+    {
+      "name": "release_primary_scoring_reason",
+      "type": "string"
+    },
+    {
+      "name": "release_source_contract_proof_json",
+      "type": "string"
+    },
+    {
+      "name": "release_source_contract_diagnostic_annotations_json",
+      "type": "string"
+    },
+    {
+      "name": "release_source_contract_diagnostic_views_json",
+      "type": "string"
+    },
+    {
+      "name": "release_assessed",
+      "type": "bool"
+    },
+    {
+      "name": "release_annotation_verified",
+      "type": "bool"
+    },
+    {
+      "name": "release_native_verified",
+      "type": "bool"
+    },
+    {
+      "name": "release_public_grader_closed",
+      "type": "bool"
+    },
+    {
+      "name": "release_generation_ready",
+      "type": "bool"
+    },
+    {
+      "name": "release_annotation_diagnostic_verified",
+      "type": "bool"
+    },
+    {
+      "name": "release_complete_eight_view_cohort_eligible",
+      "type": "bool"
+    },
+    {
+      "name": "release_unknown_request_hold",
+      "type": "bool"
+    },
+    {
+      "name": "release_retry_permitted",
+      "type": "bool"
+    },
+    {
+      "name": "release_consistency_policy_required",
+      "type": "bool"
+    },
+    {
+      "name": "release_consistency_policy_qualified",
+      "type": "bool"
+    },
+    {
+      "name": "release_legacy_annotation_verified",
+      "type": "bool"
+    },
+    {
+      "name": "release_primary_scoring_eligible",
+      "type": "bool"
+    },
+    {
+      "name": "release_root_demand_level_adjudicated",
+      "type": "bool"
+    },
+    {
+      "name": "release_annotation_exact_alias",
+      "type": "bool"
+    },
+    {
+      "name": "release_qualified_views",
+      "type": "int64"
+    },
+    {
+      "name": "release_legacy_readiness_json",
+      "type": "string"
+    },
+    {
+      "name": "release_grading_runtime_lineage_json",
+      "type": "string"
+    }
+  ],
+  "new_grader_kinds": [
+    "trace_observation_audit_v1",
+    "source_tier_agreement_v1"
+  ],
+  "row_dataset_version": "Task protocol edition; inherited rows retain 2026.12.06.1 in this cumulative release."
+}

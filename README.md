@@ -36,3 +36,27 @@ Every addition was checked against its original raw prefix and file hash, both p
 [Dataset card](DATASET_CARD.md) · [Exact source counts](docs/SOURCE_COUNTS.md) · [History tasks, exclusions and reproduction](docs/HISTORY_CHECKPOINTS.md)
 
 **Mixed source licenses remain in force.** Finding the Right Fit additions are noncommercial, analysis/evaluation only: no training, fine-tuning or distillation. See the dataset card and source terms. Earlier release tags are preserved.
+
+## Documentation and benchmark status
+
+- [Dataset card and source licensing](DATASET_CARD.md)
+- [Original sources, provenance and companion replay sources](docs/DATA_SOURCES.md)
+- [Coverage, quality, diversity and limitations](docs/DATASET-STATISTICS.md) · [machine-readable statistics](docs/DATASET-STATISTICS.json)
+- [Exact counts by source and split](docs/SOURCE_COUNTS.md)
+- [Schema and real native-message input/output example](docs/DATASET_SCHEMA.md) · [schema summary JSON](docs/DATASET-SCHEMA.json)
+- [History qualification and exclusions](docs/HISTORY_CHECKPOINTS.md)
+
+To obtain the published data, download the [v2026.12.07.1 release](https://github.com/lmathia2/router-policy-dataset/releases/tag/v2026.12.07.1), extract its archive, then run `python -m pip install -e .` inside the extracted repository. Install declared grader assets/runtimes separately where required.
+
+### Two evaluation resources, separate scopes
+
+| Resource | Coverage | Availability |
+| --- | --- | --- |
+| Curated routing tasks v2026.12.07.1 | 43,060 cases; 59 source variants, 18 task families, six phase categories | Published in this repository/release |
+| Companion cached replay | 117,988 inputs and 1,700,414 existing outcome records from five benchmarks | Local research export; documentation only here, data not included or cleared for blanket redistribution |
+
+The companion uses previously published outcomes, not newly generated answers for the curated cases. These are different benchmarks; their counts and quality metrics must not be pooled without an explicit evaluation design. [Source coverage and limits](docs/DATA_SOURCES.md#companion-cached-replay-documentation-only).
+
+**Next evaluation step is deferred model–effort response generation and grading.** Candidate rosters/efforts, rate cards and simulated cache scenarios are external experiment inputs. Readiness flags do not establish measured model quality, cost savings or live provider acceptance. Source-specific asset/runtime requirements still apply.
+
+This documentation update leaves dataset files and release tags unchanged. Private recovery archives, gated raw downloads, account/run logs and local cleanup manifests are excluded from publication.
