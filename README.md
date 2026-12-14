@@ -60,3 +60,17 @@ The companion uses previously published outcomes, not newly generated answers fo
 **Next evaluation step is deferred model–effort response generation and grading.** Candidate rosters/efforts, rate cards and simulated cache scenarios are external experiment inputs. Readiness flags do not establish measured model quality, cost savings or live provider acceptance. Source-specific asset/runtime requirements still apply.
 
 This documentation update leaves dataset files and release tags unchanged. Private recovery archives, gated raw downloads, account/run logs and local cleanup manifests are excluded from publication.
+
+## Canonical checkout and large-file storage
+
+Use **`~/src/router-policy-dataset`** as the single local checkout, with this GitHub repository as the source of truth. Dataset Parquet files are stored through **Git LFS**, retaining the existing source/track shards and byte-identical payloads. See [storage and migration details](docs/STORAGE.md).
+
+```sh
+git lfs install
+git clone --depth 1 https://github.com/lmathia2/router-policy-dataset.git ~/src/router-policy-dataset
+cd ~/src/router-policy-dataset
+git lfs pull
+python -m pip install -e .
+```
+
+`local/` is ignored local recovery/research material, not part of the dataset or GitHub publication. New model–effort response generation remains deferred.

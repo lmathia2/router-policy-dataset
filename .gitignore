@@ -16,3 +16,6 @@ build/
 /raw/
 /downloads/
 /prior-model-runs/
+
+# Private local archives, downloads and historical experiment work.
+/local/
