@@ -1,5 +1,7 @@
 # Router Policy Dataset
 
+**Current self-contained download: [v2026.12.14.1](https://github.com/lmathia2/router-policy-dataset/releases/tag/v2026.12.14.1).** This packaging release includes hydrated data, code, graders, source/license documentation and checksums. The current data edition remains `2026.12.07.1` with 43,060 cases. Git and LFS are not required to load the downloaded package.
+
 **2026.12.07.1** adds qualified tasks over recovered tool histories to the unchanged **42,408** cases in `2026.12.06.1`.
 
 | Coverage | Cases |
@@ -46,7 +48,7 @@ Every addition was checked against its original raw prefix and file hash, both p
 - [Schema and real native-message input/output example](docs/DATASET_SCHEMA.md) · [schema summary JSON](docs/DATASET-SCHEMA.json)
 - [History qualification and exclusions](docs/HISTORY_CHECKPOINTS.md)
 
-To obtain the published data, download the [v2026.12.07.1 release](https://github.com/lmathia2/router-policy-dataset/releases/tag/v2026.12.07.1), extract its archive, then run `python -m pip install -e .` inside the extracted repository. Install declared grader assets/runtimes separately where required.
+To obtain the published data, download the [v2026.12.14.1 self-contained release](https://github.com/lmathia2/router-policy-dataset/releases/tag/v2026.12.14.1), extract its archive, then run `python -m pip install -e .` inside the extracted repository. Install declared grader assets/runtimes separately where required.
 
 ### Two evaluation resources, separate scopes
 

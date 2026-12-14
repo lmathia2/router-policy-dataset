@@ -10,7 +10,7 @@ All 2,091 tracked Parquet paths (including retained historical editions and bina
 
 Run `git lfs install` before cloning and `git lfs pull` if the working tree contains LFS pointer text rather than Parquet bytes. For a small initial Git download use `git clone --depth 1`; a full-history clone still includes earlier ordinary-Git payloads because history has deliberately not been rewritten. Local Git LFS deduplicates identical payloads by SHA-256 even when several versions or tracks refer to them.
 
-The conversion is a new commit, not a new dataset edition. Existing release tags and downloadable release archives remain immutable and self-contained. GitHub's generated source ZIP/tar archives are distinct from the curated release assets; use Git LFS-aware cloning or the explicitly published dataset archive.
+The conversion is a new commit, not a new dataset edition. Historical Git tags remain unchanged. Superseded release downloads and reports are preserved byte-for-byte in the new release's historical-assets archive before older release entries are removed. GitHub's generated source ZIP/tar archives are distinct from the curated release assets; use Git LFS-aware cloning or the explicitly published dataset archive.
 
 ## Local-only material
 
@@ -28,3 +28,11 @@ git status --short
 ```
 
 Use the package verification instructions in [REPRODUCING.md](REPRODUCING.md) to check a specific edition's payload checksums. A clean Git status is not a substitute for its manifest checks. Keep evaluator-only labels and references out of router inputs.
+
+## Self-contained release v2026.12.14.1
+
+Download `router-policy-dataset-v2026.12.14.1.tar.gz` and `SHA256SUMS` from the latest release. The main package contains the hydrated tracked public repository, including all nine retained data directories, rather than Git LFS pointer text. Its current edition is still 2026.12.07.1; historical directories are not extra current cases. The package has `PACKAGE-SHA256SUMS` for every packaged public file and a `RELEASE.md` with loading commands. Git and LFS are unnecessary for archive users.
+
+`superseded-release-assets-v2026.12.14.1.tar` separately preserves the original downloads and reports from all seven superseded GitHub release entries, grouped by original tag. It is needed only for historical package/report provenance and asset-specific reconstruction. The associated inventory retains original URLs, sizes and available publisher digests. Git tags remain available even after superseded release entries are removed.
+
+The main package supports offline loading and includes the repository's graders and source terms. Python dependencies must be installed, and some graders still require their documented external runtimes/assets. No model responses are generated, and neither the private archive nor the companion cached replay is included.
